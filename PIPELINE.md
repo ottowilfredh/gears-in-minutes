@@ -1,0 +1,95 @@
+# Daily pipeline: 4 Shorts for Gears in Minutes
+
+Run this top to bottom once per day. Channel: **Gears in minutes**, `@gearsinminutes`, channel ID `UCEIk_ajkhxAqwRDv1kxt_Dw`.
+The reference Short is `kit/js/mechanisms/geneva.js` + `kit/tools/clips/geneva_vo.py` + `voiceovers/geneva/spec.json`
+(live: https://youtube.com/shorts/OBR3XCnwh98). Match its quality, look and pacing.
+
+Hard rules
+- Never upload to any other channel. The Composio YouTube account is `youtube_peaker-houri` (alias "Gears in Minutes");
+  verify `channelId == UCEIk_ajkhxAqwRDv1kxt_Dw` in the upload response. The same Google login also owns "Bilgapindili": never touch it.
+- Never upload a video you have not looked at (contact sheet + phase/narration sync check below).
+- Never repeat a mechanism listed in `topics.json`. Vary themes day to day.
+- Real behaviour only (see `docs/inkworks/SKILL.md`, "The rules"). Simplify numbers, never the logic.
+- No em dashes in any text. Plain words, for a curious 14 year old.
+
+## 0. Setup (fresh container)
+
+```bash
+git clone https://github.com/ottowilfredh/gears-in-minutes /home/user/gears-in-minutes   # if not already there
+pip install -q "playwright==1.63.0"      # matches the preinstalled Chromium in /opt/pw-browsers
+cd /home/user/gears-in-minutes/kit && (nohup python3 serve.py 9081 >/dev/null 2>&1 &)
+```
+Pushing needs the repo attached with push access (claude-code-remote `add_repo` owner `ottowilfredh`, repo `gears-in-minutes`, access `push`).
+Read `docs/inkworks/SKILL.md`, `mechanism-api.md`, `look.md`, `lessons.md` before writing a mechanism.
+
+## 1. Pick the day's theme and 4 mechanisms
+
+Read `topics.json`. Choose one theme not used recently (examples: clocks and watches, locks and keys, engines,
+pumps and valves, cameras, bicycles, printers, toys, kitchen machines, cars, hydraulics, music boxes and instruments,
+cranes and lifts, sewing machines, weapons-free historic machines like the printing press or loom). Pick 4 distinct mechanisms in it,
+each with ONE driver variable, a clear 2 to 4 phase cycle and visible parts. Prefer ones that make a good "aha".
+Add the theme and slugs to `topics.json` (status `planned`) before building.
+
+## 2. Build each mechanism (repeat 4 times)
+
+1. Copy `kit/js/mechanisms/geneva.js` as a template to `kit/js/mechanisms/<slug>.js`. Keep: `layout: 'figure'`, a `PORTRAIT`
+   switch (`?portrait`) that arranges the machine taller than wide, a 3 phase-ish cycle, 6 to 9 callouts, 3 to 4 readouts.
+2. Closed-form kinematics from theta only. Accumulating state only on forward motion (see pump example in `kit/js/mechanisms/examples/`).
+3. Stills (Chromium):
+   `python3 tools/shoot.py OUT.png --browser chromium --w 540 --h 960 --url "http://localhost:9081/?m=<slug>&layout=figure&portrait" --js "window.__sheet.setPlaying(false); window.__sheet.state.theta=<angle>" --wait 2`
+   at both ends of the cycle and mid-phase. Look at every still. Fix framing (`view` radiusCompact/box/target), overlaps, parts leaving frame.
+4. `python3 tools/smoke.py --browser chromium --url "http://localhost:9081/?m=<slug>"` must print `all checks passed`.
+
+## 3. Narration (ElevenLabs connector)
+
+- 6 lines, ~6 to 9 s each, taken from the page's own text: line 1 = the headline question + lede; lines 2..k = one per phase
+  (from the phase `text`); then one line for running at speed (the input hint) and a closing line (the chart note / takeaway, ending with the mechanism's name).
+- Voice: `GQQpeRnV5mCWTgxKhGo5` ("Ryan - American Documentary Narrator"), model `eleven_v4`, `generations_count: 1`.
+  Create one flow per day (`creative_create_flow`, name `Gears in Minutes YYYY-MM-DD`) and pass its flow_id to every call.
+  Never re-call a generation to retry (it charges again).
+- Download each `content_url` with curl into `voiceovers/<slug>/l1.mp3 ... l6.mp3` (host elevenlabsusercontent.com is allowed).
+- Measure trimmed lengths (see `kit/tools/voiceover.py`), then set cue times: each step click 0.3 s before its line; 0.4 to 0.6 s gap between lines.
+- Write `voiceovers/<slug>/spec.json` like `voiceovers/geneva/spec.json`.
+
+## 4. Clip plan, check, render
+
+1. Copy `kit/tools/clips/geneva_vo.py` to `kit/tools/clips/<slug>_vo.py`, set `VO` to the cue list and adapt the actions
+   (step through phases with Next, Play, push the input slider up on the speed line, orbit out and back, drop to the slowest speed, rest).
+   The page starts playing; make sure the first Next click lands while the mechanism is in its LAST phase so the steps start at phase 1.
+2. Dry run and check sync: `python3 tools/record.py x --vertical --dry --log out/<slug>.json --plan tools/clips/<slug>_vo.py --url "http://localhost:9081/?m=<slug>&layout=figure&portrait"`
+   then print phase changes from theta (see the snippet in `docs/sync_check.py`). Each phase must appear within ~0.5 s of its line.
+3. Contact sheet: `--frames-every 90` into a folder, tile with ffmpeg (`tile=8x3`), look at it.
+4. Render: `python3 tools/record.py out/<slug>-silent.mp4 --vertical --plan tools/clips/<slug>_vo.py --url "...&portrait"` (about 10 min each; run in background).
+5. `python3 tools/voiceover.py ../voiceovers/<slug>/spec.json out/<slug>-silent.mp4 out/<slug>.mp4 --srt ../voiceovers/<slug>/<slug>.srt`
+   (must report no OVERLAP and about -14 LUFS).
+
+If a mechanism still fails a check after two fix attempts, replace it with another mechanism from the same theme. If time runs short,
+upload the ones that passed and record the rest as `failed` in `topics.json`.
+
+## 5. Commit and stage media
+
+- Commit mechanism files, clip plans, voiceover specs/srt and `topics.json` to `main` (`.mp3` and `.mp4` are gitignored). Push.
+- Overwrite the `media` branch with only today's videos (orphan commit, force push), files `YYYY-MM-DD/NN-<slug>.mp4`.
+
+## 6. Upload (Composio, YouTube account `youtube_peaker-houri`)
+
+In `COMPOSIO_REMOTE_WORKBENCH` for each video: download
+`https://raw.githubusercontent.com/ottowilfredh/gears-in-minutes/media/YYYY-MM-DD/NN-<slug>.mp4`, `upload_local_file(path)` -> s3key.
+Then `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with categoryId `27`, `privacyStatus: "private"`, and metadata:
+
+- title: `How <thing> <does its job>: the <Mechanism Name> #shorts` (<= 100 chars)
+- description: 1 hook sentence, 3 bullet facts (from the phase texts), 1 line "where else it is used", the channel line
+  ("Every Short on Gears in Minutes is a moving engineering drawing of a real mechanism, built in code with real kinematics. New mechanisms every day."),
+  `Narration: AI voice.`, then 8 to 10 hashtags ending in `#shorts`.
+- tags: 14 to 18 specific + general tags (see the Geneva upload in `topics.json`).
+
+Schedule publishing (Europe/Berlin): video 1 09:00, 2 13:00, 3 17:00, 4 21:00 local time, converted to UTC for the date
+(CET = UTC+1 in winter, CEST = UTC+2 in summer). In the workbench:
+`proxy_execute("PUT", "/youtube/v3/videos", "youtube", query_params={"part": "status"}, body={"id": VID, "status": {"privacyStatus": "private", "publishAt": "YYYY-MM-DDTHH:MM:SSZ", "selfDeclaredMadeForKids": False}})`
+(pass the account if needed). Verify with a GET of `part=status`. If scheduling fails, set `privacy_status: "public"` with `YOUTUBE_UPDATE_VIDEO`
+so the video still goes out today, and note it. If a slot time has already passed, publish that video public immediately.
+
+## 7. Record and report
+
+Update `topics.json` entries with `status: "uploaded"`, `video_id`, `url`, `publish_at`. Commit and push to `main`.
+Finish with a short report: theme, the 4 titles with links and publish times, anything that failed, ElevenLabs credits used.
