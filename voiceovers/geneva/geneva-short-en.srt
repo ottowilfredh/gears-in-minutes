@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,977
+How does a projector hold each frame still? The motor turns smoothly, but every picture must stop dead in the gate.
+
+2
+00:00:08,300 --> 00:00:15,187
+First, the drive pin slides into an open slot and drags the wheel round. It speeds up from a standstill.
+
+3
+00:00:15,700 --> 00:00:24,097
+Past halfway, the pin slides back out, and the wheel slows to a gentle stop. The film has moved down exactly one frame.
+
+4
+00:00:24,600 --> 00:00:32,797
+Now the lock disc sits in the wheel's curved cut, so it can't turn at all. The frame stands still, and the shutter lets the light through.
+
+5
+00:00:33,300 --> 00:00:39,290
+One turn of the drive pulls down one frame. Cinema runs at twenty-four frames per second.
+
+6
+00:00:40,400 --> 00:00:47,036
+So a quarter of every turn moves the film, and the other three quarters hold it still. That's the Geneva drive.
+

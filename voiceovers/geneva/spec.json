@@ -1,0 +1,37 @@
+{
+  "voice": "Ryan - American Documentary Narrator (GQQpeRnV5mCWTgxKhGo5), eleven_v4",
+  "cues": [
+    0.3,
+    8.3,
+    15.7,
+    24.6,
+    33.3,
+    40.4
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a projector hold each frame still? The motor turns smoothly, but every picture must stop dead in the gate."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "First, the drive pin slides into an open slot and drags the wheel round. It speeds up from a standstill."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Past halfway, the pin slides back out, and the wheel slows to a gentle stop. The film has moved down exactly one frame."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Now the lock disc sits in the wheel's curved cut, so it can't turn at all. The frame stands still, and the shutter lets the light through."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "One turn of the drive pulls down one frame. Cinema runs at twenty-four frames per second."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "So a quarter of every turn moves the film, and the other three quarters hold it still. That's the Geneva drive."
+    }
+  ]
+}
