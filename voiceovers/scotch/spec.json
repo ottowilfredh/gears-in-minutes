@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.9,
+    16.97,
+    25.9,
+    34.3,
+    42.5
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How do you turn a spinning wheel into a perfectly smooth push and pull? With a pin, a slot, and a sliding frame."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "As the wheel turns, its pin slides up and down inside the slotted yoke, and pushes the whole frame out to the right."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Past the far end, the pin comes round the other side and drags the yoke back again. The rod never tilts, it only slides."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Because the pin's sideways position follows a perfect sine wave, the yoke speeds up in the middle and slows gently at each end."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Spin the wheel faster, and the rod pumps faster. Valve actuators and old steam pumps use exactly this trick."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Round and round goes in, straight back and forth comes out. That's the Scotch yoke."
+    }
+  ]
+}

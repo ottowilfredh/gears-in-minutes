@@ -53,11 +53,17 @@ Add the theme and slugs to `topics.json` (status `planned`) before building.
 
 ## 4. Clip plan, check, render
 
-1. Copy `kit/tools/clips/geneva_vo.py` to `kit/tools/clips/<slug>_vo.py`, set `VO` to the cue list and adapt the actions
-   (step through phases with Next, Play, push the input slider up on the speed line, orbit out and back, drop to the slowest speed, rest).
-   The page starts playing; make sure the first Next click lands while the mechanism is in its LAST phase so the steps start at phase 1.
+1. **Use continuous play, not Next-steps.** Next parks the machine at the *start* of a phase, so it sits frozen while the
+   narrator describes the motion (lesson from 2026-12-01). Instead copy `kit/tools/clips/cam_vo.py` (or `steering_vo.py`) to
+   `kit/tools/clips/<slug>_vo.py`, then in the mechanism:
+   - pick the default (slowest) speed in `speeds`/`speed` so each phase lasts slightly longer than its narration line
+     (phase seconds = phase degrees / (degPerSec(rate) / slow));
+   - set `start` so phase 1 begins ~0.1 s before line 2: `start = -(deg/s * cue2) mod cycle`.
+   Line 1 plays over the end of the cycle; lines 2..k land on phase starts; the speed line drags the input to max and clicks
+   `speeds[1]`; the closing line orbits out and back and clicks `speeds[0]`.
 2. Dry run and check sync: `python3 tools/record.py x --vertical --dry --log out/<slug>.json --plan tools/clips/<slug>_vo.py --url "http://localhost:9081/?m=<slug>&layout=figure&portrait"`
-   then print phase changes from theta (see the snippet in `docs/sync_check.py`). Each phase must appear within ~0.5 s of its line.
+   then print phase changes from theta (`python3 docs/sync_check.py kit/out/<slug>.json <cycle> <bounds...>`). Each phase must begin
+   0 to 0.5 s before its line, and every line must end before the next cue (also checked by `voiceover.py`).
 3. Contact sheet: `--frames-every 90` into a folder, tile with ffmpeg (`tile=8x3`), look at it.
 4. Render: `python3 tools/record.py out/<slug>-silent.mp4 --vertical --plan tools/clips/<slug>_vo.py --url "...&portrait"` (about 10 min each; run in background).
 5. `python3 tools/voiceover.py ../voiceovers/<slug>/spec.json out/<slug>-silent.mp4 out/<slug>.mp4 --srt ../voiceovers/<slug>/<slug>.srt`

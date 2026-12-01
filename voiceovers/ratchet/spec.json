@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.8,
+    18.45,
+    27.8,
+    34.7,
+    41.8
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Why does a ratchet wrench only turn one way? Swing the handle back and forth, and the bolt keeps turning in just one direction."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "On the drive stroke, a small hinged tooth called the pawl jams into the gear, so the handle, the gear and the bolt all turn together."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "On the way back, the gear's sloped teeth push the pawl up and over, one by one. That's the clicking you hear, and the bolt stays put."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "A tiny spring keeps pressing the pawl down, so it drops into the next tooth the moment you push forward again."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Swing faster and the clicks blur together, but every forward stroke still turns the bolt the same amount."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "So you never have to lift the wrench off the bolt in a tight space. That's the ratchet and pawl."
+    }
+  ]
+}

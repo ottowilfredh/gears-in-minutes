@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.2,
+    16.3,
+    25.3,
+    34.3,
+    41.6
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does turning a steering wheel turn the wheels of a car? A small gear and a toothed bar do the job."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Turn the wheel left, and the pinion gear rolls along the rack, sliding it sideways. Tie rods pull the front wheels to the left."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Turn back, and the rack slides home, bringing both wheels straight again."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Turn right, and everything moves the other way. Look closely: the inside wheel always turns a little more than the outside one."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Back to center again. From full left to full right, the steering wheel turns about two and a half times."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "That's on purpose, because the inner wheel follows a tighter circle. Small gear, straight bar: that's rack and pinion steering."
+    }
+  ]
+}
