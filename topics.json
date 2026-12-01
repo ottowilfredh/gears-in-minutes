@@ -1,5 +1,5 @@
 {
-  "channel": "UCEIk_ajkhxAqwRDv1kxt_Dw",
+  "channel": "UCgerMpzO3NuBhGHwnYBMd_g",
   "days": [
     {
       "date": "2026-11-30",
@@ -12,10 +12,30 @@
           "video_id": "OBR3XCnwh98",
           "url": "https://youtube.com/shorts/OBR3XCnwh98",
           "title": "How a Projector Holds Each Frame Still: the Geneva Drive #shorts",
-          "tags": ["geneva drive", "geneva mechanism", "maltese cross", "intermittent motion", "film projector", "how a projector works", "how it works", "mechanism", "mechanical engineering", "engineering", "kinematics", "physics", "STEM", "3D animation", "engineering animation", "cinema", "24 fps", "shorts"],
+          "tags": [
+            "geneva drive",
+            "geneva mechanism",
+            "maltese cross",
+            "intermittent motion",
+            "film projector",
+            "how a projector works",
+            "how it works",
+            "mechanism",
+            "mechanical engineering",
+            "engineering",
+            "kinematics",
+            "physics",
+            "STEM",
+            "3D animation",
+            "engineering animation",
+            "cinema",
+            "24 fps",
+            "shorts"
+          ],
           "publish_at": "2026-11-30T10:35:01Z"
         }
       ]
     }
-  ]
+  ],
+  "channel_note": "Uploads moved from Gears in minutes (UCEIk_ajkhxAqwRDv1kxt_Dw) to Bilgapindili on 2026-12-01 at the owner request."
 }

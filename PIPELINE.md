@@ -1,12 +1,14 @@
 # Daily pipeline: 4 Shorts for Gears in Minutes
 
-Run this top to bottom once per day. Channel: **Gears in minutes**, `@gearsinminutes`, channel ID `UCEIk_ajkhxAqwRDv1kxt_Dw`.
+Run this top to bottom once per day. Upload channel (since 2026-12-01, owner's request): **Bilgapindili**, `@bilgapindili`,
+channel ID `UCgerMpzO3NuBhGHwnYBMd_g`, Composio YouTube account `youtube_givey-kung`. Do not upload new videos to
+"Gears in minutes" (`UCEIk_ajkhxAqwRDv1kxt_Dw`, account `youtube_peaker-houri`).
 The reference Short is `kit/js/mechanisms/geneva.js` + `kit/tools/clips/geneva_vo.py` + `voiceovers/geneva/spec.json`
 (live: https://youtube.com/shorts/OBR3XCnwh98). Match its quality, look and pacing.
 
 Hard rules
-- Never upload to any other channel. The Composio YouTube account is `youtube_peaker-houri` (alias "Gears in Minutes");
-  verify `channelId == UCEIk_ajkhxAqwRDv1kxt_Dw` in the upload response. The same Google login also owns "Bilgapindili": never touch it.
+- Upload only with account `youtube_givey-kung` and verify `channelId == UCgerMpzO3NuBhGHwnYBMd_g` in the upload response.
+  Do not set `selfDeclaredMadeForKids`: the channel's own audience setting applies.
 - Never upload a video you have not looked at (contact sheet + phase/narration sync check below).
 - Never repeat a mechanism listed in `topics.json`. Vary themes day to day.
 - Real behaviour only (see `docs/inkworks/SKILL.md`, "The rules"). Simplify numbers, never the logic.
@@ -77,23 +79,22 @@ upload the ones that passed and record the rest as `failed` in `topics.json`.
 - Commit mechanism files, clip plans, voiceover specs/srt and `topics.json` to `main` (`.mp3` and `.mp4` are gitignored). Push.
 - Overwrite the `media` branch with only today's videos (orphan commit, force push), files `YYYY-MM-DD/NN-<slug>.mp4`.
 
-## 6. Upload (Composio, YouTube account `youtube_peaker-houri`)
+## 6. Upload (Composio, YouTube account `youtube_givey-kung`, channel Bilgapindili)
 
 In `COMPOSIO_REMOTE_WORKBENCH` for each video: download
 `https://raw.githubusercontent.com/ottowilfredh/gears-in-minutes/media/YYYY-MM-DD/NN-<slug>.mp4`, `upload_local_file(path)` -> s3key.
 Then `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with categoryId `27`, `privacyStatus: "private"`, and metadata:
 
 - title: `How <thing> <does its job>: the <Mechanism Name> #shorts` (<= 100 chars)
-- description: 1 hook sentence, 3 bullet facts (from the phase texts), 1 line "where else it is used", the channel line
-  ("Every Short on Gears in Minutes is a moving engineering drawing of a real mechanism, built in code with real kinematics. New mechanisms every day."),
+- description: 1 hook sentence, 3 bullet facts (from the phase texts), 1 line "where else it is used", the line
+  ("A moving engineering drawing of a real mechanism, built in code with real kinematics. New mechanisms every day."),
   `Narration: AI voice.`, then 8 to 10 hashtags ending in `#shorts`.
 - tags: 14 to 18 specific + general tags (see the Geneva upload in `topics.json`).
 
-Schedule publishing (Europe/Berlin): video 1 09:00, 2 13:00, 3 17:00, 4 21:00 local time, converted to UTC for the date
-(CET = UTC+1 in winter, CEST = UTC+2 in summer). In the workbench:
-`proxy_execute("PUT", "/youtube/v3/videos", "youtube", query_params={"part": "status"}, body={"id": VID, "status": {"privacyStatus": "private", "publishAt": "YYYY-MM-DDTHH:MM:SSZ", "selfDeclaredMadeForKids": False}})`
-(pass the account if needed). Verify with a GET of `part=status`. If scheduling fails, set `privacy_status: "public"` with `YOUTUBE_UPDATE_VIDEO`
-so the video still goes out today, and note it. If a slot time has already passed, publish that video public immediately.
+Publishing times (Europe/Berlin): video 1 09:00, 2 13:00, 3 17:00, 4 21:00. `proxy_execute` has no account argument and
+returned 404 for `videos.update`, so do not schedule with `publishAt`. Instead: upload a video `public` if its slot has passed,
+otherwise upload it `private` and use `send_later` (this session) to run `YOUTUBE_UPDATE_VIDEO` with `privacy_status: "public"`
+and account `youtube_givey-kung` at the slot time.
 
 ## 7. Record and report
 
