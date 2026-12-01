@@ -3,22 +3,22 @@
 How does an engine open its valves at exactly the right moment? A spinning bump on a shaft pushes each one open, and a spring snaps it shut.
 
 2
-00:00:09,950 --> 00:00:18,623
+00:00:09,800 --> 00:00:18,473
 First, the cam's lobe swings onto the bucket and shoves the valve down. It lifts off its seat, and air rushes into the cylinder.
 
 3
-00:00:19,100 --> 00:00:25,839
+00:00:18,600 --> 00:00:25,339
 Past the tip of the lobe, the squeezed spring takes over and pushes the valve back up, until it lands on its seat.
 
 4
-00:00:26,300 --> 00:00:34,071
+00:00:27,300 --> 00:00:35,071
 For the rest of the turn, the round base circle slides past, so nothing moves. The valve stays sealed while the fuel burns.
 
 5
-00:00:34,600 --> 00:00:43,220
+00:00:35,500 --> 00:00:44,120
 The camshaft turns once for every two turns of the crank. At six thousand revs per minute, each valve opens fifty times a second.
 
 6
-00:00:43,700 --> 00:00:51,290
+00:00:44,600 --> 00:00:52,190
 So one shaped bump decides when each valve opens, how far, and for how long. That's the cam and follower.
 

@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,477
+How do you turn a spinning wheel into a perfectly smooth push and pull? With a pin, a slot, and a sliding frame.
+
+2
+00:00:07,900 --> 00:00:15,199
+As the wheel turns, its pin slides up and down inside the slotted yoke, and pushes the whole frame out to the right.
+
+3
+00:00:16,970 --> 00:00:25,189
+Past the far end, the pin comes round the other side and drags the yoke back again. The rod never tilts, it only slides.
+
+4
+00:00:25,900 --> 00:00:33,806
+Because the pin's sideways position follows a perfect sine wave, the yoke speeds up in the middle and slows gently at each end.
+
+5
+00:00:34,300 --> 00:00:42,009
+Spin the wheel faster, and the rod pumps faster. Valve actuators and old steam pumps use exactly this trick.
+
+6
+00:00:42,500 --> 00:00:48,076
+Round and round goes in, straight back and forth comes out. That's the Scotch yoke.
+

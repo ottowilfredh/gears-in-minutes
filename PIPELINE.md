@@ -5,8 +5,9 @@ The reference Short is `kit/js/mechanisms/geneva.js` + `kit/tools/clips/geneva_v
 (live: https://youtube.com/shorts/OBR3XCnwh98). Match its quality, look and pacing.
 
 Hard rules
-- Never upload to any other channel. The Composio YouTube account is `youtube_peaker-houri` (alias "Gears in Minutes");
-  verify `channelId == UCEIk_ajkhxAqwRDv1kxt_Dw` in the upload response. The same Google login also owns "Bilgapindili": never touch it.
+- Never upload to any other channel. The owner runs three channels with separate content (Storychalkai, Bilgapindili,
+  Gears in minutes). This repo is only for Gears in minutes: Composio YouTube account `youtube_peaker-houri`; verify
+  `channelId == UCEIk_ajkhxAqwRDv1kxt_Dw` in every upload response.
 - Never upload a video you have not looked at (contact sheet + phase/narration sync check below).
 - Never repeat a mechanism listed in `topics.json`. Vary themes day to day.
 - Real behaviour only (see `docs/inkworks/SKILL.md`, "The rules"). Simplify numbers, never the logic.
@@ -89,11 +90,12 @@ Then `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with categoryId `27`, `privacyStatus: "pri
   `Narration: AI voice.`, then 8 to 10 hashtags ending in `#shorts`.
 - tags: 14 to 18 specific + general tags (see the Geneva upload in `topics.json`).
 
-Schedule publishing (Europe/Berlin): video 1 09:00, 2 13:00, 3 17:00, 4 21:00 local time, converted to UTC for the date
-(CET = UTC+1 in winter, CEST = UTC+2 in summer). In the workbench:
-`proxy_execute("PUT", "/youtube/v3/videos", "youtube", query_params={"part": "status"}, body={"id": VID, "status": {"privacyStatus": "private", "publishAt": "YYYY-MM-DDTHH:MM:SSZ", "selfDeclaredMadeForKids": False}})`
-(pass the account if needed). Verify with a GET of `part=status`. If scheduling fails, set `privacy_status: "public"` with `YOUTUBE_UPDATE_VIDEO`
-so the video still goes out today, and note it. If a slot time has already passed, publish that video public immediately.
+Publishing times (Europe/Berlin): video 1 09:00, 2 13:00, 3 17:00, 4 21:00.
+Do NOT schedule with `proxy_execute`: it has no account argument and acts on whichever YouTube account is the Composio
+default (the owner's other channels, Storychalkai and Bilgapindili, share this Composio). Instead: upload a video `public` if
+its slot has passed, otherwise upload it `private` and use `send_later` (this session) to run `YOUTUBE_UPDATE_VIDEO` with
+`privacy_status: "public"` and account `youtube_peaker-houri` at the slot time. Never change which Composio YouTube account
+is the default, and always pass `account` explicitly.
 
 ## 7. Record and report
 

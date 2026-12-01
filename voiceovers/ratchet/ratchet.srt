@@ -3,22 +3,22 @@
 Why does a ratchet wrench only turn one way? Swing the handle back and forth, and the bolt keeps turning in just one direction.
 
 2
-00:00:08,750 --> 00:00:17,519
+00:00:08,800 --> 00:00:17,569
 On the drive stroke, a small hinged tooth called the pawl jams into the gear, so the handle, the gear and the bolt all turn together.
 
 3
-00:00:18,000 --> 00:00:26,843
+00:00:18,450 --> 00:00:27,293
 On the way back, the gear's sloped teeth push the pawl up and over, one by one. That's the clicking you hear, and the bolt stays put.
 
 4
-00:00:27,300 --> 00:00:33,742
+00:00:27,800 --> 00:00:34,242
 A tiny spring keeps pressing the pawl down, so it drops into the next tooth the moment you push forward again.
 
 5
-00:00:34,200 --> 00:00:40,823
+00:00:34,700 --> 00:00:41,323
 Swing faster and the clicks blur together, but every forward stroke still turns the bolt the same amount.
 
 6
-00:00:41,300 --> 00:00:47,071
+00:00:41,800 --> 00:00:47,571
 So you never have to lift the wrench off the bolt in a tight space. That's the ratchet and pawl.
 

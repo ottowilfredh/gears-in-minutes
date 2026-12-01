@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:06,767
+How does turning a steering wheel turn the wheels of a car? A small gear and a toothed bar do the job.
+
+2
+00:00:07,200 --> 00:00:15,313
+Turn the wheel left, and the pinion gear rolls along the rack, sliding it sideways. Tie rods pull the front wheels to the left.
+
+3
+00:00:16,300 --> 00:00:20,613
+Turn back, and the rack slides home, bringing both wheels straight again.
+
+4
+00:00:25,300 --> 00:00:33,432
+Turn right, and everything moves the other way. Look closely: the inside wheel always turns a little more than the outside one.
+
+5
+00:00:34,300 --> 00:00:40,937
+Back to center again. From full left to full right, the steering wheel turns about two and a half times.
+
+6
+00:00:41,600 --> 00:00:49,748
+That's on purpose, because the inner wheel follows a tighter circle. Small gear, straight bar: that's rack and pinion steering.
+
