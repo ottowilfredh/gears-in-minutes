@@ -179,6 +179,16 @@ function logo5(c) {
     <text x="${cx}" y="${cy + 112}" text-anchor="middle" font-family="Instrument Serif, serif" font-style="italic" font-size="330" fill="${P.g}">G</text></svg>`;
 }
 
+
+function markSVG(size) {      // logo E, paper colourway, transparent background
+  const k = size / 800, cx = 480, cy = 360, r = 170;
+  return `<svg width="${size}" height="${size}" viewBox="0 0 800 800">
+    <path d="M${cx - r} ${cy} L200 ${cy} L200 560" fill="none" stroke="#161b26" stroke-width="20" stroke-linejoin="round"/>
+    <circle cx="200" cy="580" r="34" fill="#e5482f"/>
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="#ffffff" stroke="#161b26" stroke-width="26"/>
+    <text x="${cx}" y="${cy + 112}" text-anchor="middle" font-family="Instrument Serif, serif" font-style="italic" font-size="330" fill="#e5482f">G</text></svg>`;
+}
+
 const root = document.getElementById('root');
 if (mode === 'logo') {
   document.body.style.width = '800px'; document.body.style.height = '800px';
@@ -206,7 +216,7 @@ if (mode === 'banner') {
                 ['steering', 150, 990, 400], ['watt', 1920, 1010, 540], ['quickreturn', 140, 90, 450], ['scotch', 1960, 130, 440]];
   root.innerHTML = imgs.map(([n, x, y, w]) => `<img src="${R(n)}" style="left:${x}px;top:${y}px;width:${w}px;opacity:${(y > 400 && y < 940) ? 1 : 0.5}">`).join('') +
     `<div style="position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;align-items:center;gap:56px;padding:0 70px;background:rgba(248,249,251,.86)">
-       <div style="flex:none">${gearSVG(330, 10)}</div>
+       <div style="flex:none">${markSVG(340)}</div>
        <div><div class="serif" style="font-size:168px;line-height:.95;letter-spacing:-2px">Gears in <em>Minutes</em></div>
             <div class="mono" style="font-size:36px;color:#4a5263;margin-top:26px">Real machines as moving engineering drawings</div>
             <div class="mono" style="font-size:30px;color:#8a93a3;margin-top:12px">New Shorts every day &nbsp;·&nbsp; one theme, four mechanisms</div></div>
@@ -218,7 +228,7 @@ if (mode === 'thumb') {
   root.innerHTML = `<div class="serif" style="position:absolute;left:70px;right:70px;top:150px;font-size:118px;line-height:1.0;letter-spacing:-1px">${title}</div>
     <div style="position:absolute;left:0;right:0;top:640px;bottom:300px;display:flex;align-items:center;justify-content:center">
       <img src="${R(slug)}" style="position:static;max-width:960px;max-height:100%;object-fit:contain"></div>
-    <div style="position:absolute;left:70px;bottom:110px;display:flex;align-items:center;gap:26px">${gearSVG(120, 10)}
+    <div style="position:absolute;left:70px;bottom:110px;display:flex;align-items:center;gap:22px">${markSVG(130)}
       <div class="serif" style="font-size:72px">Gears in <em>Minutes</em></div></div>`;
 }
 document.fonts.ready.then(() => { document.body.dataset.ready = '1'; });
