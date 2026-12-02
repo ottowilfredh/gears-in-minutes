@@ -124,6 +124,44 @@ function logo3(v) {
   return `<svg width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><rect width="${S}" height="${S}" fill="${bg}"/>${grid}${body}</svg>`;
 }
 
+
+function logo4(v) {
+  const S = 800, bg = '#161b26', cream = '#f4f1ea', red = '#e5482f', grey = '#8a93a3';
+  const grid = Array.from({ length: 21 }, (_, k) => `<line x1="${k * 40}" y1="0" x2="${k * 40}" y2="${S}" stroke="rgba(255,255,255,.07)" stroke-width="${k % 5 ? 1 : 2}"/><line x1="0" y1="${k * 40}" x2="${S}" y2="${k * 40}" stroke="rgba(255,255,255,.07)" stroke-width="${k % 5 ? 1 : 2}"/>`).join('');
+  let body = '';
+  if (v === 'A') {          // serif monogram: G + red italic m, with a drafting baseline
+    body = `<text x="355" y="545" text-anchor="middle" font-family="Instrument Serif, serif" font-size="520" fill="${cream}">G</text>
+      <text x="585" y="548" text-anchor="middle" font-family="Instrument Serif, serif" font-style="italic" font-size="300" fill="${red}">m</text>
+      <line x1="150" y1="585" x2="680" y2="585" stroke="${grey}" stroke-width="5" stroke-dasharray="34 12 6 12"/>
+      <line x1="150" y1="565" x2="150" y2="605" stroke="${grey}" stroke-width="5"/><line x1="680" y1="565" x2="680" y2="605" stroke="${grey}" stroke-width="5"/>`;
+  }
+  if (v === 'B') {          // drafting callout balloon with a leader to a part
+    const cx = 480, cy = 360, r = 170;
+    body = `<path d="M${cx - r} ${cy} L200 ${cy} L200 560" fill="none" stroke="${cream}" stroke-width="20" stroke-linejoin="round"/>
+      <circle cx="200" cy="580" r="34" fill="${red}"/>
+      <circle cx="${cx}" cy="${cy}" r="${r}" fill="${bg}" stroke="${cream}" stroke-width="26"/>
+      <text x="${cx}" y="${cy + 112}" text-anchor="middle" font-family="Instrument Serif, serif" font-style="italic" font-size="330" fill="${red}">G</text>`;
+  }
+  if (v === 'C') {          // Geneva (Maltese) cross with its red drive pin
+    const C = { x: 400, y: 400 }, A = 245, Cc = A * Math.SQRT2, RL = 150, RC = RL + 8, W = 26, r0 = Cc - A - 8;
+    const rim = (t) => { let r = A; for (let j = 0; j < 4; j++) { const d = t - j * Math.PI / 2, disc = RC * RC - Cc * Cc * Math.sin(d) ** 2; if (disc >= 0 && Math.cos(d) > 0) r = Math.min(r, Cc * Math.cos(d) - Math.sqrt(disc)); } return r; };
+    const pts = []; const half = Math.asin(W / A);
+    for (let j = 0; j < 4; j++) {
+      const d = Math.PI / 4 + j * Math.PI / 2, ux = Math.cos(d), uy = Math.sin(d), nx = -uy, ny = ux, rIn = Math.sqrt(A * A - W * W);
+      pts.push([ux * rIn - nx * W, uy * rIn - ny * W], [ux * r0 - nx * W, uy * r0 - ny * W]);
+      for (let k = 1; k < 10; k++) { const a = Math.atan2(ny, nx) + Math.PI + k / 10 * Math.PI; pts.push([ux * r0 + Math.cos(a) * W, uy * r0 + Math.sin(a) * W]); }
+      pts.push([ux * r0 + nx * W, uy * r0 + ny * W], [ux * rIn + nx * W, uy * rIn + ny * W]);
+      for (let k = 0; k <= 30; k++) { const t = d + half + (Math.PI / 2 - 2 * half) * k / 30, r = rim(t); pts.push([Math.cos(t) * r, Math.sin(t) * r]); }
+    }
+    const rot = 0;              // slots on the diagonals, as in the Geneva Short
+    const path = 'M' + pts.map(([x, y]) => [(C.x + x * Math.cos(rot) - y * Math.sin(rot)).toFixed(1), (C.y + x * Math.sin(rot) + y * Math.cos(rot)).toFixed(1)].join(' ')).join('L') + 'Z';
+    body = `<path d="${path}" fill="${cream}"/>
+      <circle cx="${C.x}" cy="${C.y}" r="38" fill="${bg}"/>
+      <circle cx="${C.x + (r0 + 60) * Math.cos(Math.PI * 1.25)}" cy="${C.y + (r0 + 60) * Math.sin(Math.PI * 1.25)}" r="${W - 3}" fill="${red}"/>`;
+  }
+  return `<svg width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><rect width="${S}" height="${S}" fill="${bg}"/>${grid}${body}</svg>`;
+}
+
 const root = document.getElementById('root');
 if (mode === 'logo') {
   document.body.style.width = '800px'; document.body.style.height = '800px';
@@ -136,6 +174,10 @@ if (mode === 'logo2') {
 if (mode === 'logo3') {
   document.body.style.width = '800px'; document.body.style.height = '800px';
   root.innerHTML = logo3(q.get('v'));
+}
+if (mode === 'logo4') {
+  document.body.style.width = '800px'; document.body.style.height = '800px';
+  root.innerHTML = logo4(q.get('v'));
 }
 if (mode === 'banner') {
   document.body.style.width = '2560px'; document.body.style.height = '1440px';
