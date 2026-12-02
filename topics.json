@@ -277,7 +277,9 @@
       "3D animation",
       "shorts"
      ],
-     "publish_at": "2026-12-02T20:00:00Z"
+     "publish_at": "2026-12-02T20:00:00Z",
+     "published": true,
+     "published_note": "made public 2026-12-02 20:10Z (21:00 Berlin slot)"
     }
    ]
   }
