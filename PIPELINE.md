@@ -103,6 +103,15 @@ its slot has passed, otherwise upload it `private` and use `send_later` (this se
 `privacy_status: "public"` and account `youtube_peaker-houri` at the slot time. Never change which Composio YouTube account
 is the default, and always pass `account` explicitly.
 
+### Thumbnails (every video)
+1. `cd kit && python3 tools/brand_capture.py ../brand/renders <slug>:<theta>[:p]` for each new mechanism (a clear, mid-motion angle).
+2. Add `"<slug>": "Short title with one <em>red italic</em> phrase"` to `brand/thumbs.json`, serve `brand/` on :9090
+   (`python3 -m http.server 9090 --bind 127.0.0.1`), run `python3 render.py` there, commit and push `brand/`.
+3. After upload: `YOUTUBE_UPDATE_THUMBNAIL` (account `youtube_peaker-houri`) with
+   `https://raw.githubusercontent.com/ottowilfredh/gears-in-minutes/main/brand/thumbs/<slug>.jpg`.
+Channel banner and logo live in `brand/` (banner applied via `YOUTUBE_UPLOAD_CHANNEL_BANNER` + `YOUTUBE_UPDATE_CHANNEL`
+with `brandingSettings.image.bannerExternalUrl`, always resending the existing `brandingSettings.channel` fields).
+
 ## 7. Record and report
 
 Update `topics.json` entries with `status: "uploaded"`, `video_id`, `url`, `publish_at`. Commit and push to `main`.
