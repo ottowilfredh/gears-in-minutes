@@ -79,6 +79,51 @@ function logo2(v) {
   </svg>`;
 }
 
+
+function logo3(v) {
+  const S = 800, bg = v === 'B' ? '#1d4f91' : '#161b26', gridC = v === 'B' ? 'rgba(255,255,255,.10)' : 'rgba(255,255,255,.07)';
+  const grid = Array.from({ length: 21 }, (_, k) => `<line x1="${k * 40}" y1="0" x2="${k * 40}" y2="${S}" stroke="${gridC}" stroke-width="${k % 5 ? 1 : 2}"/><line x1="0" y1="${k * 40}" x2="${S}" y2="${k * 40}" stroke="${gridC}" stroke-width="${k % 5 ? 1 : 2}"/>`).join('');
+  const cream = '#f4f1ea', red = '#e5482f';
+  const mesh = (B, sm, ang) => { const dist = (B.ro + B.ri) / 2 + (sm.ro + sm.ri) / 2 + 2;
+    return { sx: B.x + dist * Math.cos(ang), sy: B.y + dist * Math.sin(ang), bigRot: ang - (3.5 / 4) * (2 * Math.PI / B.t), smRot: ang + Math.PI - (1.5 / 4) * (2 * Math.PI / sm.t) }; };
+  let body = '';
+  if (v === 'A') {          // gear with a play-button hub + small red gear
+    const B = { x: 350, y: 350, ro: 235, ri: 198, t: 14 }, sm = { ro: 112, ri: 86, t: 8 }, m = mesh(B, sm, Math.PI / 4);
+    const r = 92, tri = [[B.x - r * 0.45, B.y - r * 0.62], [B.x - r * 0.45, B.y + r * 0.62], [B.x + r * 0.72, B.y]];
+    body = `<path d="${gearPath(m.sx, m.sy, sm.ro, sm.ri, sm.t, m.smRot)}" fill="${red}"/>
+      <circle cx="${m.sx}" cy="${m.sy}" r="34" fill="${bg}"/>
+      <path d="${gearPath(B.x, B.y, B.ro, B.ri, B.t, m.bigRot)}" fill="${cream}"/>
+      <circle cx="${B.x}" cy="${B.y}" r="${B.ri * 0.62}" fill="${bg}"/>
+      <path d="M${tri.map((q) => q.join(' ')).join('L')}Z" fill="${red}" stroke="${red}" stroke-width="22" stroke-linejoin="round"/>`;
+  }
+  if (v === 'B') {          // engineering-drawing gear: centre lines, pitch circle, numbered balloon
+    const B = { x: 345, y: 440, ro: 195, ri: 160, t: 14 };
+    body = `<path d="${gearPath(B.x, B.y, B.ro, B.ri, B.t, 0)}" fill="rgba(255,255,255,.14)" stroke="#ffffff" stroke-width="18" stroke-linejoin="round"/>
+      <circle cx="${B.x}" cy="${B.y}" r="${(B.ro + B.ri) / 2}" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="26 12 4 12"/>
+      <circle cx="${B.x}" cy="${B.y}" r="58" fill="none" stroke="#ffffff" stroke-width="16"/>
+      <line x1="${B.x - 245}" y1="${B.y}" x2="${B.x + 245}" y2="${B.y}" stroke="#ffffff" stroke-width="4" stroke-dasharray="40 12 6 12"/>
+      <line x1="${B.x}" y1="${B.y - 245}" x2="${B.x}" y2="${B.y + 245}" stroke="#ffffff" stroke-width="4" stroke-dasharray="40 12 6 12"/>
+      <line x1="${B.x + 125}" y1="${B.y - 125}" x2="${B.x + 160}" y2="${B.y - 160}" stroke="#ffffff" stroke-width="10"/>
+      <circle cx="${B.x + 205}" cy="${B.y - 205}" r="70" fill="${red}" stroke="#ffffff" stroke-width="10"/>
+      <text x="${B.x + 205}" y="${B.y - 178}" text-anchor="middle" font-family="Instrument Serif, serif" font-size="92" fill="#ffffff">1</text>`;
+  }
+  if (v === 'C') {          // two meshing gears with rotation arrows
+    const B = { x: 315, y: 330, ro: 200, ri: 168, t: 13 }, sm = { ro: 132, ri: 104, t: 9 }, m = mesh(B, sm, Math.PI / 4);
+    const arrow = (cx, cy, r, a0, a1, cw) => { const p0 = [cx + r * Math.cos(a0), cy + r * Math.sin(a0)], p1 = [cx + r * Math.cos(a1), cy + r * Math.sin(a1)];
+      const tang = a1 + (cw ? Math.PI / 2 : -Math.PI / 2), h = 30, w = 0.5;
+      const t1 = [p1[0] - h * Math.cos(tang - w), p1[1] - h * Math.sin(tang - w)], t2 = [p1[0] - h * Math.cos(tang + w), p1[1] - h * Math.sin(tang + w)];
+      return `<path d="M${p0[0]} ${p0[1]} A${r} ${r} 0 0 ${cw ? 1 : 0} ${p1[0]} ${p1[1]}" fill="none" stroke="${red}" stroke-width="16" stroke-linecap="round"/>
+        <path d="M${t1[0]} ${t1[1]}L${p1[0]} ${p1[1]}L${t2[0]} ${t2[1]}" fill="none" stroke="${red}" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>`; };
+    body = `<path d="${gearPath(B.x, B.y, B.ro, B.ri, B.t, m.bigRot)}" fill="${cream}"/>
+      <circle cx="${B.x}" cy="${B.y}" r="54" fill="${bg}"/>
+      <path d="${gearPath(m.sx, m.sy, sm.ro, sm.ri, sm.t, m.smRot)}" fill="#a4afbe"/>
+      <circle cx="${m.sx}" cy="${m.sy}" r="38" fill="${bg}"/>
+      ${arrow(B.x, B.y, 252, Math.PI * 1.05, Math.PI * 1.55, true)}
+      ${arrow(m.sx, m.sy, 178, Math.PI * 0.05, Math.PI * 0.55, false)}`;
+  }
+  return `<svg width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><rect width="${S}" height="${S}" fill="${bg}"/>${grid}${body}</svg>`;
+}
+
 const root = document.getElementById('root');
 if (mode === 'logo') {
   document.body.style.width = '800px'; document.body.style.height = '800px';
@@ -87,6 +132,10 @@ if (mode === 'logo') {
 if (mode === 'logo2') {
   document.body.style.width = '800px'; document.body.style.height = '800px';
   root.innerHTML = logo2(q.get('v'));
+}
+if (mode === 'logo3') {
+  document.body.style.width = '800px'; document.body.style.height = '800px';
+  root.innerHTML = logo3(q.get('v'));
 }
 if (mode === 'banner') {
   document.body.style.width = '2560px'; document.body.style.height = '1440px';
