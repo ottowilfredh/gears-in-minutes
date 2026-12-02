@@ -218,7 +218,9 @@
       "3D animation",
       "shorts"
      ],
-     "publish_at": "2026-12-02T12:00:00Z"
+     "publish_at": "2026-12-02T12:00:00Z",
+     "published": true,
+     "published_note": "made public 2026-12-02 ~16:01Z (13:00 slot delayed by session restart)"
     },
     {
      "slug": "watt",
@@ -246,7 +248,9 @@
       "3D animation",
       "shorts"
      ],
-     "publish_at": "2026-12-02T16:00:00Z"
+     "publish_at": "2026-12-02T16:00:00Z",
+     "published": true,
+     "published_note": "made public 2026-12-02 16:01Z"
     },
     {
      "slug": "peaucellier",
