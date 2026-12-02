@@ -57,82 +57,136 @@
  ],
  "instagram_2026-12-02": {
   "account": "instagram_pendom-clap (@gearsinminutes, 29729551589991077)",
-  "format": "1080x1920 30fps; source frame scaled to 670x1190 at x=205,y=300 on #e6e9f0 (Reels UI + 4:5 feed safe zone)",
+  "format": "1080x1920 30fps; source frame scaled to 886x1574 (82%) at x=97,y=173 on #e6e9f0. Fits tall phones (Instagram crops sides of 9:16 to ~887 px). 62% version was too small to read.",
   "published": {
    "geneva": {
-    "media_id": "18106632041385119",
-    "permalink": "https://www.instagram.com/reel/DgdX-gehPSa/"
+    "media_id": "18026189618956788",
+    "permalink": "https://www.instagram.com/reel/DgdY9AaOUnr/"
    },
    "cam": {
-    "media_id": "18048262886642329",
-    "permalink": "https://www.instagram.com/reel/DgdX-qGoaxh/"
+    "media_id": "17905367976673770",
+    "permalink": "https://www.instagram.com/reel/DgdY8_5BBFv/"
    },
    "ratchet": {
-    "media_id": "18349628947253187",
-    "permalink": "https://www.instagram.com/reel/DgdX-cctxZi/"
+    "media_id": "18139812085735583",
+    "permalink": "https://www.instagram.com/reel/DgdZEUsBSWd/"
    },
    "scotch": {
-    "media_id": "17992386132087743",
-    "permalink": "https://www.instagram.com/reel/DgdX-qRIEGm/"
+    "media_id": "17971622175230838",
+    "permalink": "https://www.instagram.com/reel/DgdZDLIBWoz/"
    },
    "steering": {
-    "media_id": "18223570612345015",
-    "permalink": "https://www.instagram.com/reel/DgdX-1LISDy/"
+    "media_id": "18377639116213934",
+    "permalink": "https://www.instagram.com/reel/DgdZBuTgj47/"
    },
    "wiper": {
-    "media_id": "18366768166247342",
-    "permalink": "https://www.instagram.com/reel/DgdYC47RfMe/"
+    "media_id": "17976530028184387",
+    "permalink": "https://www.instagram.com/reel/DgdY-kaI00_/"
    },
    "quickreturn": {
-    "media_id": "18429590422154143",
-    "permalink": "https://www.instagram.com/reel/DgdYBtDt4Jp/"
+    "media_id": "18139734163658868",
+    "permalink": "https://www.instagram.com/reel/DgdY9Egurl6/"
    },
    "watt": {
-    "media_id": "18123988465985637",
-    "permalink": "https://www.instagram.com/reel/DgdX-5OopkB/"
+    "media_id": "18039710963849493",
+    "permalink": "https://www.instagram.com/reel/DgdY9DYMqGG/"
    },
    "peaucellier": {
-    "media_id": "18121335527044656",
-    "permalink": "https://www.instagram.com/reel/DgdX-wDx5-T/"
+    "media_id": "18137118806501075",
+    "permalink": "https://www.instagram.com/reel/DgdY9Whvj5m/"
    }
   },
   "superseded_delete_manually": {
-   "geneva": {
-    "media_id": "18350073346262643",
-    "permalink": "https://www.instagram.com/reel/DgdW4gWsVi6/"
-   },
-   "cam": {
-    "media_id": "18175242241461560",
-    "permalink": "https://www.instagram.com/reel/DgdXAdNTAgM/"
-   },
-   "ratchet": {
-    "media_id": "18192445831365121",
-    "permalink": "https://www.instagram.com/reel/DgdXB0tBSDp/"
-   },
-   "scotch": {
-    "media_id": "18146438488722452",
-    "permalink": "https://www.instagram.com/reel/DgdXBUrACW-/"
-   },
-   "steering": {
-    "media_id": "18156220879472359",
-    "permalink": "https://www.instagram.com/reel/DgdXAqmBXyE/"
-   },
-   "wiper": {
-    "media_id": "18480751720115184",
-    "permalink": "https://www.instagram.com/reel/DgdXDP5Bv9q/"
-   },
-   "quickreturn": {
-    "media_id": "17927422710449239",
-    "permalink": "https://www.instagram.com/reel/DgdXA-mo9yL/"
-   },
-   "watt": {
-    "media_id": "17945716650407448",
-    "permalink": "https://www.instagram.com/reel/DgdXAmLTTCB/"
-   },
-   "peaucellier": {
-    "media_id": "18034181549856906",
-    "permalink": "https://www.instagram.com/reel/DgdXBK4CWud/"
-   }
+   "geneva": [
+    {
+     "media_id": "18350073346262643",
+     "permalink": "https://www.instagram.com/reel/DgdW4gWsVi6/"
+    },
+    {
+     "media_id": "18106632041385119",
+     "permalink": "https://www.instagram.com/reel/DgdX-gehPSa/"
+    }
+   ],
+   "cam": [
+    {
+     "media_id": "18175242241461560",
+     "permalink": "https://www.instagram.com/reel/DgdXAdNTAgM/"
+    },
+    {
+     "media_id": "18048262886642329",
+     "permalink": "https://www.instagram.com/reel/DgdX-qGoaxh/"
+    }
+   ],
+   "ratchet": [
+    {
+     "media_id": "18192445831365121",
+     "permalink": "https://www.instagram.com/reel/DgdXB0tBSDp/"
+    },
+    {
+     "media_id": "18349628947253187",
+     "permalink": "https://www.instagram.com/reel/DgdX-cctxZi/"
+    }
+   ],
+   "scotch": [
+    {
+     "media_id": "18146438488722452",
+     "permalink": "https://www.instagram.com/reel/DgdXBUrACW-/"
+    },
+    {
+     "media_id": "17992386132087743",
+     "permalink": "https://www.instagram.com/reel/DgdX-qRIEGm/"
+    }
+   ],
+   "steering": [
+    {
+     "media_id": "18156220879472359",
+     "permalink": "https://www.instagram.com/reel/DgdXAqmBXyE/"
+    },
+    {
+     "media_id": "18223570612345015",
+     "permalink": "https://www.instagram.com/reel/DgdX-1LISDy/"
+    }
+   ],
+   "wiper": [
+    {
+     "media_id": "18480751720115184",
+     "permalink": "https://www.instagram.com/reel/DgdXDP5Bv9q/"
+    },
+    {
+     "media_id": "18366768166247342",
+     "permalink": "https://www.instagram.com/reel/DgdYC47RfMe/"
+    }
+   ],
+   "quickreturn": [
+    {
+     "media_id": "17927422710449239",
+     "permalink": "https://www.instagram.com/reel/DgdXA-mo9yL/"
+    },
+    {
+     "media_id": "18429590422154143",
+     "permalink": "https://www.instagram.com/reel/DgdYBtDt4Jp/"
+    }
+   ],
+   "watt": [
+    {
+     "media_id": "17945716650407448",
+     "permalink": "https://www.instagram.com/reel/DgdXAmLTTCB/"
+    },
+    {
+     "media_id": "18123988465985637",
+     "permalink": "https://www.instagram.com/reel/DgdX-5OopkB/"
+    }
+   ],
+   "peaucellier": [
+    {
+     "media_id": "18034181549856906",
+     "permalink": "https://www.instagram.com/reel/DgdXBK4CWud/"
+    },
+    {
+     "media_id": "18121335527044656",
+     "permalink": "https://www.instagram.com/reel/DgdX-wDx5-T/"
+    }
+   ]
   }
  }
 }
