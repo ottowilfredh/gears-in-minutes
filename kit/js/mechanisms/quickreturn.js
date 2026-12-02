@@ -58,7 +58,7 @@ export default {
   plot: { label: 'Ram position vs crank angle', x: (phi) => phi / 360, y: (phi) => ramX(0) - ramX(phi), yUnit: 'travel', xTicks: ['0°', 'crank angle', '360°'], yMin: 3.8 },
   chart: { label: 'Cycle chart', note: 'Drag to scrub one turn: two thirds cutting, one third returning.', markers: [] },
   layers: [{ key: 'frame', label: 'Frame', on: true }],
-  view: { target: [-0.95, 1.3, 0], dir: [1.2, 1.3, 6.4], radius: 3.0, radiusFigure: 2.85, radiusCompact: 2.7, minDist: 5, maxDist: 30,
+  view: { target: [-1.05, 1.3, 0], dir: [0.9, 1.3, 6.4], radius: 3.2, radiusFigure: 3.05, radiusCompact: 3.25, minDist: 5, maxDist: 30,
           box: [[-4.05, -0.45, -0.4], [2.15, 3.15, 0.4]] },
   compactCallouts: [1, 3, 5, 6],
 
