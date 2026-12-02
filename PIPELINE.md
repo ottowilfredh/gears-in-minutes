@@ -126,3 +126,13 @@ with `brandingSettings.image.bannerExternalUrl`, always resending the existing `
 
 Update `topics.json` entries with `status: "uploaded"`, `video_id`, `url`, `publish_at`. Commit and push to `main`.
 Finish with a short report: theme, the 4 titles with links and publish times, anything that failed, ElevenLabs credits used.
+
+## Instagram Reels (format note)
+
+Instagram's Reels UI covers the top (~220 px), the bottom caption (~420 px) and the right-hand buttons, and the feed crops Reels to 4:5. The Shorts frame fills the screen edge to edge, so for Instagram re-encode it into the safe zone:
+
+```bash
+ffmpeg -i in.mp4 -vf "scale=670:1190:flags=lanczos,pad=1080:1920:205:300:color=0xe6e9f0,format=yuv420p" -r 30 -c:v libx264 -profile:v high -crf 20 -maxrate 8M -bufsize 16M -c:a aac -b:a 128k -ar 48000 -movflags +faststart out.mp4
+```
+
+Account: `instagram_pendom-clap` (@gearsinminutes) only, never the storychalkai connections. The Graph API cannot delete posts. Records: `uploads/instagram.json`.
