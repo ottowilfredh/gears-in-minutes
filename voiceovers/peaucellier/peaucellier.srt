@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:10,488
+Most linkages only draw an almost straight line. In 1864, a French army officer, Charles Peaucellier, found one that is perfectly straight.
+
+2
+00:00:10,900 --> 00:00:17,662
+As the input arm swings up, the diamond of four equal bars folds, and its far corner slides straight up.
+
+3
+00:00:19,900 --> 00:00:26,657
+Swing it back down, and the diamond opens again. The tip slides back along exactly the same straight line.
+
+4
+00:00:28,900 --> 00:00:35,887
+The two long arms and the diamond turn a circle into a straight line, using a geometry trick called inversion.
+
+5
+00:00:36,400 --> 00:00:43,264
+Swing it faster, and the line stays dead straight. No rails, no guides, only pins and bars.
+
+6
+00:00:43,800 --> 00:00:48,387
+Seven bars, one perfect line. That's the Peaucellier linkage.
+

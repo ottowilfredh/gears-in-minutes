@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,749
+How do you make a point move in a straight line using only parts that swing in circles? James Watt solved it for his steam engine.
+
+2
+00:00:08,200 --> 00:00:15,253
+As the axle rises, the two long arms swing in opposite directions, and the short link between them tilts.
+
+3
+00:00:16,800 --> 00:00:24,874
+As it drops, everything swings back. The arm ends trace curves, but the center of the link stays on a nearly straight line.
+
+4
+00:00:25,300 --> 00:00:30,070
+The two curves bend opposite ways, so their errors cancel right in the middle.
+
+5
+00:00:30,600 --> 00:00:37,656
+Bounce faster, and it still holds the axle centered. Some race cars use exactly this to locate the rear axle.
+
+6
+00:00:38,200 --> 00:00:41,984
+Two circles make a straight line. That's Watt's linkage.
+
