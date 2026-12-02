@@ -43,6 +43,12 @@ Add the theme and slugs to `topics.json` (status `planned`) before building.
 
 ## 3. Narration (ElevenLabs connector)
 
+- **Check the geometry before writing narration** (lesson from 2026-12-02): run the kinematics numerically (node or python) and confirm
+  every claim (ratios, straightness, which side a path bulges, which phase is longer) before generating speech. A Chebyshev
+  lambda leg was dropped after its narration was made, because the foot path did not match the walking story.
+- Reusable helpers: `kit/js/mechanisms/lib/linkage.js` (circle intersection, bars, pins) and `kit/tools/clips/make_plan.py`
+  (writes the continuous-play plan and the voiceover spec from cue times and `voiceovers/<slug>/lines.txt`).
+
 - 6 lines, ~6 to 9 s each, taken from the page's own text: line 1 = the headline question + lede; lines 2..k = one per phase
   (from the phase `text`); then one line for running at speed (the input hint) and a closing line (the chart note / takeaway, ending with the mechanism's name).
 - Voice: `GQQpeRnV5mCWTgxKhGo5` ("Ryan - American Documentary Narrator"), model `eleven_v4`, `generations_count: 1`.

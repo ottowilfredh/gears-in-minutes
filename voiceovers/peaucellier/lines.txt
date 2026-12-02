@@ -1,0 +1,6 @@
+Most linkages only draw an almost straight line. In 1864, a French army officer, Charles Peaucellier, found one that is perfectly straight.
+As the input arm swings up, the diamond of four equal bars folds, and its far corner slides straight up.
+Swing it back down, and the diamond opens again. The tip slides back along exactly the same straight line.
+The two long arms and the diamond turn a circle into a straight line, using a geometry trick called inversion.
+Swing it faster, and the line stays dead straight. No rails, no guides, only pins and bars.
+Seven bars, one perfect line. That's the Peaucellier linkage.

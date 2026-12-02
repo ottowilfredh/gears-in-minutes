@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,161
+How does one motor spinning in a circle make a wiper swing back and forth? Four bars and four pins.
+
+2
+00:00:07,600 --> 00:00:14,965
+The motor turns a short crank. A long rod drags the wiper's pivot arm, and the blade sweeps across the glass.
+
+3
+00:00:16,300 --> 00:00:23,157
+Past the turn, the crank keeps spinning the same way, but now the rod pushes back, and the blade returns.
+
+4
+00:00:25,100 --> 00:00:33,308
+The blade slows down and stops at each end of the sweep, without the motor ever reversing. Engineers call this a crank rocker.
+
+5
+00:00:33,800 --> 00:00:39,961
+Speed up the motor, and the wipers speed up. Almost every car uses this same four bar trick.
+
+6
+00:00:40,500 --> 00:00:45,661
+Spin in, swing out. That's the four bar linkage behind your windshield wipers.
+

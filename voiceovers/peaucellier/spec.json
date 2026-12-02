@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    10.9,
+    19.9,
+    28.9,
+    36.4,
+    43.8
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Most linkages only draw an almost straight line. In 1864, a French army officer, Charles Peaucellier, found one that is perfectly straight."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "As the input arm swings up, the diamond of four equal bars folds, and its far corner slides straight up."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Swing it back down, and the diamond opens again. The tip slides back along exactly the same straight line."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "The two long arms and the diamond turn a circle into a straight line, using a geometry trick called inversion."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Swing it faster, and the line stays dead straight. No rails, no guides, only pins and bars."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Seven bars, one perfect line. That's the Peaucellier linkage."
+    }
+  ]
+}

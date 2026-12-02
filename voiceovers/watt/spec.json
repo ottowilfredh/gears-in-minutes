@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.2,
+    16.8,
+    25.3,
+    30.6,
+    38.2
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How do you make a point move in a straight line using only parts that swing in circles? James Watt solved it for his steam engine."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "As the axle rises, the two long arms swing in opposite directions, and the short link between them tilts."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "As it drops, everything swings back. The arm ends trace curves, but the center of the link stays on a nearly straight line."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "The two curves bend opposite ways, so their errors cancel right in the middle."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Bounce faster, and it still holds the axle centered. Some race cars use exactly this to locate the rear axle."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Two circles make a straight line. That's Watt's linkage."
+    }
+  ]
+}

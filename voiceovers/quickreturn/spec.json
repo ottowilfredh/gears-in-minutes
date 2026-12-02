@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.2,
+    15.4,
+    21.6,
+    28.9,
+    35.4
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Why does a metal shaper cut slowly, then snap back fast? A spinning pin in a slotted arm."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "On the cutting stroke, the crank pin travels the long way round, swinging the arm and pushing the cutting tool slowly through the metal."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "The motor never changes speed. The difference comes only from where the arm's pivot sits."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Then the pin takes the short way back. The same swing happens in half the time, so the tool races home."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Turn the crank faster, and both strokes speed up, but the return is always twice as quick."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Slow where it works, fast where it doesn't. That's the quick return mechanism."
+    }
+  ]
+}

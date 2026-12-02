@@ -1,0 +1,6 @@
+Why does a metal shaper cut slowly, then snap back fast? A spinning pin in a slotted arm.
+On the cutting stroke, the crank pin travels the long way round, swinging the arm and pushing the cutting tool slowly through the metal.
+The motor never changes speed. The difference comes only from where the arm's pivot sits.
+Then the pin takes the short way back. The same swing happens in half the time, so the tool races home.
+Turn the crank faster, and both strokes speed up, but the return is always twice as quick.
+Slow where it works, fast where it doesn't. That's the quick return mechanism.

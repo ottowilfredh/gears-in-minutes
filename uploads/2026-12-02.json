@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-02",
+  "theme": "Linkages",
+  "videos": [
+    {
+      "n": 1,
+      "slug": "wiper",
+      "local": "09:00 (after quota reset)",
+      "title": "How One Motor Makes Your Wipers Swing: the Four-Bar Linkage #shorts",
+      "description": "The wiper motor only ever spins one way, yet the blade sweeps back and forth. Four bars and four pins do the trick.\n\n\u2022 The motor turns a short crank, and a long coupler rod drags the rocker lever on the wiper spindle.\n\u2022 Past each turning point the crank keeps going the same way, but now the rod pushes the lever back and the blade returns.\n\u2022 The blade slows to a stop at each end of its 84 degree sweep without the motor ever reversing. This is a crank-rocker four-bar linkage.\n\nThe same four-bar idea runs bicycle pedals, car suspensions, oil pumps and folding mechanisms.\n\nEvery Short on Gears in Minutes is a moving engineering drawing of a real mechanism, built in code with real kinematics. New mechanisms every day.\n\nNarration: AI voice.\n\n#wipers #fourbarlinkage #mechanism #howitworks #mechanicalengineering #cars #automotive #kinematics #stem #shorts",
+      "tags": [
+        "windshield wiper",
+        "how wipers work",
+        "four bar linkage",
+        "crank rocker",
+        "linkage",
+        "wiper motor",
+        "kinematics",
+        "how it works",
+        "mechanism",
+        "mechanical engineering",
+        "engineering",
+        "automotive",
+        "cars",
+        "physics",
+        "STEM",
+        "3D animation",
+        "shorts"
+      ]
+    },
+    {
+      "n": 2,
+      "slug": "quickreturn",
+      "local": "13:00",
+      "title": "Why a Shaper Cuts Slow and Returns Fast: the Quick-Return Mechanism #shorts",
+      "description": "A metal shaper cuts slowly, then snaps back twice as fast, with a motor that never changes speed.\n\n\u2022 On the cutting stroke the crank pin travels the long way round the gear, 240 degrees, swinging the slotted arm slowly.\n\u2022 On the return it takes the short way back, 120 degrees, so the same swing happens in half the time.\n\u2022 The 2 to 1 ratio comes only from where the arm's pivot sits under the crank.\n\nQuick-return mechanisms were used in shapers, slotting machines and power hacksaws.\n\nEvery Short on Gears in Minutes is a moving engineering drawing of a real mechanism, built in code with real kinematics. New mechanisms every day.\n\nNarration: AI voice.\n\n#quickreturn #shaper #mechanism #howitworks #mechanicalengineering #machining #engineering #kinematics #stem #shorts",
+      "tags": [
+        "quick return mechanism",
+        "crank and slotted lever",
+        "shaper machine",
+        "metal shaper",
+        "machining",
+        "machine tools",
+        "kinematics",
+        "how it works",
+        "mechanism",
+        "mechanical engineering",
+        "engineering",
+        "manufacturing",
+        "physics",
+        "STEM",
+        "3D animation",
+        "shorts"
+      ]
+    },
+    {
+      "n": 3,
+      "slug": "watt",
+      "local": "17:00",
+      "title": "How Two Swinging Arms Draw a Straight Line: Watt's Linkage #shorts",
+      "description": "James Watt needed his steam engine's piston rod to move in a straight line using only parts that swing in circles. His answer is three bars.\n\n\u2022 As the axle rises, the two long arms swing in opposite directions and the short centre link tilts.\n\u2022 Each arm end moves on a curve, but the two curves bend opposite ways.\n\u2022 Their errors cancel at the middle of the link, which stays on a nearly straight vertical line. Here the sideways drift is under 3 mm over 34 cm of travel.\n\nToday Watt's linkage locates the rear axle of some race cars and trucks.\n\nEvery Short on Gears in Minutes is a moving engineering drawing of a real mechanism, built in code with real kinematics. New mechanisms every day.\n\nNarration: AI voice.\n\n#wattslinkage #jameswatt #mechanism #howitworks #mechanicalengineering #suspension #cars #engineering #stem #shorts",
+      "tags": [
+        "watts linkage",
+        "james watt",
+        "straight line mechanism",
+        "rear axle",
+        "suspension",
+        "race car suspension",
+        "linkage",
+        "steam engine",
+        "how it works",
+        "mechanism",
+        "mechanical engineering",
+        "engineering",
+        "kinematics",
+        "physics",
+        "STEM",
+        "3D animation",
+        "shorts"
+      ]
+    },
+    {
+      "n": 4,
+      "slug": "peaucellier",
+      "local": "21:00",
+      "title": "Seven Bars That Draw a Perfectly Straight Line: the Peaucellier Linkage #shorts",
+      "description": "Every joint here turns in a circle, yet one corner moves on an exactly straight line. Charles Peaucellier found it in 1864.\n\n\u2022 The input arm keeps one corner of the diamond on a circle that passes through the fixed pivot.\n\u2022 The two long arms and the diamond of four equal bars keep OD times OP constant.\n\u2022 That geometric inversion turns the circle into a perfectly straight line for the tip. No rails, no guides.\n\nBefore precise machine tools, exact straight-line linkages like this were a way to guide motion without a slide.\n\nEvery Short on Gears in Minutes is a moving engineering drawing of a real mechanism, built in code with real kinematics. New mechanisms every day.\n\nNarration: AI voice.\n\n#peaucellier #linkage #geometry #mechanism #howitworks #mechanicalengineering #math #engineering #stem #shorts",
+      "tags": [
+        "peaucellier linkage",
+        "peaucellier lipkin",
+        "straight line mechanism",
+        "inversion",
+        "geometry",
+        "linkage",
+        "math",
+        "kinematics",
+        "how it works",
+        "mechanism",
+        "mechanical engineering",
+        "engineering",
+        "physics",
+        "STEM",
+        "3D animation",
+        "shorts"
+      ]
+    }
+  ]
+}
