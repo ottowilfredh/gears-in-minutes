@@ -93,8 +93,18 @@ Then `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with categoryId `27`, `privacyStatus: "pri
 - title: `How <thing> <does its job>: the <Mechanism Name> #shorts` (<= 100 chars)
 - description: 1 hook sentence, 3 bullet facts (from the phase texts), 1 line "where else it is used", the channel line
   ("Every Short on Gears in Minutes is a moving engineering drawing of a real mechanism, built in code with real kinematics. New mechanisms every day."),
-  `Narration: AI voice.`, then 8 to 10 hashtags ending in `#shorts`.
-- tags: 14 to 18 specific + general tags (see the Geneva upload in `topics.json`).
+  then the links block below, `Narration: AI voice.`, then 8 to 10 hashtags ending in `#gearsinminutes #shorts`.
+  Links block (see `uploads/refresh-2026-12-02.json` for the exact text):
+  `More <theme>: https://www.youtube.com/playlist?list=<theme playlist>` /
+  `Every mechanism so far: https://www.youtube.com/playlist?list=PLbbYxe3QxXy8` /
+  `Subscribe for a new machine every day: https://www.youtube.com/@gearsinminutes?sub_confirmation=1`
+- tags: 14 to 18 specific + general tags, ending with `gears in minutes`, `shorts` (total under 480 characters).
+
+### Playlists (every video)
+Playlist IDs live in `topics.json` -> `playlists`. Add each new video to "Every Mechanism, Explained in a Minute"
+(`PLbbYxe3QxXy8`) and to its theme playlist; for a new theme, first `YOUTUBE_CREATE_PLAYLIST` (public, account
+`youtube_peaker-houri`) and record its ID. Add items ONE AT A TIME per playlist (`YOUTUBE_ADD_VIDEO_TO_PLAYLIST`):
+parallel inserts into the same playlist fail with 409 SERVICE_UNAVAILABLE. Check with `YOUTUBE_LIST_PLAYLIST_ITEMS` before retrying.
 
 Publishing times (Europe/Berlin): video 1 09:00, 2 13:00, 3 17:00, 4 21:00.
 Do NOT schedule with `proxy_execute`: it has no account argument and acts on whichever YouTube account is the Composio
@@ -107,7 +117,7 @@ is the default, and always pass `account` explicitly.
 1. `cd kit && python3 tools/brand_capture.py ../brand/renders <slug>:<theta>[:p]` for each new mechanism (a clear, mid-motion angle).
 2. Add `"<slug>": "Short title with one <em>red italic</em> phrase"` to `brand/thumbs.json`, serve `brand/` on :9090
    (`python3 -m http.server 9090 --bind 127.0.0.1`), run `python3 render.py` there, commit and push `brand/`.
-3. After upload: `YOUTUBE_UPDATE_THUMBNAIL` (account `youtube_peaker-houri`) with
+3. After upload (one call per video, not 9 at once: YouTube answers 429 when thumbnails are set in bulk): `YOUTUBE_UPDATE_THUMBNAIL` (account `youtube_peaker-houri`) with
    `https://raw.githubusercontent.com/ottowilfredh/gears-in-minutes/main/brand/thumbs/<slug>.jpg`.
 Channel banner and logo live in `brand/` (banner applied via `YOUTUBE_UPLOAD_CHANNEL_BANNER` + `YOUTUBE_UPDATE_CHANNEL`
 with `brandingSettings.image.bannerExternalUrl`, always resending the existing `brandingSettings.channel` fields).
