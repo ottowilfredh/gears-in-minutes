@@ -162,6 +162,23 @@ function logo4(v) {
   return `<svg width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><rect width="${S}" height="${S}" fill="${bg}"/>${grid}${body}</svg>`;
 }
 
+
+function logo5(c) {
+  const S = 800;
+  const P = {
+    blue:  { bg: '#1d4f91', grid: 'rgba(255,255,255,.10)', line: '#ffffff', g: '#ffc857', dot: '#e5482f', fill: '#1d4f91' },
+    paper: { bg: '#f8f9fb', grid: 'rgba(70,110,160,.13)', line: '#161b26', g: '#e5482f', dot: '#e5482f', fill: '#ffffff' },
+    red:   { bg: '#e5482f', grid: 'rgba(255,255,255,.12)', line: '#f4f1ea', g: '#161b26', dot: '#161b26', fill: '#f4f1ea' },
+  }[c];
+  const grid = Array.from({ length: 21 }, (_, k) => `<line x1="${k * 40}" y1="0" x2="${k * 40}" y2="${S}" stroke="${P.grid}" stroke-width="${k % 5 ? 1 : 2}"/><line x1="0" y1="${k * 40}" x2="${S}" y2="${k * 40}" stroke="${P.grid}" stroke-width="${k % 5 ? 1 : 2}"/>`).join('');
+  const cx = 480, cy = 360, r = 170;
+  return `<svg width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><rect width="${S}" height="${S}" fill="${P.bg}"/>${grid}
+    <path d="M${cx - r} ${cy} L200 ${cy} L200 560" fill="none" stroke="${P.line}" stroke-width="20" stroke-linejoin="round"/>
+    <circle cx="200" cy="580" r="34" fill="${P.dot}"/>
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="${P.fill}" stroke="${P.line}" stroke-width="26"/>
+    <text x="${cx}" y="${cy + 112}" text-anchor="middle" font-family="Instrument Serif, serif" font-style="italic" font-size="330" fill="${P.g}">G</text></svg>`;
+}
+
 const root = document.getElementById('root');
 if (mode === 'logo') {
   document.body.style.width = '800px'; document.body.style.height = '800px';
@@ -178,6 +195,10 @@ if (mode === 'logo3') {
 if (mode === 'logo4') {
   document.body.style.width = '800px'; document.body.style.height = '800px';
   root.innerHTML = logo4(q.get('v'));
+}
+if (mode === 'logo5') {
+  document.body.style.width = '800px'; document.body.style.height = '800px';
+  root.innerHTML = logo5(q.get('c'));
 }
 if (mode === 'banner') {
   document.body.style.width = '2560px'; document.body.style.height = '1440px';
