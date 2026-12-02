@@ -40,10 +40,53 @@ function gearSVG(size, teeth = 10) {
     <circle cx="${c}" cy="${c}" r="${size * 0.03}" fill="#161b26"/>
   </svg>`;
 }
+
+function gearPath(cx, cy, ro, ri, teeth, rot = 0) {
+  let d = ''; const N = teeth * 4;
+  for (let k = 0; k <= N; k++) {
+    const a = (k / N) * Math.PI * 2 + rot, r = (k % 4 === 1 || k % 4 === 2) ? ro : ri;
+    d += (k ? 'L' : 'M') + (cx + r * Math.cos(a)).toFixed(1) + ' ' + (cy + r * Math.sin(a)).toFixed(1);
+  }
+  return d + 'Z';
+}
+function clockFace(cx, cy, r, ink, face, hand, minute = 10) {
+  const ticks = Array.from({ length: 12 }, (_, k) => { const a = k * Math.PI / 6, r1 = r * 0.74, r2 = r * (k % 3 ? 0.86 : 0.94);
+    return `<line x1="${cx + r1 * Math.cos(a)}" y1="${cy + r1 * Math.sin(a)}" x2="${cx + r2 * Math.cos(a)}" y2="${cy + r2 * Math.sin(a)}" stroke="${ink}" stroke-width="${r * 0.07}" stroke-linecap="round"/>`; }).join('');
+  const ha = -Math.PI / 2 + Math.PI * 2 * (minute / 60);
+  return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${face}" stroke="${ink}" stroke-width="${r * 0.09}"/>${ticks}
+    <line x1="${cx}" y1="${cy}" x2="${cx + r * 0.7 * Math.cos(ha)}" y2="${cy + r * 0.7 * Math.sin(ha)}" stroke="${hand}" stroke-width="${r * 0.14}" stroke-linecap="round"/>
+    <line x1="${cx}" y1="${cy}" x2="${cx}" y2="${cy - r * 0.46}" stroke="${ink}" stroke-width="${r * 0.14}" stroke-linecap="round"/>
+    <circle cx="${cx}" cy="${cy}" r="${r * 0.13}" fill="${ink}"/>`;
+}
+function logo2(v) {
+  const S = 800;
+  // big gear (clock) + small gear meshing at 45 degrees, whole group centred inside the round crop
+  const B = { x: 335, y: 335, ro: 215, ri: 182, t: 14 }, sm = { ro: 118, ri: 90, t: 8 };
+  const ang = Math.PI / 4, dist = (B.ro + B.ri) / 2 + (sm.ro + sm.ri) / 2 + 2;
+  const sx = B.x + dist * Math.cos(ang), sy = B.y + dist * Math.sin(ang);
+  const P = {
+    A: { bg: '#161b26', grid: 'rgba(255,255,255,.07)', ink: '#161b26', big: '#f4f1ea', bigInk: '#f4f1ea', face: '#ffffff', small: '#e5482f', smallInk: '#e5482f', hole: '#161b26', hand: '#e5482f', stroke: 10 },
+    B: { bg: '#1d4f91', grid: 'rgba(255,255,255,.10)', ink: '#ffffff', big: 'rgba(255,255,255,.10)', bigInk: '#ffffff', face: 'rgba(255,255,255,.14)', small: '#e5482f', smallInk: '#ffffff', hole: '#1d4f91', hand: '#ffc857', stroke: 10 },
+    C: { bg: '#f8f9fb', grid: 'rgba(70,110,160,.10)', ink: '#161b26', big: '#eef1f5', bigInk: '#161b26', face: '#ffffff', small: '#e5482f', smallInk: '#161b26', hole: '#f8f9fb', hand: '#e5482f', stroke: 13 },
+  }[v];
+  const bigRot = ang - (3.5 / 4) * (2 * Math.PI / B.t), smRot = ang + Math.PI - (1.5 / 4) * (2 * Math.PI / sm.t);
+  const grid = Array.from({ length: 21 }, (_, k) => `<line x1="${k * 40}" y1="0" x2="${k * 40}" y2="${S}" stroke="${P.grid}" stroke-width="${k % 5 ? 1 : 2}"/><line x1="0" y1="${k * 40}" x2="${S}" y2="${k * 40}" stroke="${P.grid}" stroke-width="${k % 5 ? 1 : 2}"/>`).join('');
+  return `<svg width="${S}" height="${S}" viewBox="0 0 ${S} ${S}"><rect width="${S}" height="${S}" fill="${P.bg}"/>${grid}
+    <path d="${gearPath(sx, sy, sm.ro, sm.ri, sm.t, smRot)}" fill="${P.small}" stroke="${P.smallInk}" stroke-width="${P.stroke}" stroke-linejoin="round"/>
+    <circle cx="${sx}" cy="${sy}" r="${sm.ri * 0.4}" fill="${P.hole}" stroke="${P.smallInk}" stroke-width="${P.stroke * 0.8}"/>
+    <path d="${gearPath(B.x, B.y, B.ro, B.ri, B.t, bigRot)}" fill="${P.big}" stroke="${P.bigInk}" stroke-width="${P.stroke}" stroke-linejoin="round"/>
+    ${clockFace(B.x, B.y, B.ri * 0.78, v === 'B' ? '#ffffff' : '#161b26', P.face, P.hand)}
+  </svg>`;
+}
+
 const root = document.getElementById('root');
 if (mode === 'logo') {
   document.body.style.width = '800px'; document.body.style.height = '800px';
   root.innerHTML = `<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">${gearSVG(600, 10)}</div>`;
+}
+if (mode === 'logo2') {
+  document.body.style.width = '800px'; document.body.style.height = '800px';
+  root.innerHTML = logo2(q.get('v'));
 }
 if (mode === 'banner') {
   document.body.style.width = '2560px'; document.body.style.height = '1440px';
