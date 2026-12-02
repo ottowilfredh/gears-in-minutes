@@ -1,0 +1,70 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#f8f9fb; --ink:#161b26; --ink2:#4a5263; --red:#e5482f; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background: var(--paper); font-family: Geist, sans-serif; color: var(--ink); overflow: hidden; }
+  .grid { position:absolute; inset:0;
+    background-image: linear-gradient(rgba(70,110,160,.11) 2px, transparent 2px), linear-gradient(90deg, rgba(70,110,160,.11) 2px, transparent 2px),
+      linear-gradient(rgba(70,110,160,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(70,110,160,.06) 1px, transparent 1px);
+    background-size: 200px 200px, 200px 200px, 40px 40px, 40px 40px; }
+  em { color: var(--red); font-style: italic; }
+  .serif { font-family: 'Instrument Serif', serif; font-weight: 400; }
+  .mono { font-family: 'Geist Mono', monospace; }
+  img { position:absolute; }
+</style></head>
+<body>
+<div class="grid"></div>
+<div id="root"></div>
+<script>
+const q = new URLSearchParams(location.search), mode = q.get('mode');
+const R = (n) => `renders/${n}.png`;
+function gearSVG(size, teeth = 10) {
+  const c = size / 2, ro = size * 0.47, ri = size * 0.39, rh = size * 0.27;
+  let d = '';
+  const N = teeth * 4;
+  for (let k = 0; k <= N; k++) {
+    const a = (k / N) * Math.PI * 2 - Math.PI / 2, r = (k % 4 === 1 || k % 4 === 2) ? ro : ri;
+    d += (k ? 'L' : 'M') + (c + r * Math.cos(a)).toFixed(1) + ' ' + (c + r * Math.sin(a)).toFixed(1);
+  }
+  const ticks = Array.from({ length: 12 }, (_, k) => { const a = k * Math.PI / 6; const r1 = rh * 0.78, r2 = rh * (k % 3 ? 0.88 : 0.95);
+    return `<line x1="${c + r1 * Math.cos(a)}" y1="${c + r1 * Math.sin(a)}" x2="${c + r2 * Math.cos(a)}" y2="${c + r2 * Math.sin(a)}" stroke="#161b26" stroke-width="${size * 0.012}" stroke-linecap="round"/>`; }).join('');
+  const ha = -Math.PI / 2 + Math.PI * 2 * (10 / 60);
+  return `<svg width="${size}" height="${size}" viewBox="0 0 ${size} ${size}">
+    <path d="${d}Z" fill="#eef1f5" stroke="#161b26" stroke-width="${size * 0.022}" stroke-linejoin="round"/>
+    <circle cx="${c}" cy="${c}" r="${rh}" fill="#ffffff" stroke="#161b26" stroke-width="${size * 0.018}"/>
+    ${ticks}
+    <line x1="${c}" y1="${c}" x2="${c + rh * 0.72 * Math.cos(ha)}" y2="${c + rh * 0.72 * Math.sin(ha)}" stroke="#e5482f" stroke-width="${size * 0.03}" stroke-linecap="round"/>
+    <line x1="${c}" y1="${c}" x2="${c}" y2="${c - rh * 0.48}" stroke="#161b26" stroke-width="${size * 0.03}" stroke-linecap="round"/>
+    <circle cx="${c}" cy="${c}" r="${size * 0.03}" fill="#161b26"/>
+  </svg>`;
+}
+const root = document.getElementById('root');
+if (mode === 'logo') {
+  document.body.style.width = '800px'; document.body.style.height = '800px';
+  root.innerHTML = `<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">${gearSVG(600, 10)}</div>`;
+}
+if (mode === 'banner') {
+  document.body.style.width = '2560px'; document.body.style.height = '1440px';
+  const imgs = [['wiper', 30, 490, 450], ['peaucellier', 2110, 500, 410],
+                ['steering', 150, 990, 400], ['watt', 1920, 1010, 540], ['quickreturn', 140, 90, 450], ['scotch', 1960, 130, 440]];
+  root.innerHTML = imgs.map(([n, x, y, w]) => `<img src="${R(n)}" style="left:${x}px;top:${y}px;width:${w}px;opacity:${(y > 400 && y < 940) ? 1 : 0.5}">`).join('') +
+    `<div style="position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;align-items:center;gap:56px;padding:0 70px;background:rgba(248,249,251,.86)">
+       <div style="flex:none">${gearSVG(330, 10)}</div>
+       <div><div class="serif" style="font-size:168px;line-height:.95;letter-spacing:-2px">Gears in <em>Minutes</em></div>
+            <div class="mono" style="font-size:36px;color:#4a5263;margin-top:26px">Real machines as moving engineering drawings</div>
+            <div class="mono" style="font-size:30px;color:#8a93a3;margin-top:12px">New Shorts every day &nbsp;·&nbsp; one theme, four mechanisms</div></div>
+     </div>`;
+}
+if (mode === 'thumb') {
+  document.body.style.width = '1080px'; document.body.style.height = '1920px';
+  const slug = q.get('slug'), title = q.get('title');
+  root.innerHTML = `<div class="serif" style="position:absolute;left:70px;right:70px;top:150px;font-size:118px;line-height:1.0;letter-spacing:-1px">${title}</div>
+    <div style="position:absolute;left:0;right:0;top:640px;bottom:300px;display:flex;align-items:center;justify-content:center">
+      <img src="${R(slug)}" style="position:static;max-width:960px;max-height:100%;object-fit:contain"></div>
+    <div style="position:absolute;left:70px;bottom:110px;display:flex;align-items:center;gap:26px">${gearSVG(120, 10)}
+      <div class="serif" style="font-size:72px">Gears in <em>Minutes</em></div></div>`;
+}
+document.fonts.ready.then(() => { document.body.dataset.ready = '1'; });
+</script></body></html>
