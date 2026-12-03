@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,165
+A chainsaw engine has no valves and no camshaft, yet it fires on every single turn. Here's how.
+
+2
+00:00:07,800 --> 00:00:14,978
+The spark fires, and the burning gas drives the piston down, squeezing the fresh mix waiting in the crankcase below.
+
+3
+00:00:15,580 --> 00:00:26,890
+Near the bottom, it uncovers the exhaust port, and the burnt gas rushes out. Then the transfer port opens, and fresh mix flows up from the crankcase, pushing the last exhaust out.
+
+4
+00:00:29,500 --> 00:00:35,856
+Rising again, it covers both ports and squeezes the new charge, while the crankcase sucks in the next one.
+
+5
+00:00:37,270 --> 00:00:45,350
+Open the throttle, and it fires on every turn. That's why small two-strokes are so loud, and so strong for their size.
+
+6
+00:00:45,900 --> 00:00:50,561
+Two strokes, one turn, one bang. That's the two-stroke engine.
+

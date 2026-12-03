@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,866
+What if an engine had no pistons at all? Here, a rounded triangle rolls around inside a peanut-shaped housing.
+
+2
+00:00:08,500 --> 00:00:16,599
+Intake. As the rotor turns, the space between one face and the housing grows, and pulls air and fuel in through the port.
+
+3
+00:00:18,180 --> 00:00:25,098
+Compression. The next tip seals the port, and the chamber is carried round to the narrow waist and squeezed.
+
+4
+00:00:27,850 --> 00:00:37,063
+Power. The spark plug fires. The burning gas pushes on the rotor face, and because the rotor sits off-center, the push turns the shaft.
+
+5
+00:00:37,530 --> 00:00:44,417
+Exhaust. The leading tip uncovers the exhaust port, and the shrinking chamber pushes the burnt gas out.
+
+6
+00:00:44,950 --> 00:00:52,945
+All three faces do this in turn, and the shaft spins three times for each turn of the rotor. That's the Wankel rotary engine.
+

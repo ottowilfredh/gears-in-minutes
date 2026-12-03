@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,605
+How does steam spin a wheel? It pushes a piston both ways, and a sliding valve decides which side gets the steam.
+
+2
+00:00:08,200 --> 00:00:16,790
+The valve slides down. Steam rushes in above the piston and pushes it down, while the used steam below escapes to the exhaust.
+
+3
+00:00:17,400 --> 00:00:25,618
+At the bottom, the valve has moved up. Now steam enters underneath and pushes the piston back up, and the top side exhausts.
+
+4
+00:00:26,200 --> 00:00:36,437
+The valve is driven by an eccentric, an off-center disc on the crankshaft, set a quarter turn ahead of the crank. So the valve always switches just in time.
+
+5
+00:00:36,950 --> 00:00:43,388
+Open the steam, and it runs faster. The valve keeps perfect time, because the engine drives it itself.
+
+6
+00:00:43,900 --> 00:00:48,012
+Two pushes for every turn. That's the slide valve steam engine.
+

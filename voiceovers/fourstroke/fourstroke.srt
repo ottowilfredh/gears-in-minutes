@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,358
+How does a car engine turn petrol into motion? One piston does four jobs, over two turns of the crank.
+
+2
+00:00:07,900 --> 00:00:15,262
+Intake. The piston slides down with the intake valve open, and pulls a mist of air and fuel into the cylinder.
+
+3
+00:00:16,300 --> 00:00:23,792
+Compression. Both valves close, and the piston comes back up, squeezing the mix into about an eighth of the space.
+
+4
+00:00:24,700 --> 00:00:32,040
+Power. Just before the top, the spark plug fires. The burning gas slams the piston down and turns the crank.
+
+5
+00:00:33,100 --> 00:00:40,907
+Exhaust. The exhaust valve opens, and the rising piston pushes the burnt gas out. Then it all starts again.
+
+6
+00:00:41,500 --> 00:00:50,312
+At full speed, this happens fifty times every second. Suck, squeeze, bang, blow. That's the four-stroke engine.
+
