@@ -290,29 +290,142 @@
     {
      "slug": "fourstroke",
      "mechanism": "Four-stroke piston engine (Otto cycle)",
-     "status": "planned"
+     "status": "uploaded",
+     "video_id": "cMCMBmwz54Y",
+     "url": "https://youtube.com/shorts/cMCMBmwz54Y",
+     "title": "How a Car Engine Turns Fuel Into Motion: the Four-Stroke Engine #shorts",
+     "tags": [
+      "four stroke engine",
+      "how an engine works",
+      "otto cycle",
+      "internal combustion engine",
+      "car engine",
+      "piston",
+      "crankshaft",
+      "camshaft",
+      "valves",
+      "spark plug",
+      "intake compression power exhaust",
+      "how it works",
+      "mechanical engineering",
+      "automotive",
+      "engineering",
+      "3D animation",
+      "gears in minutes",
+      "shorts"
+     ],
+     "publish_at": "2026-12-03T11:02:53Z",
+     "thumbnail": "set",
+     "playlists": [
+      "PLVF9lkWS_y6c",
+      "PLbbYxe3QxXy8"
+     ]
     },
     {
      "slug": "twostroke",
      "mechanism": "Two-stroke engine (crankcase scavenged, piston ported)",
-     "status": "planned"
+     "status": "uploaded",
+     "video_id": "6LO48afBwRk",
+     "url": "https://youtube.com/shorts/6LO48afBwRk",
+     "title": "How a Chainsaw Engine Fires Every Turn: the Two-Stroke Engine #shorts",
+     "tags": [
+      "two stroke engine",
+      "2 stroke",
+      "how a two stroke works",
+      "chainsaw engine",
+      "crankcase scavenging",
+      "transfer port",
+      "exhaust port",
+      "reed valve",
+      "piston",
+      "internal combustion engine",
+      "how it works",
+      "mechanical engineering",
+      "engineering",
+      "3D animation",
+      "gears in minutes",
+      "shorts"
+     ],
+     "publish_at": "2026-12-03T12:00:00Z",
+     "thumbnail": "set",
+     "playlists": [
+      "PLVF9lkWS_y6c",
+      "PLbbYxe3QxXy8"
+     ]
     },
     {
      "slug": "wankel",
      "mechanism": "Wankel rotary engine",
-     "status": "planned"
+     "status": "uploaded",
+     "video_id": "VZIyxFUYJuk",
+     "url": "https://youtube.com/shorts/VZIyxFUYJuk",
+     "title": "An Engine With No Pistons: How the Wankel Rotary Engine Works #shorts",
+     "tags": [
+      "wankel engine",
+      "rotary engine",
+      "how a rotary engine works",
+      "wankel rotary",
+      "rotor",
+      "epitrochoid",
+      "eccentric shaft",
+      "rx7",
+      "rx8",
+      "internal combustion engine",
+      "how it works",
+      "mechanical engineering",
+      "automotive",
+      "engineering",
+      "3D animation",
+      "gears in minutes",
+      "shorts"
+     ],
+     "publish_at": "2026-12-03T16:00:00Z",
+     "thumbnail": "set",
+     "playlists": [
+      "PLVF9lkWS_y6c",
+      "PLbbYxe3QxXy8"
+     ]
     },
     {
      "slug": "steam",
      "mechanism": "Double-acting steam engine with D slide valve",
-     "status": "planned"
+     "status": "uploaded",
+     "video_id": "YoBXH5R1mmU",
+     "url": "https://youtube.com/shorts/YoBXH5R1mmU",
+     "title": "How Steam Spins a Wheel: the Slide Valve Steam Engine #shorts",
+     "tags": [
+      "steam engine",
+      "how a steam engine works",
+      "slide valve",
+      "d slide valve",
+      "double acting",
+      "eccentric",
+      "crosshead",
+      "flywheel",
+      "steam locomotive",
+      "industrial revolution",
+      "how it works",
+      "mechanical engineering",
+      "engineering",
+      "3D animation",
+      "gears in minutes",
+      "shorts"
+     ],
+     "publish_at": "2026-12-03T20:00:00Z",
+     "thumbnail": "set",
+     "playlists": [
+      "PLVF9lkWS_y6c",
+      "PLbbYxe3QxXy8"
+     ]
     }
-   ]
+   ],
+   "note": "YouTube quota exhausted at 04:00Z; uploaded 11:03Z after reset (session restarts delayed it). Video 1 public at upload; 2-4 private, made public by send_later at 13:00/17:00/21:00 Berlin."
   }
  ],
  "playlists": {
   "every": "PLbbYxe3QxXy8",
   "Motion converters": "PLQULZxRbngAY",
-  "Linkages": "PLdh3V_mwTac0"
+  "Linkages": "PLdh3V_mwTac0",
+  "Engines": "PLVF9lkWS_y6c"
  }
 }
