@@ -1,0 +1,6 @@
+How does a car engine turn petrol into motion? One piston does four jobs, over two turns of the crank.
+Intake. The piston slides down with the intake valve open, and pulls a mist of air and fuel into the cylinder.
+Compression. Both valves close, and the piston comes back up, squeezing the mix into about an eighth of the space.
+Power. Just before the top, the spark plug fires. The burning gas slams the piston down and turns the crank.
+Exhaust. The exhaust valve opens, and the rising piston pushes the burnt gas out. Then it all starts again.
+At full speed, this happens fifty times every second. Suck, squeeze, bang, blow. That's the four-stroke engine.

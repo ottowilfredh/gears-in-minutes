@@ -7,5 +7,9 @@
  "wiper": "How one motor makes wipers <em>swing</em>",
  "quickreturn": "Cut slow, <em>return fast</em>",
  "watt": "Two arms, <em>one straight line</em>",
- "peaucellier": "Seven bars, <em>a perfect line</em>"
+ "peaucellier": "Seven bars, <em>a perfect line</em>",
+ "fourstroke": "Suck, squeeze, <em>bang, blow</em>",
+ "twostroke": "One turn, <em>one bang</em>",
+ "wankel": "An engine with <em>no pistons</em>",
+ "steam": "Steam that <em>pushes both ways</em>"
 }

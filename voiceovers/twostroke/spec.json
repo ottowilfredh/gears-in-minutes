@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.8,
+    15.58,
+    29.5,
+    37.27,
+    45.9
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "A chainsaw engine has no valves and no camshaft, yet it fires on every single turn. Here's how."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "The spark fires, and the burning gas drives the piston down, squeezing the fresh mix waiting in the crankcase below."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Near the bottom, it uncovers the exhaust port, and the burnt gas rushes out. Then the transfer port opens, and fresh mix flows up from the crankcase, pushing the last exhaust out."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Rising again, it covers both ports and squeezes the new charge, while the crankcase sucks in the next one."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Open the throttle, and it fires on every turn. That's why small two-strokes are so loud, and so strong for their size."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Two strokes, one turn, one bang. That's the two-stroke engine."
+    }
+  ]
+}

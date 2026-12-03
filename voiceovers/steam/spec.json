@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.2,
+    17.4,
+    26.2,
+    36.95,
+    43.9
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does steam spin a wheel? It pushes a piston both ways, and a sliding valve decides which side gets the steam."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "The valve slides down. Steam rushes in above the piston and pushes it down, while the used steam below escapes to the exhaust."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "At the bottom, the valve has moved up. Now steam enters underneath and pushes the piston back up, and the top side exhausts."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "The valve is driven by an eccentric, an off-center disc on the crankshaft, set a quarter turn ahead of the crank. So the valve always switches just in time."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Open the steam, and it runs faster. The valve keeps perfect time, because the engine drives it itself."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Two pushes for every turn. That's the slide valve steam engine."
+    }
+  ]
+}

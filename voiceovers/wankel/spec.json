@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.5,
+    18.18,
+    27.85,
+    37.53,
+    44.95
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "What if an engine had no pistons at all? Here, a rounded triangle rolls around inside a peanut-shaped housing."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Intake. As the rotor turns, the space between one face and the housing grows, and pulls air and fuel in through the port."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Compression. The next tip seals the port, and the chamber is carried round to the narrow waist and squeezed."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Power. The spark plug fires. The burning gas pushes on the rotor face, and because the rotor sits off-center, the push turns the shaft."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Exhaust. The leading tip uncovers the exhaust port, and the shrinking chamber pushes the burnt gas out."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "All three faces do this in turn, and the shaft spins three times for each turn of the rotor. That's the Wankel rotary engine."
+    }
+  ]
+}

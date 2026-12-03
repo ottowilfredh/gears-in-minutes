@@ -282,6 +282,32 @@
      "published_note": "made public 2026-12-02 20:10Z (21:00 Berlin slot)"
     }
    ]
+  },
+  {
+   "date": "2026-12-03",
+   "theme": "Engines",
+   "videos": [
+    {
+     "slug": "fourstroke",
+     "mechanism": "Four-stroke piston engine (Otto cycle)",
+     "status": "planned"
+    },
+    {
+     "slug": "twostroke",
+     "mechanism": "Two-stroke engine (crankcase scavenged, piston ported)",
+     "status": "planned"
+    },
+    {
+     "slug": "wankel",
+     "mechanism": "Wankel rotary engine",
+     "status": "planned"
+    },
+    {
+     "slug": "steam",
+     "mechanism": "Double-acting steam engine with D slide valve",
+     "status": "planned"
+    }
+   ]
   }
  ],
  "playlists": {

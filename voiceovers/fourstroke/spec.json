@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.9,
+    16.3,
+    24.7,
+    33.1,
+    41.5
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a car engine turn petrol into motion? One piston does four jobs, over two turns of the crank."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Intake. The piston slides down with the intake valve open, and pulls a mist of air and fuel into the cylinder."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Compression. Both valves close, and the piston comes back up, squeezing the mix into about an eighth of the space."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Power. Just before the top, the spark plug fires. The burning gas slams the piston down and turns the crank."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Exhaust. The exhaust valve opens, and the rising piston pushes the burnt gas out. Then it all starts again."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "At full speed, this happens fifty times every second. Suck, squeeze, bang, blow. That's the four-stroke engine."
+    }
+  ]
+}
