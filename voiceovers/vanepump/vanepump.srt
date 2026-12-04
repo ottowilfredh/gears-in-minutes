@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:08,139
+How does a power steering pump move oil? Its rotor sits off center in a round case, and its vanes slide in and out.
+
+2
+00:00:08,700 --> 00:00:16,777
+On the inlet side, the gap gets wider. The vanes slide out to follow the wall, the chamber grows, and fluid rushes in.
+
+3
+00:00:17,700 --> 00:00:26,002
+Past the bottom, the gap narrows. The wall pushes the vanes back into their slots, and the shrinking chamber squeezes the fluid out.
+
+4
+00:00:26,700 --> 00:00:33,537
+Spinning flings the vanes outward, so they press on the wall by themselves and keep sealing, even as they wear.
+
+5
+00:00:34,100 --> 00:00:39,653
+Speed it up, and the flow rises. Every turn moves the same four chambers of fluid.
+
+6
+00:00:40,200 --> 00:00:45,285
+Grow, then shrink, four times a turn. That's the rotary vane pump.
+

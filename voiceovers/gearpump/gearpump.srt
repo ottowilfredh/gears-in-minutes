@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,057
+How do two gears pump oil through a car engine? The oil doesn't go between them. It goes around the outside.
+
+2
+00:00:07,600 --> 00:00:15,134
+On the inlet side, the teeth come apart. The space between them grows, and oil flows in to fill each empty gap.
+
+3
+00:00:16,600 --> 00:00:23,679
+Each full gap is sealed between two teeth and the tight wall of the case, and the gear carries it around to the other side.
+
+4
+00:00:25,600 --> 00:00:34,027
+There, the teeth mesh again. A tooth pushes into each gap and squeezes the oil out. The meshed teeth stop it going back.
+
+5
+00:00:34,600 --> 00:00:40,801
+Spin it faster, and the flow goes up. Every turn pushes out exactly the same amount of oil.
+
+6
+00:00:41,400 --> 00:00:48,266
+Fill, carry, squeeze, over and over, on both gears. That's the external gear pump.
+

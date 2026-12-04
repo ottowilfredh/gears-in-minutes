@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,809
+How does an old hand pump pull water up from a well? Two little flaps that only open one way do all the work.
+
+2
+00:00:08,300 --> 00:00:15,952
+Push the handle down, and the piston rises. Its flap is pressed shut, so it lifts the water above it out of the spout.
+
+3
+00:00:17,300 --> 00:00:25,556
+Lift the handle, and the piston sinks. The foot valve drops shut, and the piston's flap opens, so it slides down through the water.
+
+4
+00:00:26,300 --> 00:00:34,583
+It doesn't really suck. Air pressure pushes the well water up behind the piston, and that only works to about seven metres deep.
+
+5
+00:00:35,100 --> 00:00:41,206
+Pump faster, and more water pours out every minute. Every upstroke lifts the same amount.
+
+6
+00:00:41,800 --> 00:00:46,988
+Two flaps, one piston, and the weight of the air. That's the hand lift pump.
+
