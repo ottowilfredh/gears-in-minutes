@@ -411,7 +411,8 @@
       "gears in minutes",
       "shorts"
      ],
-     "publish_at": "2026-12-03T20:00:00Z",
+     "publish_at": "2026-12-04T08:03:00Z",
+     "publish_note": "20:00Z publish failed (quotaExceeded); made public 2026-12-04 08:03Z after quota reset",
      "thumbnail": "set",
      "playlists": [
       "PLVF9lkWS_y6c",
