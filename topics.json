@@ -429,30 +429,56 @@
     {
      "slug": "liftpump",
      "mechanism": "Hand lift pump (piston with flap valve, foot valve)",
-     "status": "rendered"
+     "status": "uploaded",
+     "video_id": "Fesv6KmleGA",
+     "url": "https://youtube.com/shorts/Fesv6KmleGA",
+     "privacy": "public",
+     "playlists": [
+      "PLd1KCx9AIc8w",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-04T14:36:22Z"
     },
     {
      "slug": "gearpump",
      "mechanism": "External gear pump",
-     "status": "rendered"
+     "status": "uploaded",
+     "video_id": "bcNPrCCXKbU",
+     "url": "https://youtube.com/shorts/bcNPrCCXKbU",
+     "privacy": "public",
+     "playlists": [
+      "PLd1KCx9AIc8w",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-04T14:44:00Z"
     },
     {
      "slug": "peristaltic",
      "mechanism": "Peristaltic pump (two rollers, U track)",
-     "status": "rendered"
+     "status": "uploaded",
+     "video_id": "PInjcIgcd0A",
+     "url": "https://youtube.com/shorts/PInjcIgcd0A",
+     "privacy": "private",
+     "playlists": [
+      "PLd1KCx9AIc8w",
+      "PLbbYxe3QxXy8"
+     ]
     },
     {
      "slug": "vanepump",
      "mechanism": "Rotary vane pump (off-centre rotor, 4 vanes)",
      "status": "rendered"
     }
-   ]
+   ],
+   "playlist": "PLd1KCx9AIc8w",
+   "note": "Upload task fired 08:04Z but the session restarted; uploads landed 14:35Z. Lift pump public at upload, gear pump made public 14:44Z (13:00 slot already passed)."
   }
  ],
  "playlists": {
   "every": "PLbbYxe3QxXy8",
   "Motion converters": "PLQULZxRbngAY",
   "Linkages": "PLdh3V_mwTac0",
-  "Engines": "PLVF9lkWS_y6c"
+  "Engines": "PLVF9lkWS_y6c",
+  "Pumps": "PLd1KCx9AIc8w"
  }
 }
