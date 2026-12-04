@@ -222,13 +222,17 @@
   "account": "instagram_pendom-clap (@gearsinminutes, 29729551589991077)",
   "format": "82% fit (instagram branch fit/NN-slug.mp4)",
   "published": {
+   "liftpump": {
+    "media_id": "18084454646381186",
+    "permalink": "https://www.instagram.com/reel/DginJIiB2Lp/",
+    "note": "first container 17878685829662012 failed with ERROR, reposted 20:56Z"
+   },
    "gearpump": {
     "media_id": "18082287377432189",
     "permalink": "https://www.instagram.com/reel/DgimqdeN8py/"
    }
   },
   "pending": {
-   "liftpump": "container 17878685829662012 still IN_PROGRESS at 20:54Z",
    "peristaltic": "2026-12-05 08:03Z",
    "vanepump": "2026-12-05 08:03Z"
   }
