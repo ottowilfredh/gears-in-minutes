@@ -420,6 +420,32 @@
     }
    ],
    "note": "YouTube quota exhausted at 04:00Z; uploaded 11:03Z after reset (session restarts delayed it). Video 1 public at upload; 2-4 private, made public by send_later at 13:00/17:00/21:00 Berlin."
+  },
+  {
+   "date": "2026-12-04",
+   "theme": "Pumps",
+   "videos": [
+    {
+     "slug": "liftpump",
+     "mechanism": "Hand lift pump (piston with flap valve, foot valve)",
+     "status": "rendered"
+    },
+    {
+     "slug": "gearpump",
+     "mechanism": "External gear pump",
+     "status": "rendered"
+    },
+    {
+     "slug": "peristaltic",
+     "mechanism": "Peristaltic pump (two rollers, U track)",
+     "status": "rendered"
+    },
+    {
+     "slug": "vanepump",
+     "mechanism": "Rotary vane pump (off-centre rotor, 4 vanes)",
+     "status": "rendered"
+    }
+   ]
   }
  ],
  "playlists": {

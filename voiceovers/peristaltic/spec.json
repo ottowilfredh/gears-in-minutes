@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    6.7,
+    17.03,
+    24.7,
+    33.0,
+    38.9
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How do you pump medicine without the pump ever touching it? You squeeze a soft tube, like toothpaste."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Roller one pinches the tube shut and rolls along it, pushing the liquid ahead. Behind it, the tube springs open and sucks fresh liquid in."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "At the outlet it rolls off. Roller two is already pinching the tube, so the liquid can never run back."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "The liquid only ever touches the inside of the tube. That's why hospitals use these pumps for drips, and even for blood."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Turn it faster, and the flow rises. Every turn moves the same small dose."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Pinch, roll, release. That's the peristaltic pump."
+    }
+  ]
+}

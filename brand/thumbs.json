@@ -11,5 +11,9 @@
  "fourstroke": "Suck, squeeze, <em>bang, blow</em>",
  "twostroke": "One turn, <em>one bang</em>",
  "wankel": "An engine with <em>no pistons</em>",
- "steam": "Steam that <em>pushes both ways</em>"
+ "steam": "Steam that <em>pushes both ways</em>",
+ "liftpump": "Two flaps <em>lift the water</em>",
+ "gearpump": "Oil rides <em>round the outside</em>",
+ "peristaltic": "A pump that <em>never touches</em>",
+ "vanepump": "Vanes that <em>slide to seal</em>"
 }

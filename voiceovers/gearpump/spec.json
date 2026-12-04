@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.6,
+    16.6,
+    25.6,
+    34.6,
+    41.4
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How do two gears pump oil through a car engine? The oil doesn't go between them. It goes around the outside."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "On the inlet side, the teeth come apart. The space between them grows, and oil flows in to fill each empty gap."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Each full gap is sealed between two teeth and the tight wall of the case, and the gear carries it around to the other side."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "There, the teeth mesh again. A tooth pushes into each gap and squeezes the oil out. The meshed teeth stop it going back."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Spin it faster, and the flow goes up. Every turn pushes out exactly the same amount of oil."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Fill, carry, squeeze, over and over, on both gears. That's the external gear pump."
+    }
+  ]
+}
