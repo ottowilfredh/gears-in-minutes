@@ -437,7 +437,28 @@
       "PLd1KCx9AIc8w",
       "PLbbYxe3QxXy8"
      ],
-     "publish_at": "2026-12-04T14:36:22Z"
+     "publish_at": "2026-12-04T14:36:22Z",
+     "title": "How an Old Hand Pump Lifts Water From a Well: the Lift Pump #shorts",
+     "tags": [
+      "hand pump",
+      "lift pump",
+      "pitcher pump",
+      "how a hand pump works",
+      "water pump",
+      "well pump",
+      "piston pump",
+      "check valve",
+      "foot valve",
+      "air pressure",
+      "atmospheric pressure",
+      "how it works",
+      "mechanical engineering",
+      "physics",
+      "engineering",
+      "gears in minutes",
+      "shorts"
+     ],
+     "thumbnail": "pending (quotaExceeded, retry 2026-12-05 08:03Z)"
     },
     {
      "slug": "gearpump",
@@ -450,7 +471,27 @@
       "PLd1KCx9AIc8w",
       "PLbbYxe3QxXy8"
      ],
-     "publish_at": "2026-12-04T14:44:00Z"
+     "publish_at": "2026-12-04T14:44:00Z",
+     "title": "How Two Gears Pump Oil Through an Engine: the Gear Pump #shorts",
+     "tags": [
+      "gear pump",
+      "external gear pump",
+      "how a gear pump works",
+      "oil pump",
+      "engine oil pump",
+      "hydraulic pump",
+      "positive displacement pump",
+      "gears",
+      "spur gears",
+      "hydraulics",
+      "how it works",
+      "mechanical engineering",
+      "automotive",
+      "engineering",
+      "gears in minutes",
+      "shorts"
+     ],
+     "thumbnail": "pending (quotaExceeded, retry 2026-12-05 08:03Z)"
     },
     {
      "slug": "peristaltic",
@@ -462,16 +503,67 @@
      "playlists": [
       "PLd1KCx9AIc8w",
       "PLbbYxe3QxXy8"
-     ]
+     ],
+     "title": "How a Pump Moves Medicine Without Touching It: the Peristaltic Pump #shorts",
+     "tags": [
+      "peristaltic pump",
+      "how a peristaltic pump works",
+      "roller pump",
+      "hose pump",
+      "infusion pump",
+      "dialysis",
+      "medical device",
+      "tube pump",
+      "dosing pump",
+      "positive displacement pump",
+      "how it works",
+      "mechanical engineering",
+      "biomedical engineering",
+      "engineering",
+      "gears in minutes",
+      "shorts"
+     ],
+     "thumbnail": "pending (quotaExceeded, retry 2026-12-05 08:03Z)",
+     "publish_at": "pending 2026-12-05T08:03Z (quota)"
     },
     {
      "slug": "vanepump",
      "mechanism": "Rotary vane pump (off-centre rotor, 4 vanes)",
-     "status": "rendered"
+     "status": "uploaded",
+     "video_id": "T8DoWvJr9BQ",
+     "url": "https://youtube.com/shorts/T8DoWvJr9BQ",
+     "title": "How Sliding Vanes Move Fluid: the Rotary Vane Pump #shorts",
+     "tags": [
+      "vane pump",
+      "rotary vane pump",
+      "how a vane pump works",
+      "power steering pump",
+      "vacuum pump",
+      "sliding vane",
+      "hydraulic pump",
+      "positive displacement pump",
+      "rotor",
+      "hydraulics",
+      "how it works",
+      "mechanical engineering",
+      "automotive",
+      "engineering",
+      "gears in minutes",
+      "shorts"
+     ],
+     "thumbnail": "pending (quotaExceeded, retry 2026-12-05 08:03Z)",
+     "playlists": [
+      "PLd1KCx9AIc8w"
+     ],
+     "playlists_pending": [
+      "PLbbYxe3QxXy8"
+     ],
+     "privacy": "private",
+     "publish_at": "pending 2026-12-05T08:03Z (quota)"
     }
    ],
    "playlist": "PLd1KCx9AIc8w",
-   "note": "Upload task fired 08:04Z but the session restarted; uploads landed 14:35Z. Lift pump public at upload, gear pump made public 14:44Z (13:00 slot already passed)."
+   "note": "Upload task fired 08:04Z but repeated worker restarts delayed it: uploads landed 14:35-14:44Z. Lift pump public at upload, gear pump public 14:44Z. By 20:50Z the YouTube quota was exhausted again, so peristaltic and vane pump stay private and thumbnails are unset; catch-up send_later trig_019rDPj7uSWbV2d111oAxu5h at 2026-12-05 08:03Z."
   }
  ],
  "playlists": {
