@@ -573,22 +573,134 @@
     {
      "slug": "planetary",
      "mechanism": "Planetary gearset (sun, 3 planets, ring) with ring brake, carrier brake and lock-up clutch",
-     "status": "planned"
+     "status": "uploaded",
+     "video_id": "1nokteZQQnw",
+     "url": "https://youtube.com/shorts/1nokteZQQnw",
+     "privacy": "public",
+     "playlists": [
+      "PLO70Mc_SKxwA",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-05T10:43:00Z (published on upload; 09:00 slot missed, quota + worker restarts)",
+     "title": "How One Set of Gears Gives Low, Reverse and Direct: the Planetary Gearset #shorts",
+     "tags": [
+      "planetary gear",
+      "planetary gearset",
+      "epicyclic gear",
+      "sun gear",
+      "ring gear",
+      "planet carrier",
+      "automatic transmission",
+      "how automatic gearbox works",
+      "gear ratio",
+      "gear train",
+      "clutch and brake",
+      "how it works",
+      "mechanical engineering",
+      "engineering",
+      "gears in minutes",
+      "shorts"
+     ],
+     "thumbnail": "set"
     },
     {
      "slug": "differential",
      "mechanism": "Open car differential (pinion, crown wheel, spider and side gears)",
-     "status": "planned"
+     "status": "uploaded",
+     "video_id": "fBXQjcmMpEI",
+     "url": "https://youtube.com/shorts/fBXQjcmMpEI",
+     "privacy": "private",
+     "playlists": [
+      "PLO70Mc_SKxwA",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-05T12:00:00Z (scheduled)",
+     "title": "How a Car Lets Its Wheels Turn at Different Speeds: the Open Differential #shorts",
+     "tags": [
+      "differential",
+      "open differential",
+      "how a differential works",
+      "car differential",
+      "spider gears",
+      "crown wheel and pinion",
+      "bevel gears",
+      "axle",
+      "locking differential",
+      "limited slip",
+      "car mechanics",
+      "how it works",
+      "mechanical engineering",
+      "engineering",
+      "gears in minutes",
+      "shorts"
+     ],
+     "thumbnail": "set"
     },
     {
      "slug": "harmonic",
      "mechanism": "Harmonic (strain wave) drive: elliptical wave generator, flexspline, circular spline",
-     "status": "planned"
+     "status": "uploaded",
+     "video_id": "_6Sb2P-jIUU",
+     "url": "https://youtube.com/shorts/_6Sb2P-jIUU",
+     "privacy": "private",
+     "playlists": [
+      "PLO70Mc_SKxwA",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-05T16:00:00Z (scheduled)",
+     "title": "How a Robot Arm Gets Huge Force From a Tiny Motor: the Harmonic Drive #shorts",
+     "tags": [
+      "harmonic drive",
+      "strain wave gear",
+      "flexspline",
+      "wave generator",
+      "circular spline",
+      "robot arm gearbox",
+      "robotics",
+      "gear reduction",
+      "zero backlash",
+      "gear ratio",
+      "gear train",
+      "how it works",
+      "mechanical engineering",
+      "engineering",
+      "gears in minutes",
+      "shorts"
+     ],
+     "thumbnail": "set"
     },
     {
      "slug": "gearbox",
      "mechanism": "Manual gearbox with layshaft and sliding dog collar (1st, 2nd, direct top)",
-     "status": "planned"
+     "status": "uploaded",
+     "video_id": "x5TEeUCo_d4",
+     "url": "https://youtube.com/shorts/x5TEeUCo_d4",
+     "privacy": "private",
+     "playlists": [
+      "PLO70Mc_SKxwA",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-05T20:00:00Z (scheduled)",
+     "title": "How a Manual Gearbox Really Changes Gear: the Constant Mesh Gearbox #shorts",
+     "tags": [
+      "manual gearbox",
+      "manual transmission",
+      "how a gearbox works",
+      "constant mesh gearbox",
+      "dog clutch",
+      "layshaft",
+      "gear shift",
+      "changing gear",
+      "gear ratio",
+      "synchromesh",
+      "car mechanics",
+      "how it works",
+      "mechanical engineering",
+      "engineering",
+      "gears in minutes",
+      "shorts"
+     ],
+     "thumbnail": "set"
     }
    ]
   }

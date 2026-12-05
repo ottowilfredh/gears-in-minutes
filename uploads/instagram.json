@@ -242,5 +242,20 @@
     "note": "posted 2026-12-05 08:06Z (catch-up)"
    }
   }
+ },
+ "instagram_2026-12-05": {
+  "account": "instagram_pendom-clap (@gearsinminutes, 29729551589991077)",
+  "format": "82% fit (instagram branch fit/NN-slug.mp4)",
+  "published": {
+   "planetary": {
+    "media_id": "17920525329514937",
+    "permalink": "https://www.instagram.com/reel/DgkGHOYBTEP/"
+   }
+  },
+  "pending": {
+   "differential": "2026-12-05 12:00Z",
+   "harmonic": "2026-12-05 16:00Z",
+   "gearbox": "2026-12-05 20:00Z"
+  }
  }
 }
