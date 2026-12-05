@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,963
+What actually happens when you change gear? Every gear in here is always meshed, and always spinning. Watch the collars.
+
+2
+00:00:08,500 --> 00:00:17,907
+In first, the lower collar locks the big first gear to the output shaft. The wheels turn four times slower than the engine, with four times the push.
+
+3
+00:00:18,550 --> 00:00:26,792
+Shift to second. The lower collar lets go, the upper one locks second gear, and the output speeds up to half the engine speed.
+
+4
+00:00:28,600 --> 00:00:35,946
+In top gear, the collar locks the output straight to the input shaft. One to one. The layshaft just spins along.
+
+5
+00:00:36,450 --> 00:00:41,995
+Rev the engine, and every ratio holds. The gear you pick decides what the wheels get.
+
+6
+00:00:42,500 --> 00:00:48,883
+Nothing slides into mesh. Only the collars move. That's how a manual gearbox picks a gear.
+

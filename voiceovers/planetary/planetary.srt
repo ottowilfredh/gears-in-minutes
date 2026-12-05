@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:08,506
+How can one set of gears give you low, reverse and direct drive? A sun, three planets, and a ring with teeth on the inside.
+
+2
+00:00:09,050 --> 00:00:18,342
+Hold the ring with a brake, and the planets walk round inside it, dragging the carrier along. Same way, four times slower, four times stronger.
+
+3
+00:00:18,950 --> 00:00:27,675
+Hold the carrier instead. The planets can only spin in place, so they flip the turn, and the ring goes backwards, three times slower.
+
+4
+00:00:28,850 --> 00:00:37,587
+Now both brakes let go, and a clutch locks the sun to the carrier. Nothing can turn against anything else, so the whole set spins as one.
+
+5
+00:00:38,100 --> 00:00:44,080
+Speed it up, and the ratios stay exactly the same. The engine only ever turns the sun.
+
+6
+00:00:44,600 --> 00:00:52,098
+Automatic gearboxes stack two or three of these, and switch brakes instead of gears. That's the planetary gearset.
+

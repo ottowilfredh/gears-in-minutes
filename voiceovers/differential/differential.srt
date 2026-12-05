@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,106
+Why don't a car's wheels fight each other in a corner? The outside wheel has further to go. Meet the differential.
+
+2
+00:00:07,650 --> 00:00:16,512
+Driving straight, the pinion turns the crown wheel and the case. The spider gears ride round without spinning, so both wheels turn together.
+
+3
+00:00:18,450 --> 00:00:26,591
+In a left turn, the spider gears start to spin. They slow the left wheel and speed up the right one, by exactly the same amount.
+
+4
+00:00:29,250 --> 00:00:39,173
+Here's the catch. Put the right wheel on ice, and the spiders spin flat out. The gripping wheel stops dead, and the icy one spins twice as fast.
+
+5
+00:00:39,700 --> 00:00:44,334
+At any speed, left plus right always adds up to twice the case.
+
+6
+00:00:44,850 --> 00:00:51,529
+That's why some cars get stuck on ice, and why off-roaders add a locker. This is the open differential.
+
