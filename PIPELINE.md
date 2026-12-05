@@ -106,7 +106,13 @@ Playlist IDs live in `topics.json` -> `playlists`. Add each new video to "Every 
 `youtube_peaker-houri`) and record its ID. Add items ONE AT A TIME per playlist (`YOUTUBE_ADD_VIDEO_TO_PLAYLIST`):
 parallel inserts into the same playlist fail with 409 SERVICE_UNAVAILABLE. Check with `YOUTUBE_LIST_PLAYLIST_ITEMS` before retrying.
 
-Publishing times (Europe/Berlin): video 1 09:00, 2 13:00, 3 17:00, 4 21:00.
+Publishing times (Europe/Berlin): video 1 09:05, 2 13:00, 3 17:00, 4 21:00.
+Timing (since 2026-12-05, owner approved): build and stage early (daily run starts 04:37 Berlin), but upload only after the
+YouTube quota resets at 09:00 Berlin (it is shared with the owner's other channels and is used up before then). When staging is
+done, create a `send_later` at 09:05 Berlin that does the whole upload step: duplicate check on `UUEIk_ajkhxAqwRDv1kxt_Dw`, theme
+playlist, video 1 public + its Reel, videos 2 to 4 private + `send_later`s at 13:00/17:00/21:00. Work without asking for permission.
+Video files must stay under 95 MB for GitHub (re-encode with `-crf 18 -maxrate 8M -bufsize 16M` if needed). In the Composio workbench,
+write big files under `/home/user` (large files under `/mnt/files` do not persist) and run long work in threads.
 Do NOT schedule with `proxy_execute`: it has no account argument and acts on whichever YouTube account is the Composio
 default (the owner's other channels, Storychalkai and Bilgapindili, share this Composio). Instead: upload a video `public` if
 its slot has passed, otherwise upload it `private` and use `send_later` (this session) to run `YOUTUBE_UPDATE_VIDEO` with
