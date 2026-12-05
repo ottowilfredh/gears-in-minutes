@@ -250,11 +250,18 @@
    "planetary": {
     "media_id": "17920525329514937",
     "permalink": "https://www.instagram.com/reel/DgkGHOYBTEP/"
+   },
+   "differential": {
+    "media_id": "18419761669095295",
+    "permalink": "https://www.instagram.com/reel/DgkOz4kNqlS/",
+    "note": "container made 12:01Z, publish interrupted by a worker restart, published 16:01Z"
+   },
+   "harmonic": {
+    "media_id": "18107222645649783",
+    "permalink": "https://www.instagram.com/reel/DgkqTYjhPZi/"
    }
   },
   "pending": {
-   "differential": "2026-12-05 12:00Z",
-   "harmonic": "2026-12-05 16:00Z",
    "gearbox": "2026-12-05 20:00Z"
   }
  }
