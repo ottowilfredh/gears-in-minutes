@@ -1,0 +1,6 @@
+How does a robot arm get so much force from a tiny motor? With a gear that bends. This is a harmonic drive.
+A spinning oval pushes a thin, flexible gear outwards, so on its long side the teeth sit deep in the fixed outer ring.
+As the oval turns on, the thin gear relaxes under its short side, and the marked tooth lifts right out, free to shift.
+Then the other end of the oval pushes it back in. But the outer ring has two more teeth, so it lands one gap further back.
+Speed up the motor, and the thin gear creeps backwards, two teeth every turn. Here, that's fifteen to one.
+Real ones use two hundred teeth, for a hundred to one in one flat step, with no slack. That's the harmonic drive.

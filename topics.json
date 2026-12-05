@@ -564,6 +564,32 @@
    ],
    "playlist": "PLd1KCx9AIc8w",
    "note": "Upload task fired 08:04Z but repeated worker restarts delayed it: uploads landed 14:35-14:44Z. Lift pump public at upload, gear pump public 14:44Z. By 20:50Z the YouTube quota was exhausted again, so peristaltic and vane pump stay private and thumbnails are unset; catch-up send_later trig_019rDPj7uSWbV2d111oAxu5h at 2026-12-05 08:03Z."
+  },
+  {
+   "date": "2026-12-05",
+   "theme": "Gear trains",
+   "videos": [
+    {
+     "slug": "planetary",
+     "mechanism": "Planetary gearset (sun, 3 planets, ring) with ring brake, carrier brake and lock-up clutch",
+     "status": "planned"
+    },
+    {
+     "slug": "differential",
+     "mechanism": "Open car differential (pinion, crown wheel, spider and side gears)",
+     "status": "planned"
+    },
+    {
+     "slug": "harmonic",
+     "mechanism": "Harmonic (strain wave) drive: elliptical wave generator, flexspline, circular spline",
+     "status": "planned"
+    },
+    {
+     "slug": "gearbox",
+     "mechanism": "Manual gearbox with layshaft and sliding dog collar (1st, 2nd, direct top)",
+     "status": "planned"
+    }
+   ]
   }
  ],
  "playlists": {

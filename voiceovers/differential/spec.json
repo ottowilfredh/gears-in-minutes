@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.65,
+    18.45,
+    29.25,
+    39.7,
+    44.85
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Why don't a car's wheels fight each other in a corner? The outside wheel has further to go. Meet the differential."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Driving straight, the pinion turns the crown wheel and the case. The spider gears ride round without spinning, so both wheels turn together."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "In a left turn, the spider gears start to spin. They slow the left wheel and speed up the right one, by exactly the same amount."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Here's the catch. Put the right wheel on ice, and the spiders spin flat out. The gripping wheel stops dead, and the icy one spins twice as fast."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "At any speed, left plus right always adds up to twice the case."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "That's why some cars get stuck on ice, and why off-roaders add a locker. This is the open differential."
+    }
+  ]
+}

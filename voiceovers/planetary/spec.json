@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    9.05,
+    18.95,
+    28.85,
+    38.1,
+    44.6
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How can one set of gears give you low, reverse and direct drive? A sun, three planets, and a ring with teeth on the inside."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Hold the ring with a brake, and the planets walk round inside it, dragging the carrier along. Same way, four times slower, four times stronger."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Hold the carrier instead. The planets can only spin in place, so they flip the turn, and the ring goes backwards, three times slower."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Now both brakes let go, and a clutch locks the sun to the carrier. Nothing can turn against anything else, so the whole set spins as one."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up, and the ratios stay exactly the same. The engine only ever turns the sun."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Automatic gearboxes stack two or three of these, and switch brakes instead of gears. That's the planetary gearset."
+    }
+  ]
+}

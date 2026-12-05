@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.5,
+    17.41,
+    26.31,
+    34.75,
+    42.4
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a robot arm get so much force from a tiny motor? With a gear that bends. This is a harmonic drive."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "A spinning oval pushes a thin, flexible gear outwards, so on its long side the teeth sit deep in the fixed outer ring."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "As the oval turns on, the thin gear relaxes under its short side, and the marked tooth lifts right out, free to shift."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Then the other end of the oval pushes it back in. But the outer ring has two more teeth, so it lands one gap further back."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed up the motor, and the thin gear creeps backwards, two teeth every turn. Here, that's fifteen to one."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Real ones use two hundred teeth, for a hundred to one in one flat step, with no slack. That's the harmonic drive."
+    }
+  ]
+}
