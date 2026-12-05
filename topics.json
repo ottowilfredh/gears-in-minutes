@@ -458,7 +458,7 @@
       "gears in minutes",
       "shorts"
      ],
-     "thumbnail": "pending (quotaExceeded, retry 2026-12-05 08:03Z)"
+     "thumbnail": "set 2026-12-05 08:05Z"
     },
     {
      "slug": "gearpump",
@@ -491,7 +491,7 @@
       "gears in minutes",
       "shorts"
      ],
-     "thumbnail": "pending (quotaExceeded, retry 2026-12-05 08:03Z)"
+     "thumbnail": "set 2026-12-05 08:05Z"
     },
     {
      "slug": "peristaltic",
@@ -499,7 +499,7 @@
      "status": "uploaded",
      "video_id": "PInjcIgcd0A",
      "url": "https://youtube.com/shorts/PInjcIgcd0A",
-     "privacy": "private",
+     "privacy": "public",
      "playlists": [
       "PLd1KCx9AIc8w",
       "PLbbYxe3QxXy8"
@@ -523,8 +523,8 @@
       "gears in minutes",
       "shorts"
      ],
-     "thumbnail": "pending (quotaExceeded, retry 2026-12-05 08:03Z)",
-     "publish_at": "pending 2026-12-05T08:03Z (quota)"
+     "thumbnail": "set 2026-12-05 08:05Z",
+     "publish_at": "2026-12-05T08:04:00Z"
     },
     {
      "slug": "vanepump",
@@ -551,15 +551,16 @@
       "gears in minutes",
       "shorts"
      ],
-     "thumbnail": "pending (quotaExceeded, retry 2026-12-05 08:03Z)",
+     "thumbnail": "set 2026-12-05 08:05Z",
      "playlists": [
+      "PLbbYxe3QxXy8",
       "PLd1KCx9AIc8w"
      ],
      "playlists_pending": [
       "PLbbYxe3QxXy8"
      ],
-     "privacy": "private",
-     "publish_at": "pending 2026-12-05T08:03Z (quota)"
+     "privacy": "public",
+     "publish_at": "2026-12-05T08:04:00Z"
     }
    ],
    "playlist": "PLd1KCx9AIc8w",
