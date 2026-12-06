@@ -675,12 +675,12 @@
      "status": "uploaded",
      "video_id": "x5TEeUCo_d4",
      "url": "https://youtube.com/shorts/x5TEeUCo_d4",
-     "privacy": "private",
+     "privacy": "public",
      "playlists": [
       "PLO70Mc_SKxwA",
       "PLbbYxe3QxXy8"
      ],
-     "publish_at": "pending 2026-12-06T08:01Z (quotaExceeded at 20:00Z)",
+     "publish_at": "2026-12-06T08:02Z (retried after quota reset)",
      "title": "How a Manual Gearbox Really Changes Gear: the Constant Mesh Gearbox #shorts",
      "tags": [
       "manual gearbox",
