@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:09,551
+How does a bike lock know the code? Inside each dial is a notch, and only the right number lines them all up. This is a combination lock.
+
+2
+00:00:10,050 --> 00:00:19,456
+Turn each dial to its number. Only then does its inside notch sit in line with the lug on the cable end. Set all four, and they make a channel.
+
+3
+00:00:20,100 --> 00:00:28,802
+Now the lugs on the cable end slide out through the channel of notches. If even one dial is wrong, its solid wall catches the lugs.
+
+4
+00:00:30,150 --> 00:00:37,360
+Push the cable back in and spin the dials. The notches scatter, and every lug is stuck behind a solid wall again.
+
+5
+00:00:37,860 --> 00:00:45,090
+Speed it up. Four dials with ten numbers each make ten thousand codes, but only one lets the lugs through.
+
+6
+00:00:45,590 --> 00:00:51,107
+To change the code, you turn the number rings on their inner sleeves. That's the combination lock.
+

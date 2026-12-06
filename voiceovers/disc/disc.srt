@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:09,260
+How can a lock work with no pins at all? Seven discs, each with a notch, and a key that turns them. This is a disc detainer lock.
+
+2
+00:00:09,760 --> 00:00:18,985
+As the key turns, each disc is caught by its own cut, some at once, some late. When it stops, every notch has come round to the top.
+
+3
+00:00:19,810 --> 00:00:28,731
+With all seven notches in a row, the sidebar slides down into them, out of its groove. Now the core turns, and the cam pulls the bolt.
+
+4
+00:00:29,860 --> 00:00:37,917
+Turn back, and the groove pushes the sidebar out. Then the key spins every disc back to zero, and the notches scatter again.
+
+5
+00:00:38,420 --> 00:00:44,634
+Speed it up. There are no springs inside, nothing to bounce or push, which makes it very hard to pick.
+
+6
+00:00:45,130 --> 00:00:52,626
+Real ones use eleven discs, each with several angles, for millions of different keys. That's the disc detainer.
+
