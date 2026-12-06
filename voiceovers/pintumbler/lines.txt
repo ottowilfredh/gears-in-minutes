@@ -1,0 +1,6 @@
+How does a key open a lock? Five tiny pin stacks jam the plug, and only the right key lifts every one to just the right height.
+As the key slides in, the pins ride up and down its cuts. When it stops, every gap between the pins sits exactly on the edge of the plug.
+Nothing crosses that line now, so the plug turns with the key. The top pins stay behind, and a cam on the back pulls the bolt in.
+Turn back and pull the key out. The springs push the stacks down, the top pins drop across the line, and the plug is jammed again.
+Run it faster. A wrong key leaves just one pin across that line, and the plug will not budge.
+Five pins, each cut to a different depth, give thousands of different keys. That's the pin tumbler lock.

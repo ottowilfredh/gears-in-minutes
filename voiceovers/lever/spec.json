@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    10.11,
+    18.96,
+    27.81,
+    36.55,
+    43.04
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does an old fashioned key lock a door? Each step of the key lifts one lever, and only then can the bolt move. This is a lever lock."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "As the key turns, each step of its bit lifts one lever by a different amount, until all three gates line up with the stump on the bolt."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "With the levers held just right, a finger on the key catches the bolt and pushes it across. The stump slides through the gates."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "The key swings on and the levers drop. Now the stump is trapped in the back pocket, so nobody can push the bolt back without the key."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Faster now. Turning the key back the other way lifts the levers again and slides the bolt home."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Real ones use five levers, so the key has to be right five times over. That's the lever lock."
+    }
+  ]
+}

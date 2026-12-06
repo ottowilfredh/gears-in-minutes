@@ -19,5 +19,9 @@
  "planetary": "One gearset, <em>three gears</em>",
  "differential": "Wheels that <em>turn apart</em>",
  "harmonic": "A gear that <em>bends</em>",
- "gearbox": "Only the <em>collars move</em>"
+ "gearbox": "Only the <em>collars move</em>",
+ "pintumbler": "How a key <em>opens a lock</em>",
+ "lever": "The key that <em>moves the bolt</em>",
+ "disc": "A lock with <em>no pins</em>",
+ "combo": "How it <em>knows the code</em>"
 }

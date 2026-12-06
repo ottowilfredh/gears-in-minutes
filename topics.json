@@ -703,6 +703,36 @@
      "thumbnail": "set"
     }
    ]
+  },
+  {
+   "date": "2026-12-06",
+   "theme": "Locks",
+   "videos": [
+    {
+     "slug": "pintumbler",
+     "mechanism": "Pin tumbler lock (5 pin stacks, plug, shear line, cam and bolt)",
+     "status": "planned",
+     "title": "How a Key Opens a Door Lock: the Pin Tumbler Lock #shorts"
+    },
+    {
+     "slug": "lever",
+     "mechanism": "Three-lever mortice deadlock (stepped key bit, levers with gates, stump on the bolt)",
+     "status": "planned",
+     "title": "How an Old Door Key Moves the Bolt: the Lever Lock #shorts"
+    },
+    {
+     "slug": "disc",
+     "mechanism": "Disc detainer lock (7 rotating discs with gates, sidebar, core, cam and bolt)",
+     "status": "planned",
+     "title": "How a Lock With No Pins Works: the Disc Detainer Lock #shorts"
+    },
+    {
+     "slug": "combo",
+     "mechanism": "Four-dial combination cable lock (dial notches, spindle lugs)",
+     "status": "planned",
+     "title": "How a Bike Lock Knows the Code: the Combination Lock #shorts"
+    }
+   ]
   }
  ],
  "playlists": {
