@@ -711,28 +711,66 @@
     {
      "slug": "pintumbler",
      "mechanism": "Pin tumbler lock (5 pin stacks, plug, shear line, cam and bolt)",
-     "status": "staged",
-     "title": "How a Key Opens a Door Lock: the Pin Tumbler Lock #shorts"
+     "status": "uploaded",
+     "title": "How a Key Opens a Door Lock: the Pin Tumbler Lock #shorts",
+     "video_id": "WCUTVZrFF20",
+     "url": "https://youtube.com/shorts/WCUTVZrFF20",
+     "privacy": "public",
+     "playlists": [
+      "PLFeQxhlS_Hqk",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-06T08:20Z (published on upload)",
+     "thumbnail": "set"
     },
     {
      "slug": "lever",
      "mechanism": "Three-lever mortice deadlock (stepped key bit, levers with gates, stump on the bolt)",
-     "status": "staged",
-     "title": "How an Old Door Key Moves the Bolt: the Lever Lock #shorts"
+     "status": "uploaded",
+     "title": "How an Old Door Key Moves the Bolt: the Lever Lock #shorts",
+     "video_id": "apOompEg6sU",
+     "url": "https://youtube.com/shorts/apOompEg6sU",
+     "privacy": "private",
+     "playlists": [
+      "PLFeQxhlS_Hqk",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-06T12:00Z (scheduled 13:00 Berlin)",
+     "thumbnail": "set"
     },
     {
      "slug": "disc",
      "mechanism": "Disc detainer lock (7 rotating discs with gates, sidebar, core, cam and bolt)",
-     "status": "staged",
-     "title": "How a Lock With No Pins Works: the Disc Detainer Lock #shorts"
+     "status": "uploaded",
+     "title": "How a Lock With No Pins Works: the Disc Detainer Lock #shorts",
+     "video_id": "guWYcecQ7Y8",
+     "url": "https://youtube.com/shorts/guWYcecQ7Y8",
+     "privacy": "private",
+     "playlists": [
+      "PLFeQxhlS_Hqk",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-06T16:00Z (scheduled 17:00 Berlin)",
+     "thumbnail": "set"
     },
     {
      "slug": "combo",
      "mechanism": "Four-dial combination cable lock (dial notches, spindle lugs)",
-     "status": "staged",
-     "title": "How a Bike Lock Knows the Code: the Combination Lock #shorts"
+     "status": "uploaded",
+     "title": "How a Bike Lock Knows the Code: the Combination Lock #shorts",
+     "video_id": "XzCwf5ti14A",
+     "url": "https://youtube.com/shorts/XzCwf5ti14A",
+     "privacy": "private",
+     "playlists": [
+      "PLFeQxhlS_Hqk",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-06T20:00Z (scheduled 21:00 Berlin)",
+     "thumbnail": "set"
     }
-   ]
+   ],
+   "playlist": "PLFeQxhlS_Hqk",
+   "status": "uploaded"
   }
  ],
  "playlists": {
