@@ -39,7 +39,7 @@ export default {
     layout: 'figure',
   },
   cycle: CYC,
-  start: 0,
+  start: 7758.4,
   phases: [
     { name: 'Waxing', nick: 'grow', list: 'Waxing', short: 'WAXING', key: 'Moon slides out', color: HUES.blue,
       text: 'Once a day a finger on the day wheel catches a tooth and pushes the disc one step, then the jumper spring drops into the next gap and holds it. The moon slides out from behind the left hump, a thin crescent first.' },

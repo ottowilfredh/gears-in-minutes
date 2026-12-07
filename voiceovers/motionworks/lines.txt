@@ -1,0 +1,6 @@
+Why does the hour hand turn twelve times slower than the minute hand, on the very same centre? Two tiny gear pairs behind the dial.
+The minute hand sits on the cannon pinion, with ten teeth. It turns the thirty tooth minute wheel, three times slower.
+A little eight tooth pinion is fixed to the minute wheel. It drives the thirty-two tooth hour wheel, four times slower again.
+The hour wheel is a tube over the cannon pinion. Ten plus thirty equals eight plus thirty-two, so both pairs share one centre.
+Speed it up. Three times four is twelve: twelve turns of the minute hand for one turn of the hour hand.
+Behind almost every clock dial, from church towers to wristwatches, sit these four gears. That's the motion works.

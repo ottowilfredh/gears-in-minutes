@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    9.11,
+    18.95,
+    28.78,
+    38.5,
+    45.67
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Why does the hour hand turn twelve times slower than the minute hand, on the very same centre? Two tiny gear pairs behind the dial."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "The minute hand sits on the cannon pinion, with ten teeth. It turns the thirty tooth minute wheel, three times slower."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "A little eight tooth pinion is fixed to the minute wheel. It drives the thirty-two tooth hour wheel, four times slower again."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "The hour wheel is a tube over the cannon pinion. Ten plus thirty equals eight plus thirty-two, so both pairs share one centre."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Three times four is twelve: twelve turns of the minute hand for one turn of the hour hand."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Behind almost every clock dial, from church towers to wristwatches, sit these four gears. That's the motion works."
+    }
+  ]
+}

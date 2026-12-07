@@ -37,7 +37,7 @@ export default {
     layout: 'figure',
   },
   cycle: CYC,
-  start: 0,
+  start: 3030.2,
   phases: [
     { name: 'Minute wheel', nick: 'third', list: '1 : 3', short: 'FIRST PAIR', key: 'Three times slower', color: C.one,
       text: 'The minute hand sits on the cannon pinion, which has 10 teeth. It turns the 30 tooth minute wheel, so the minute wheel goes round three times slower, the other way.' },
@@ -51,7 +51,7 @@ export default {
   driver: {
     inputLabel: 'Clock speed',
     inputHint: 'How many clock hours pass per real minute. A real clock runs at 1.',
-    input: 0.18,
+    input: 0.16,
     target: (x) => 60 + 540 * x,
     inputFormat: (x) => `${(60 + 540 * x).toFixed(0)} h per min`,
     inertia: 2,
