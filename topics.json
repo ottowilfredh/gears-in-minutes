@@ -771,6 +771,34 @@
    ],
    "playlist": "PLFeQxhlS_Hqk",
    "status": "uploaded"
+  },
+  {
+   "date": "2026-12-07",
+   "theme": "Clocks",
+   "status": "planned",
+   "note": "daily run trigger arrived 8h late (12:16Z); slots shifted",
+   "videos": [
+    {
+     "slug": "anchor",
+     "mechanism": "Graham deadbeat anchor escapement with pendulum and 30 tooth escape wheel",
+     "status": "planned"
+    },
+    {
+     "slug": "motionworks",
+     "mechanism": "Clock motion works: cannon pinion 12, minute wheel 36, pinion 10, hour wheel 40 (12:1)",
+     "status": "planned"
+    },
+    {
+     "slug": "fusee",
+     "mechanism": "Fusee and chain with mainspring barrel (constant torque from a weakening spring)",
+     "status": "planned"
+    },
+    {
+     "slug": "moonphase",
+     "mechanism": "Watch moon phase: 59 tooth disc with two moons, pushed one tooth a day, jumper spring",
+     "status": "planned"
+    }
+   ]
   }
  ],
  "playlists": {
