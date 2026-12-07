@@ -775,7 +775,7 @@
   {
    "date": "2026-12-07",
    "theme": "Clocks",
-   "status": "uploaded",
+   "status": "done (moonphase publish waits for YouTube quota)",
    "note": "daily run trigger arrived 8h late (12:16Z); 09:05 and 13:00 slots published on upload at about 15:00Z",
    "videos": [
     {
@@ -835,7 +835,7 @@
       "PLUzG-ysObiXA",
       "PLbbYxe3QxXy8"
      ],
-     "publish_at": "2026-12-07T21:00 Berlin (send_later trig_01W7dkHb3KKeRKRJQ8RnqT7x)",
+     "publish_at": "21:00 slot failed: YouTube quotaExceeded; send_later trig_01MFc7yq6oMKJHC6RbUz6VJP sets it public 2026-12-08 09:20 Berlin",
      "thumbnail": "set"
     }
    ]
