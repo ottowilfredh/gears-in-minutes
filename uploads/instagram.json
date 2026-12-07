@@ -301,18 +301,19 @@
     "media_id": "18003027308823617",
     "permalink": "https://www.instagram.com/reel/DgptQjmBFT0/",
     "posted_at": "2026-12-07T15:04:41Z"
+   },
+   "motionworks": {
+    "media_id": "18105418835426459",
+    "permalink": "https://www.instagram.com/reel/DgpxOhVgHFx/",
+    "posted_at": "2026-12-07T16:01:34Z"
+   },
+   "fusee": {
+    "media_id": "17938493613142696",
+    "permalink": "https://www.instagram.com/reel/Dgpz6WIB_Wv/",
+    "posted_at": "2026-12-07T16:02:11Z"
    }
   },
   "pending": {
-   "motionworks": {
-    "container": "17879398437662012",
-    "video": "fit/27-motionworks.mp4",
-    "note": "container still IN_PROGRESS at 15:10Z; check media list before any retry"
-   },
-   "fusee": {
-    "video": "fit/28-fusee.mp4",
-    "slot": "17:00"
-   },
    "moonphase": {
     "video": "fit/29-moonphase.mp4",
     "slot": "21:00"
