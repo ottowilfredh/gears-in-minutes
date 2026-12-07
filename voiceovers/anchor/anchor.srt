@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,640
+Every tick of a pendulum clock comes from this little anchor. It lets the wheel slip forward just half a tooth per swing.
+
+2
+00:00:08,110 --> 00:00:16,225
+Watch the wheel. A tooth rests on the curved face of a pallet, so the wheel stays dead still until the pallet slides clear.
+
+3
+00:00:16,760 --> 00:00:23,085
+Now the other side. The tooth slides down the sloped tip, and its push keeps the pendulum swinging.
+
+4
+00:00:25,420 --> 00:00:32,391
+One more swing. The tooth slips off, the wheel drops onto the other pallet, and that drop is the tick you hear.
+
+5
+00:00:32,880 --> 00:00:39,346
+Speed it up. Thirty teeth, two ticks each: the wheel turns once a minute and carries the seconds hand.
+
+6
+00:00:39,820 --> 00:00:48,607
+George Graham designed it around 1715, and it ran the world's finest clocks for two centuries. That's the anchor escapement.
+
