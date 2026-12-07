@@ -23,5 +23,9 @@
  "pintumbler": "How a key <em>opens a lock</em>",
  "lever": "The key that <em>moves the bolt</em>",
  "disc": "A lock with <em>no pins</em>",
- "combo": "How it <em>knows the code</em>"
+ "combo": "How it <em>knows the code</em>",
+ "anchor": "How a clock <em>ticks</em>",
+ "motionworks": "Why it turns <em>12x slower</em>",
+ "fusee": "A weak spring <em>pulls as hard</em>",
+ "moonphase": "How a watch <em>shows the moon</em>"
 }

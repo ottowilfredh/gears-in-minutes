@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:09,632
+A clock spring pulls hard when it is wound and weakly when it is nearly run down. So how do old clocks keep perfect time? With a cone.
+
+2
+00:00:10,110 --> 00:00:18,298
+Fully wound, the spring in the barrel pulls the chain hard. But the chain leaves the cone at its narrowest point, a short lever.
+
+3
+00:00:19,730 --> 00:00:28,826
+As the spring runs down it pulls only half as hard, but now the chain leaves the wide end of the cone. Half the pull, twice the lever.
+
+4
+00:00:29,340 --> 00:00:37,500
+To wind it, the key turns the cone backwards. The chain winds off the barrel and back up the spiral, and the spring is tight again.
+
+5
+00:00:37,980 --> 00:00:45,228
+Speed it up. Spring pull falls, lever grows, and the push on the clock stays exactly the same the whole way down.
+
+6
+00:00:45,720 --> 00:00:52,321
+Invented five hundred years ago, it still sits in the finest marine chronometers. That's the fusee.
+
