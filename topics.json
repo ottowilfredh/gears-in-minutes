@@ -775,28 +775,68 @@
   {
    "date": "2026-12-07",
    "theme": "Clocks",
-   "status": "planned",
-   "note": "daily run trigger arrived 8h late (12:16Z); slots shifted",
+   "status": "uploaded",
+   "note": "daily run trigger arrived 8h late (12:16Z); 09:05 and 13:00 slots published on upload at about 15:00Z",
    "videos": [
     {
      "slug": "anchor",
-     "mechanism": "Graham deadbeat anchor escapement with pendulum and 30 tooth escape wheel",
-     "status": "planned"
+     "mechanism": "Graham deadbeat anchor escapement (30 tooth escape wheel, two pallets, pendulum)",
+     "status": "uploaded",
+     "title": "How a Pendulum Clock Ticks: the Anchor Escapement #shorts",
+     "video_id": "snsiN-QBAD8",
+     "url": "https://youtube.com/shorts/snsiN-QBAD8",
+     "privacy": "public",
+     "playlists": [
+      "PLUzG-ysObiXA",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-07T15:00Z (published on upload, slot 09:05 passed)",
+     "thumbnail": "set"
     },
     {
      "slug": "motionworks",
-     "mechanism": "Clock motion works: cannon pinion 12, minute wheel 36, pinion 10, hour wheel 40 (12:1)",
-     "status": "planned"
+     "mechanism": "Clock motion works (cannon pinion 10, minute wheel 30, pinion 8, hour wheel 32)",
+     "status": "uploaded",
+     "title": "Why the Hour Hand Turns 12 Times Slower: Clock Motion Works #shorts",
+     "video_id": "YsTrmoIqTl0",
+     "url": "https://youtube.com/shorts/YsTrmoIqTl0",
+     "privacy": "public",
+     "playlists": [
+      "PLUzG-ysObiXA",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-07T15:01Z (published on upload, slot 13:00 passed)",
+     "thumbnail": "set"
     },
     {
      "slug": "fusee",
-     "mechanism": "Fusee and chain with mainspring barrel (constant torque from a weakening spring)",
-     "status": "planned"
+     "mechanism": "Fusee and chain (spring barrel, spiral cone, great wheel)",
+     "status": "uploaded",
+     "title": "How a Weak Spring Pulls Just as Hard: the Fusee #shorts",
+     "video_id": "9naCvJorNRA",
+     "url": "https://youtube.com/shorts/9naCvJorNRA",
+     "privacy": "private",
+     "playlists": [
+      "PLUzG-ysObiXA",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-07T17:00 Berlin (send_later trig_01UEpxaKoTDxCyDU7ZG3j4MX)",
+     "thumbnail": "set"
     },
     {
      "slug": "moonphase",
-     "mechanism": "Watch moon phase: 59 tooth disc with two moons, pushed one tooth a day, jumper spring",
-     "status": "planned"
+     "mechanism": "Moon phase complication (59 tooth moon disc, day wheel finger, jumper spring)",
+     "status": "uploaded",
+     "title": "How a Watch Shows the Moon: the Moon Phase Disc #shorts",
+     "video_id": "SxIsz86CguI",
+     "url": "https://youtube.com/shorts/SxIsz86CguI",
+     "privacy": "private",
+     "playlists": [
+      "PLUzG-ysObiXA",
+      "PLbbYxe3QxXy8"
+     ],
+     "publish_at": "2026-12-07T21:00 Berlin (send_later trig_01W7dkHb3KKeRKRJQ8RnqT7x)",
+     "thumbnail": "set"
     }
    ]
   }

@@ -292,5 +292,31 @@
     "posted_at": "2026-12-07T12:17:41Z"
    }
   }
+ },
+ "instagram_2026-12-07": {
+  "account": "instagram_pendom-clap (@gearsinminutes, 29729551589991077)",
+  "format": "82% fit (instagram branch fit/NN-slug.mp4)",
+  "published": {
+   "anchor": {
+    "media_id": "18003027308823617",
+    "permalink": "https://www.instagram.com/reel/DgptQjmBFT0/",
+    "posted_at": "2026-12-07T15:04:41Z"
+   }
+  },
+  "pending": {
+   "motionworks": {
+    "container": "17879398437662012",
+    "video": "fit/27-motionworks.mp4",
+    "note": "container still IN_PROGRESS at 15:10Z; check media list before any retry"
+   },
+   "fusee": {
+    "video": "fit/28-fusee.mp4",
+    "slot": "17:00"
+   },
+   "moonphase": {
+    "video": "fit/29-moonphase.mp4",
+    "slot": "21:00"
+   }
+  }
  }
 }
