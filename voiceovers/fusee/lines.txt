@@ -1,0 +1,6 @@
+A clock spring pulls hard when it is wound and weakly when it is nearly run down. So how do old clocks keep perfect time? With a cone.
+Fully wound, the spring in the barrel pulls the chain hard. But the chain leaves the cone at its narrowest point, a short lever.
+As the spring runs down it pulls only half as hard, but now the chain leaves the wide end of the cone. Half the pull, twice the lever.
+To wind it, the key turns the cone backwards. The chain winds off the barrel and back up the spiral, and the spring is tight again.
+Speed it up. Spring pull falls, lever grows, and the push on the clock stays exactly the same the whole way down.
+Invented five hundred years ago, it still sits in the finest marine chronometers. That's the fusee.

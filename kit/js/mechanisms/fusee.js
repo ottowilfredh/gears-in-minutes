@@ -54,7 +54,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 237.6,
   phases: [
     { name: 'Strong spring', nick: 'strong', list: 'Wound', short: 'WOUND', key: 'Big pull, small lever', color: HUES.red,
       text: 'Fully wound, the spring in the barrel pulls the chain hard. But the chain leaves the cone at its narrowest, so that big pull works on a short lever. The clock gets a moderate, steady push.' },

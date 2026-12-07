@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    10.11,
+    19.73,
+    29.34,
+    37.98,
+    45.72
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "A clock spring pulls hard when it is wound and weakly when it is nearly run down. So how do old clocks keep perfect time? With a cone."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Fully wound, the spring in the barrel pulls the chain hard. But the chain leaves the cone at its narrowest point, a short lever."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "As the spring runs down it pulls only half as hard, but now the chain leaves the wide end of the cone. Half the pull, twice the lever."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "To wind it, the key turns the cone backwards. The chain winds off the barrel and back up the spiral, and the spring is tight again."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Spring pull falls, lever grows, and the push on the clock stays exactly the same the whole way down."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Invented five hundred years ago, it still sits in the finest marine chronometers. That's the fusee."
+    }
+  ]
+}

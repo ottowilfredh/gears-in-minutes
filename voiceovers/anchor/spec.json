@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.11,
+    16.76,
+    25.42,
+    32.88,
+    39.82
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Every tick of a pendulum clock comes from this little anchor. It lets the wheel slip forward just half a tooth per swing."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Watch the wheel. A tooth rests on the curved face of a pallet, so the wheel stays dead still until the pallet slides clear."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Now the other side. The tooth slides down the sloped tip, and its push keeps the pendulum swinging."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "One more swing. The tooth slips off, the wheel drops onto the other pallet, and that drop is the tick you hear."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Thirty teeth, two ticks each: the wheel turns once a minute and carries the seconds hand."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "George Graham designed it around 1715, and it ran the world's finest clocks for two centuries. That's the anchor escapement."
+    }
+  ]
+}

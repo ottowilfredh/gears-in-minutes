@@ -1,0 +1,6 @@
+Every tick of a pendulum clock comes from this little anchor. It lets the wheel slip forward just half a tooth per swing.
+Watch the wheel. A tooth rests on the curved face of a pallet, so the wheel stays dead still until the pallet slides clear.
+Now the other side. The tooth slides down the sloped tip, and its push keeps the pendulum swinging.
+One more swing. The tooth slips off, the wheel drops onto the other pallet, and that drop is the tick you hear.
+Speed it up. Thirty teeth, two ticks each: the wheel turns once a minute and carries the seconds hand.
+George Graham designed it around 1715, and it ran the world's finest clocks for two centuries. That's the anchor escapement.
