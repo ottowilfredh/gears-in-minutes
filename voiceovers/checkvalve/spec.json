@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.62,
+    16.82,
+    25.01,
+    33.15,
+    42.83
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "This valve has no handle and no motor, yet it lets water go only one way. Watch the little hinged door inside."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "When the pump pushes water forward, the flow lifts the disc off its seat and holds it up, so water passes underneath."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Now the pump stops. Nothing holds the disc up any more, so it swings down on its hinge pin and lands on the seat."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Water that tries to run backwards just presses the disc harder onto the seat. The more it pushes, the tighter it seals."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Forward, it opens. Backward, it slams shut. It switches all by itself, every single time the pump cycles."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Check valves stop sump pumps, wells and fire sprinklers from draining backwards. That's the swing check valve."
+    }
+  ]
+}

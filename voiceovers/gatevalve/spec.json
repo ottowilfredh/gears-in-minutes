@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.15,
+    16.0,
+    24.85,
+    33.67,
+    41.89
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Why does it take so many turns to close a big water valve? Because inside there's a gate on a screw."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Open, the gate hangs up inside the bonnet, completely out of the pipe, so the water runs straight through the full bore."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Turn the wheel and it spins a nut in the yoke. The nut screws the stem down, and the gate slides across the flow."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "At the bottom the wedge shaped gate jams between two seats and seals on both faces. Notice the stem has sunk into the wheel."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Five turns of the wheel for one stroke of the gate. Slow on purpose, so the water never hammers the pipe."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Rising stem gate valves guard water mains and fire lines everywhere. If the stem is up, it's open. That's the gate valve."
+    }
+  ]
+}

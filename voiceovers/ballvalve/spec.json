@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.65,
+    17.27,
+    26.88,
+    36.34,
+    43.59
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Turn a handle just a quarter of a turn and the water stops dead. Here's what that handle is actually turning."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Inside is a steel ball with a hole bored straight through it. Lined up with the pipe, water flows through as if nothing were there."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Turn the handle and the stem turns the ball. The hole swings across, the opening narrows, and the flow dies away."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "At ninety degrees the solid side of the ball faces the water. It presses on two soft seats, and the pressure only seals it tighter."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. The handle always lines up with the hole, so one glance tells you if the valve is open or shut."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Fast, tough and almost leak proof, it's in pipelines, gas lines and the shutoff under your sink. That's the ball valve."
+    }
+  ]
+}

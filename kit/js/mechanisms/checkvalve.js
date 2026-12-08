@@ -36,7 +36,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 238.2,
   phases: [
     { name: 'Forward flow', nick: 'fwd', list: 'Forward', short: 'FORWARD FLOW', key: 'Flow lifts the disc', color: C.fwd,
       text: 'Water pushing forward lifts the hinged disc off its seat and holds it up out of the way, so the flow passes underneath.' },
@@ -50,7 +50,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'How often the pump starts and stops.',
-    input: 0.2,
+    input: 0.16,
     target: (x) => 6 + 54 * x,
     inputFormat: (x) => `${(6 + 54 * x).toFixed(0)} per min`,
     inertia: 2,

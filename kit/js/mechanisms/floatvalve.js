@@ -42,7 +42,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 260.9,
   phases: [
     { name: 'Flush', nick: 'flush', list: 'Flush', short: 'FLUSH', key: 'Level drops, float drops, inlet opens', color: C.flush,
       text: 'The flush lets the water out. The float sinks with the level, the lever tips, and its short arm pulls the piston back off the inlet.' },
@@ -56,7 +56,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'How often the toilet is flushed.',
-    input: 0.2,
+    input: 0.12,
     target: (x) => 6 + 54 * x,
     inputFormat: (x) => `${(6 + 54 * x).toFixed(0)} per min`,
     inertia: 2,

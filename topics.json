@@ -839,6 +839,25 @@
      "thumbnail": "set"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "theme": "Valves",
+   "status": "planned",
+   "videos": [
+    {
+     "slug": "ballvalve"
+    },
+    {
+     "slug": "gatevalve"
+    },
+    {
+     "slug": "checkvalve"
+    },
+    {
+     "slug": "floatvalve"
+    }
+   ]
   }
  ],
  "playlists": {

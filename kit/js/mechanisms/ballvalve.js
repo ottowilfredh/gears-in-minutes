@@ -34,7 +34,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 268.3,
   phases: [
     { name: 'Open', nick: 'open', list: 'Open', short: 'OPEN', key: 'Hole along the pipe', color: C.open,
       text: 'The hole through the ball lines up with the pipe, and it is as wide as the pipe, so water flows straight through as if the valve were not there.' },
@@ -48,7 +48,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'How often the valve is opened and shut.',
-    input: 0.2,
+    input: 0.12,
     target: (x) => 6 + 54 * x,
     inputFormat: (x) => `${(6 + 54 * x).toFixed(0)} per min`,
     inertia: 2,

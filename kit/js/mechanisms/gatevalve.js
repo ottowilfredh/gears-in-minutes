@@ -40,7 +40,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 267.1,
   phases: [
     { name: 'Open', nick: 'open', list: 'Open', short: 'OPEN', key: 'Gate pulled up out of the bore', color: C.open,
       text: 'The gate sits up inside the bonnet, clear of the pipe, so the bore is completely open and water passes straight through.' },
@@ -54,7 +54,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'How often the valve is opened and shut.',
-    input: 0.2,
+    input: 0.14,
     target: (x) => 6 + 54 * x,
     inputFormat: (x) => `${(6 + 54 * x).toFixed(0)} per min`,
     inertia: 2,

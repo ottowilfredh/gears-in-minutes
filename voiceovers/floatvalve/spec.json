@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.24,
+    17.86,
+    27.47,
+    37.03,
+    46.65
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Every time you flush, your toilet tank refills and stops at exactly the right level. No electronics, just a float."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "The flush drains the tank. The float sinks with the water, the lever tips, and its short arm pulls the piston off the inlet."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Water rushes in through the open nozzle. As the level climbs, the float rises and the lever slowly turns back."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Near the top, the short arm presses a rubber washer onto the nozzle. The long arm gives leverage, so a light float beats mains pressure."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Flush, refill, shut off. The fill slows as the float rises, so the tank creeps up to full without overflowing."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Invented more than two hundred years ago, the ballcock still fills toilet tanks and cattle troughs around the world. That's the float valve."
+    }
+  ]
+}
