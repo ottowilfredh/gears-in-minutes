@@ -318,5 +318,21 @@
     "posted_at": "2026-12-07T20:01:46Z"
    }
   }
+ },
+ "instagram_2026-12-09": {
+  "account": "instagram_pendom-clap (@gearsinminutes, 29729551589991077)",
+  "format": "82% fit (instagram branch fit/NN-slug.mp4)",
+  "published": {
+   "ballvalve": {
+    "media_id": "18116973134140153",
+    "permalink": "https://www.instagram.com/reel/DguUiOxBxNu/",
+    "posted_at": "2026-12-09T10:04:25Z"
+   }
+  },
+  "pending": {
+   "gatevalve": "fit/31-gatevalve.mp4 at 13:00 Berlin",
+   "checkvalve": "fit/32-checkvalve.mp4 at 17:00 Berlin",
+   "floatvalve": "fit/33-floatvalve.mp4 at 21:00 Berlin"
+  }
  }
 }
