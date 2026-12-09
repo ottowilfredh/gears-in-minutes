@@ -841,7 +841,7 @@
    ]
   },
   {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "theme": "Valves",
    "status": "planned",
    "videos": [
@@ -857,7 +857,8 @@
     {
      "slug": "floatvalve"
     }
-   ]
+   ],
+   "note": "Built on 2026-12-08, but the worker stopped before rendering; published on 2026-12-09 instead. No Shorts went out on 2026-12-08."
   }
  ],
  "playlists": {
