@@ -843,7 +843,7 @@
   {
    "date": "2026-12-09",
    "theme": "Valves",
-   "status": "planned",
+   "status": "staged",
    "videos": [
     {
      "slug": "ballvalve"
@@ -858,7 +858,8 @@
      "slug": "floatvalve"
     }
    ],
-   "note": "Built on 2026-12-08, but the worker stopped before rendering; published on 2026-12-09 instead. No Shorts went out on 2026-12-08."
+   "note": "Built on 2026-12-08, but the worker stopped before rendering; published on 2026-12-09 instead. No Shorts went out on 2026-12-08.",
+   "upload_job": "send_later trig_019EHkLrxucnHEV8CCrgt5GR at 09:05 Europe/Berlin"
   }
  ],
  "playlists": {
