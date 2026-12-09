@@ -776,7 +776,7 @@
    "date": "2026-12-07",
    "theme": "Clocks",
    "status": "done (moonphase publish waits for YouTube quota)",
-   "note": "daily run trigger arrived 8h late (12:16Z); 09:05 and 13:00 slots published on upload at about 15:00Z",
+   "note": "daily run trigger arrived 8h late (12:16Z); 09:05 and 13:00 slots published on upload at about 15:00Z Moonphase finally made public on 2026-12-09 09:33Z after quota failures on 12-07 and 12-08.",
    "videos": [
     {
      "slug": "anchor",
@@ -830,12 +830,12 @@
      "title": "How a Watch Shows the Moon: the Moon Phase Disc #shorts",
      "video_id": "SxIsz86CguI",
      "url": "https://youtube.com/shorts/SxIsz86CguI",
-     "privacy": "private",
+     "privacy": "public",
      "playlists": [
       "PLUzG-ysObiXA",
       "PLbbYxe3QxXy8"
      ],
-     "publish_at": "21:00 slot failed: YouTube quotaExceeded; send_later trig_01MFc7yq6oMKJHC6RbUz6VJP sets it public 2026-12-08 09:20 Berlin",
+     "publish_at": "2026-12-09T09:33:00Z",
      "thumbnail": "set"
     }
    ]
@@ -853,8 +853,11 @@
      "title": "How a Quarter Turn Shuts the Water Off: the Ball Valve #shorts",
      "slot": "09:05",
      "publish_at": "2026-12-09T08:07:00Z",
-     "playlists": [],
-     "thumbnail": null
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLecWep2IuJrY"
+     ],
+     "thumbnail": "brand/thumbs/ballvalve.jpg"
     },
     {
      "slug": "gatevalve",
@@ -864,8 +867,11 @@
      "title": "Why a Gate Valve Takes So Many Turns to Close #shorts",
      "slot": "13:00",
      "publish_at": null,
-     "playlists": [],
-     "thumbnail": null
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLecWep2IuJrY"
+     ],
+     "thumbnail": "brand/thumbs/gatevalve.jpg"
     },
     {
      "slug": "checkvalve",
@@ -875,8 +881,11 @@
      "title": "The Valve That Lets Water Go Only One Way: the Check Valve #shorts",
      "slot": "17:00",
      "publish_at": null,
-     "playlists": [],
-     "thumbnail": null
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLecWep2IuJrY"
+     ],
+     "thumbnail": "brand/thumbs/checkvalve.jpg"
     },
     {
      "slug": "floatvalve",
@@ -886,8 +895,11 @@
      "title": "How a Toilet Tank Knows When to Stop Filling: the Float Valve #shorts",
      "slot": "21:00",
      "publish_at": null,
-     "playlists": [],
-     "thumbnail": null
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLecWep2IuJrY"
+     ],
+     "thumbnail": "brand/thumbs/floatvalve.jpg"
     }
    ],
    "note": "Built on 2026-12-08, but the worker stopped before rendering; published on 2026-12-09 instead. No Shorts went out on 2026-12-08.",
