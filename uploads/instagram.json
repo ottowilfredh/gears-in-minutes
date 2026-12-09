@@ -327,10 +327,14 @@
     "media_id": "18116973134140153",
     "permalink": "https://www.instagram.com/reel/DguUiOxBxNu/",
     "posted_at": "2026-12-09T10:04:25Z"
+   },
+   "gatevalve": {
+    "media_id": "18028062854716378",
+    "permalink": "https://www.instagram.com/reel/Dguh-IQPPId/",
+    "posted_at": "2026-12-09T12:01:40Z"
    }
   },
   "pending": {
-   "gatevalve": "fit/31-gatevalve.mp4 at 13:00 Berlin",
    "checkvalve": "fit/32-checkvalve.mp4 at 17:00 Berlin",
    "floatvalve": "fit/33-floatvalve.mp4 at 21:00 Berlin"
   }
