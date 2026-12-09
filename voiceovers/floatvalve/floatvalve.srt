@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,768
+Every time you flush, your toilet tank refills and stops at exactly the right level. No electronics, just a float.
+
+2
+00:00:08,240 --> 00:00:16,423
+The flush drains the tank. The float sinks with the water, the lever tips, and its short arm pulls the piston off the inlet.
+
+3
+00:00:17,860 --> 00:00:25,303
+Water rushes in through the open nozzle. As the level climbs, the float rises and the lever slowly turns back.
+
+4
+00:00:27,470 --> 00:00:36,543
+Near the top, the short arm presses a rubber washer onto the nozzle. The long arm gives leverage, so a light float beats mains pressure.
+
+5
+00:00:37,030 --> 00:00:46,153
+Speed it up. Flush, refill, shut off. The fill slows as the float rises, so the tank creeps up to full without overflowing.
+
+6
+00:00:46,650 --> 00:00:54,851
+Invented more than two hundred years ago, the ballcock still fills toilet tanks and cattle troughs around the world. That's the float valve.
+

@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:08,140
+This valve has no handle and no motor, yet it lets water go only one way. Watch the little hinged door inside.
+
+2
+00:00:08,620 --> 00:00:16,228
+When the pump pushes water forward, the flow lifts the disc off its seat and holds it up, so water passes underneath.
+
+3
+00:00:16,820 --> 00:00:24,223
+Now the pump stops. Nothing holds the disc up any more, so it swings down on its hinge pin and lands on the seat.
+
+4
+00:00:25,010 --> 00:00:32,677
+Water that tries to run backwards just presses the disc harder onto the seat. The more it pushes, the tighter it seals.
+
+5
+00:00:33,150 --> 00:00:42,360
+Speed it up. Forward, it opens. Backward, it slams shut. It switches all by itself, every single time the pump cycles.
+
+6
+00:00:42,830 --> 00:00:49,785
+Check valves stop sump pumps, wells and fire sprinklers from draining backwards. That's the swing check valve.
+
