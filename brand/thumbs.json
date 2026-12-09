@@ -27,5 +27,9 @@
  "anchor": "How a clock <em>ticks</em>",
  "motionworks": "Why it turns <em>12x slower</em>",
  "fusee": "A weak spring <em>pulls as hard</em>",
- "moonphase": "How a watch <em>shows the moon</em>"
+ "moonphase": "How a watch <em>shows the moon</em>",
+ "ballvalve": "A quarter turn <em>stops the water</em>",
+ "gatevalve": "Why it takes <em>so many turns</em>",
+ "checkvalve": "Water goes <em>only one way</em>",
+ "floatvalve": "How a toilet tank <em>stops filling</em>"
 }
