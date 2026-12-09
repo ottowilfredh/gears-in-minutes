@@ -843,19 +843,51 @@
   {
    "date": "2026-12-09",
    "theme": "Valves",
-   "status": "staged",
+   "status": "uploaded",
    "videos": [
     {
-     "slug": "ballvalve"
+     "slug": "ballvalve",
+     "video_id": "Z-pbqKbwx18",
+     "url": "https://youtube.com/shorts/Z-pbqKbwx18",
+     "privacy": "public",
+     "title": "How a Quarter Turn Shuts the Water Off: the Ball Valve #shorts",
+     "slot": "09:05",
+     "publish_at": "2026-12-09T08:07:00Z",
+     "playlists": [],
+     "thumbnail": null
     },
     {
-     "slug": "gatevalve"
+     "slug": "gatevalve",
+     "video_id": "XnZ-7xGVA8w",
+     "url": "https://youtube.com/shorts/XnZ-7xGVA8w",
+     "privacy": "private",
+     "title": "Why a Gate Valve Takes So Many Turns to Close #shorts",
+     "slot": "13:00",
+     "publish_at": null,
+     "playlists": [],
+     "thumbnail": null
     },
     {
-     "slug": "checkvalve"
+     "slug": "checkvalve",
+     "video_id": "PtB0xmBIFcE",
+     "url": "https://youtube.com/shorts/PtB0xmBIFcE",
+     "privacy": "private",
+     "title": "The Valve That Lets Water Go Only One Way: the Check Valve #shorts",
+     "slot": "17:00",
+     "publish_at": null,
+     "playlists": [],
+     "thumbnail": null
     },
     {
-     "slug": "floatvalve"
+     "slug": "floatvalve",
+     "video_id": "k3JyUsHfv20",
+     "url": "https://youtube.com/shorts/k3JyUsHfv20",
+     "privacy": "private",
+     "title": "How a Toilet Tank Knows When to Stop Filling: the Float Valve #shorts",
+     "slot": "21:00",
+     "publish_at": null,
+     "playlists": [],
+     "thumbnail": null
     }
    ],
    "note": "Built on 2026-12-08, but the worker stopped before rendering; published on 2026-12-09 instead. No Shorts went out on 2026-12-08.",
