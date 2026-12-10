@@ -320,7 +320,7 @@
   }
  },
  "instagram_2026-12-09": {
-  "account": "instagram_pendom-clap (@gearsinminutes, 29729551589991077)",
+  "account": "instagram_mbunda-venery (@gearsinminutes, 29729551589991077); ballvalve and gatevalve were posted via the old instagram_pendom-clap connection (removed 2026-12-10)",
   "format": "82% fit (instagram branch fit/NN-slug.mp4)",
   "published": {
    "ballvalve": {
@@ -338,10 +338,13 @@
     "permalink": "https://www.instagram.com/reel/DgwjNyLq33o/",
     "posted_at": "2026-12-10T06:51:02Z",
     "note": "posted late after reauth (new connection instagram_mbunda-venery)"
+   },
+   "floatvalve": {
+    "media_id": "17870390745677268",
+    "permalink": "https://www.instagram.com/reel/Dgwra9fxFgB/",
+    "posted_at": "2026-12-10T08:03:00Z",
+    "note": "posted late via instagram_mbunda-venery after YouTube public switch"
    }
-  },
-  "pending": {
-   "floatvalve": "fit/33-floatvalve.mp4 not posted yet; the 09:01 Berlin retry job posts it via instagram_mbunda-venery after the YouTube public switch"
   }
  },
  "instagram_2026-12-10": {

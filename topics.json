@@ -891,16 +891,15 @@
      "slug": "floatvalve",
      "video_id": "k3JyUsHfv20",
      "url": "https://youtube.com/shorts/k3JyUsHfv20",
-     "privacy": "private",
+     "privacy": "public",
      "title": "How a Toilet Tank Knows When to Stop Filling: the Float Valve #shorts",
      "slot": "21:00",
-     "publish_at": null,
+     "publish_at": "2026-12-10T08:01:43Z",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLecWep2IuJrY"
      ],
-     "thumbnail": "brand/thumbs/floatvalve.jpg",
-     "note": "21:00 public switch blocked by quotaExceeded; retry 2026-12-10 09:01 Berlin"
+     "thumbnail": "brand/thumbs/floatvalve.jpg"
     }
    ],
    "note": "Built on 2026-12-08, but the worker stopped before rendering; published on 2026-12-09 instead. No Shorts went out on 2026-12-08.",
