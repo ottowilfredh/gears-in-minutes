@@ -338,5 +338,16 @@
    "checkvalve": "fit/32-checkvalve.mp4 NOT POSTED: 17:00 Berlin attempt blocked, Instagram token invalidated (OAuthException 190), needs reconnect of instagram_pendom-clap",
    "floatvalve": "fit/33-floatvalve.mp4 NOT POSTED: 21:00 Berlin attempt blocked, Instagram token invalidated (OAuthException 190); retry 2026-12-10 09:01 Berlin"
   }
+ },
+ "instagram_2026-12-10": {
+  "account": "instagram_pendom-clap (@gearsinminutes, 29729551589991077)",
+  "format": "82% fit (instagram branch fit/NN-slug.mp4)",
+  "published": {},
+  "pending": {
+   "derailleur": "fit/34-derailleur.mp4 staged, slot 09:05 Berlin",
+   "vbrake": "fit/35-vbrake.mp4 staged, slot 13:00 Berlin",
+   "quickrelease": "fit/36-quickrelease.mp4 staged, slot 17:00 Berlin",
+   "bell": "fit/37-bell.mp4 staged, slot 21:00 Berlin"
+  }
  }
 }
