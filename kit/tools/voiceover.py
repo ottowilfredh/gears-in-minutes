@@ -1,7 +1,10 @@
 """Lay a voiceover onto a silent Inkworks clip: trim each line, place it at its cue, normalise to
 -14 LUFS, write an .srt, and mux into the final MP4.
 
-    python3 tools/voiceover.py spec.json silent.mp4 final.mp4 [--srt final.srt]
+    python3 tools/voiceover.py spec.json silent.mp4 final.mp4 [--srt final.srt] [--bed bed.wav]
+
+--bed lays a music bed (from tools/score_bed.py) under the voice: --bed-db below the voice (default -16 dB),
+ducked a further ~6 dB while the narrator talks, then the whole mix is brought back to the LUFS target.
 
 spec.json:
   { "cues": [0.30, 8.30, ...],                      # line start times in seconds (same list as the clip plan's VO)
@@ -38,6 +41,8 @@ def main():
     ap.add_argument("spec"); ap.add_argument("silent"); ap.add_argument("out")
     ap.add_argument("--srt", default="")
     ap.add_argument("--lufs", type=float, default=-14.0)
+    ap.add_argument("--bed", default="", help="music bed WAV to mix under the voice")
+    ap.add_argument("--bed-db", type=float, default=-16.0, help="bed level relative to its -14 LUFS master")
     a = ap.parse_args()
     spec = json.load(open(a.spec))
     base = os.path.dirname(os.path.abspath(a.spec))
@@ -78,6 +83,18 @@ def main():
     i = i0
     i2, p2 = loudness(vo)
     print(f"  loudness {i:.1f} -> {i2:.1f} LUFS, peak {p2:.1f} dBFS")
+    if a.bed:
+        both = os.path.join(tmp, "both.wav")
+        fc = (f"[1:a]aformat=channel_layouts=stereo,aresample=48000,volume={a.bed_db}dB,apad=whole_dur={vdur},atrim=0:{vdur}[b];"
+              "[0:a]asplit=2[v][key];"
+              "[b][key]sidechaincompress=threshold=0.02:ratio=4:attack=40:release=600:makeup=1[bd];"
+              "[v][bd]amix=inputs=2:normalize=0[m]")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", vo, "-i", a.bed, "-filter_complex", fc, "-map", "[m]", "-ar", "48000", both], check=True)
+        ib, _ = loudness(both)
+        vo = os.path.join(tmp, "vo_bed.wav")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", both, "-af", f"volume={a.lufs - ib:.2f}dB,alimiter=limit=0.84:level=false", vo], check=True)
+        i3, p3 = loudness(vo)
+        print(f"  with bed ({a.bed_db:+.0f} dB, ducked): {i3:.1f} LUFS, peak {p3:.1f} dBFS")
 
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a.silent, "-i", vo, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", a.out], check=True)
