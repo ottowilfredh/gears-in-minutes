@@ -908,7 +908,7 @@
   {
    "date": "2026-12-10",
    "theme": "Bicycles",
-   "status": "uploaded",
+   "status": "published_except_bell_youtube",
    "videos": [
     {
      "slug": "derailleur",
@@ -967,7 +967,9 @@
       "PLbbYxe3QxXy8",
       "PLb67lCWnj2YY"
      ],
-     "thumbnail": "brand/thumbs/bell.jpg"
+     "thumbnail": "brand/thumbs/bell.jpg",
+     "instagram": "https://www.instagram.com/reel/Dgx9sXxv2ga/",
+     "note": "21:00 make-public failed: YouTube quotaExceeded (shared quota). Still private; make public after the 09:00 Berlin reset on 2026-12-11."
     }
    ]
   }
