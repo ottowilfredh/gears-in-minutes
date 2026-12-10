@@ -355,10 +355,14 @@
     "media_id": "18113162174227769",
     "permalink": "https://www.instagram.com/reel/DgwvywRM4Rn/",
     "posted_at": "2026-12-10T08:40:52Z"
+   },
+   "vbrake": {
+    "media_id": "17921382441264628",
+    "permalink": "https://www.instagram.com/reel/DgxGzXvBs6Y/",
+    "posted_at": "2026-12-10T12:01:57Z"
    }
   },
   "pending": {
-   "vbrake": "fit/35-vbrake.mp4 staged, slot 13:00 Berlin",
    "quickrelease": "fit/36-quickrelease.mp4 staged, slot 17:00 Berlin",
    "bell": "fit/37-bell.mp4 staged, slot 21:00 Berlin"
   }

@@ -929,15 +929,16 @@
      "slug": "vbrake",
      "video_id": "xGqbBfcx76s",
      "url": "https://youtube.com/shorts/xGqbBfcx76s",
-     "privacy": "private",
+     "privacy": "public",
      "title": "How a Small Squeeze Stops a Whole Bike: the V-Brake #shorts",
      "slot": "13:00",
-     "publish_at": null,
+     "publish_at": "2026-12-10T12:01:12Z",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLb67lCWnj2YY"
      ],
-     "thumbnail": "brand/thumbs/vbrake.jpg"
+     "thumbnail": "brand/thumbs/vbrake.jpg",
+     "instagram": "https://www.instagram.com/reel/DgxGzXvBs6Y/"
     },
     {
      "slug": "quickrelease",
