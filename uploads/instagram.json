@@ -350,9 +350,14 @@
  "instagram_2026-12-10": {
   "account": "instagram_mbunda-venery (@gearsinminutes, 29729551589991077), reconnected 2026-12-10 after instagram_pendom-clap token was invalidated",
   "format": "82% fit (instagram branch fit/NN-slug.mp4)",
-  "published": {},
+  "published": {
+   "derailleur": {
+    "media_id": "18113162174227769",
+    "permalink": "https://www.instagram.com/reel/DgwvywRM4Rn/",
+    "posted_at": "2026-12-10T08:40:52Z"
+   }
+  },
   "pending": {
-   "derailleur": "fit/34-derailleur.mp4 staged, slot 09:05 Berlin",
    "vbrake": "fit/35-vbrake.mp4 staged, slot 13:00 Berlin",
    "quickrelease": "fit/36-quickrelease.mp4 staged, slot 17:00 Berlin",
    "bell": "fit/37-bell.mp4 staged, slot 21:00 Berlin"

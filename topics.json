@@ -908,7 +908,7 @@
   {
    "date": "2026-12-10",
    "theme": "Bicycles",
-   "status": "uploading",
+   "status": "uploaded",
    "videos": [
     {
      "slug": "derailleur",
@@ -918,8 +918,12 @@
      "title": "How a Bike Changes Gear While You Pedal: the Rear Derailleur #shorts",
      "slot": "09:05",
      "publish_at": "2026-12-10T08:08:00Z",
-     "playlists": [],
-     "thumbnail": "brand/thumbs/derailleur.jpg"
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLb67lCWnj2YY"
+     ],
+     "thumbnail": "brand/thumbs/derailleur.jpg",
+     "instagram": "https://www.instagram.com/reel/DgwvywRM4Rn/"
     },
     {
      "slug": "vbrake",
@@ -929,7 +933,10 @@
      "title": "How a Small Squeeze Stops a Whole Bike: the V-Brake #shorts",
      "slot": "13:00",
      "publish_at": null,
-     "playlists": [],
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLb67lCWnj2YY"
+     ],
      "thumbnail": "brand/thumbs/vbrake.jpg"
     },
     {
@@ -940,7 +947,10 @@
      "title": "How One Lever Locks a Bike Wheel On: the Quick Release #shorts",
      "slot": "17:00",
      "publish_at": null,
-     "playlists": [],
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLb67lCWnj2YY"
+     ],
      "thumbnail": "brand/thumbs/quickrelease.jpg"
     },
     {
@@ -951,7 +961,10 @@
      "title": "Why a Tiny Bike Bell Rings So Loud and Clear #shorts",
      "slot": "21:00",
      "publish_at": null,
-     "playlists": [],
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLb67lCWnj2YY"
+     ],
      "thumbnail": "brand/thumbs/bell.jpg"
     }
    ]
