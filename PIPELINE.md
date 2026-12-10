@@ -141,7 +141,7 @@ On tall phones Instagram fills the screen with a 9:16 Reel and crops its sides t
 ffmpeg -i in.mp4 -vf "scale=886:1574:flags=lanczos,pad=1080:1920:97:173:color=0xe6e9f0,format=yuv420p" -r 30 -c:v libx264 -profile:v high -crf 20 -maxrate 8M -bufsize 16M -c:a aac -b:a 128k -ar 48000 -movflags +faststart out.mp4
 ```
 
-Account: `instagram_pendom-clap` (@gearsinminutes) only, never the storychalkai connections. The Graph API cannot delete posts. Records: `uploads/instagram.json`.
+Account: `instagram_mbunda-venery` (@gearsinminutes) only, never the storychalkai connections. The Graph API cannot delete posts. Records: `uploads/instagram.json`.
 
 ### Daily Reels (part of every daily run, since 2026-12-03)
 1. Make the fit version of each of today's videos with the ffmpeg line above, add them to the `instagram` branch as
@@ -149,7 +149,7 @@ Account: `instagram_pendom-clap` (@gearsinminutes) only, never the storychalkai 
 2. Caption: the YouTube description with the "Every Short on Gears in Minutes..." line and the links block replaced by
    `A moving engineering drawing of a real mechanism, built in code with real kinematics. Follow @gearsinminutes for a new machine every day.`,
    then `Narration: AI voice.`, then the hashtags with `#gearsinminutes #shorts` replaced by `#reels #gearsinminutes #engineeringexplained #satisfying`.
-3. Composio session `gold`, account `instagram_pendom-clap`, `ig_user_id` `29729551589991077`:
+3. Composio session `gold`, account `instagram_mbunda-venery`, `ig_user_id` `29729551589991077`:
    `INSTAGRAM_POST_IG_USER_MEDIA` (`media_type` REELS, `video_url` = raw.githubusercontent.com/.../instagram/fit/NN-<slug>.mp4,
    `share_to_feed` true, `thumb_offset` 6000, caption), then `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH` with `creation_id` and `max_wait_seconds` 120.
 4. Post each Reel when its YouTube Short goes public: video 1 right after upload, videos 2 to 4 inside each slot's `send_later`.

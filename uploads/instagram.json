@@ -332,15 +332,20 @@
     "media_id": "18028062854716378",
     "permalink": "https://www.instagram.com/reel/Dguh-IQPPId/",
     "posted_at": "2026-12-09T12:01:40Z"
+   },
+   "checkvalve": {
+    "media_id": "17917641447574588",
+    "permalink": "https://www.instagram.com/reel/DgwjNyLq33o/",
+    "posted_at": "2026-12-10T06:51:02Z",
+    "note": "posted late after reauth (new connection instagram_mbunda-venery)"
    }
   },
   "pending": {
-   "checkvalve": "fit/32-checkvalve.mp4 NOT POSTED: 17:00 Berlin attempt blocked, Instagram token invalidated (OAuthException 190), needs reconnect of instagram_pendom-clap",
-   "floatvalve": "fit/33-floatvalve.mp4 NOT POSTED: 21:00 Berlin attempt blocked, Instagram token invalidated (OAuthException 190); retry 2026-12-10 09:01 Berlin"
+   "floatvalve": "fit/33-floatvalve.mp4 not posted yet; the 09:01 Berlin retry job posts it via instagram_mbunda-venery after the YouTube public switch"
   }
  },
  "instagram_2026-12-10": {
-  "account": "instagram_pendom-clap (@gearsinminutes, 29729551589991077)",
+  "account": "instagram_mbunda-venery (@gearsinminutes, 29729551589991077), reconnected 2026-12-10 after instagram_pendom-clap token was invalidated",
   "format": "82% fit (instagram branch fit/NN-slug.mp4)",
   "published": {},
   "pending": {
