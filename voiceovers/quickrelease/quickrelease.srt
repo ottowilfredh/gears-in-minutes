@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:06,483
+How can one little lever hold a bike wheel on with no tools at all? Watch the cam at the end of the rod.
+
+2
+00:00:06,970 --> 00:00:15,548
+Swinging the lever turns an off centre cam. It pulls a thin rod through the hollow axle, and the nut squeezes the fork from both sides.
+
+3
+00:00:16,190 --> 00:00:24,596
+The pull is strongest just before the lever is fully shut. Pushed past that point, the clamping force itself holds the lever closed.
+
+4
+00:00:25,400 --> 00:00:32,719
+To open it, you pull the lever back over that peak. Then the cam lets go of the rod, and the wheel drops out of the fork.
+
+5
+00:00:33,210 --> 00:00:39,695
+Speed it up. Close, lock, open. The lever never needs a spanner, and it never shakes loose.
+
+6
+00:00:40,180 --> 00:00:44,887
+An off centre cam that locks past its peak. That's the quick release skewer.
+

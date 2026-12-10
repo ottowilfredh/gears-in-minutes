@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:06,285
+How does a bike change gear while the chain is moving? Watch the little arm hanging under the rear cogs.
+
+2
+00:00:06,760 --> 00:00:14,637
+Each click of the shifter pulls the cable. The parallelogram swings inward and pushes the chain onto the next bigger cog.
+
+3
+00:00:15,980 --> 00:00:24,560
+On the biggest cog, one turn of the pedals turns the wheel less, so hills feel easy. The cage swings forward to take up the slack.
+
+4
+00:00:25,190 --> 00:00:33,393
+Let the cable out and a spring pulls the cage back. The chain steps down to the small cogs, and every pedal turn goes further.
+
+5
+00:00:33,870 --> 00:00:40,636
+Speed it up. Click, click, click, up the cassette. Release, and it drops back down, one cog at a time.
+
+6
+00:00:41,110 --> 00:00:47,117
+A cable, a spring and a slanted parallelogram. That's how the rear derailleur shifts your gears.
+
