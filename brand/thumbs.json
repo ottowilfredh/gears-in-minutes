@@ -31,5 +31,9 @@
  "ballvalve": "A quarter turn <em>stops the water</em>",
  "gatevalve": "Why it takes <em>so many turns</em>",
  "checkvalve": "Water goes <em>only one way</em>",
- "floatvalve": "How a toilet tank <em>stops filling</em>"
+ "floatvalve": "How a toilet tank <em>stops filling</em>",
+ "derailleur": "How a bike <em>changes gear</em>",
+ "vbrake": "A small squeeze <em>stops a bike</em>",
+ "quickrelease": "One lever <em>locks the wheel</em>",
+ "bell": "Why a bike bell <em>rings so clear</em>"
 }

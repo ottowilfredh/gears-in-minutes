@@ -68,8 +68,8 @@ export default {
   chart: { label: 'Cycle chart', note: 'The force peaks a little before the lever is shut.', markers: [] },
   layers: [{ key: 'fork', label: 'Fork', on: true }, { key: 'hub', label: 'Hub', on: true }],
   view: PORTRAIT
-    ? { target: [0.12, 0.25, 0], dir: [1.0, 0.8, 5.0], radius: 1.1, radiusFigure: 1.1, radiusCompact: 1.1, minDist: 3, maxDist: 30,
-        box: [[-0.8, -0.5, -0.35], [1.35, 1.0, 0.35]] }
+    ? { target: [0.3, 0.25, 0], dir: [1.0, 0.8, 5.0], radius: 1.2, radiusFigure: 1.2, radiusCompact: 1.2, minDist: 3, maxDist: 30,
+        box: [[-0.8, -0.5, -0.35], [1.65, 1.0, 0.35]] }
     : { target: [0.15, 0.25, 0], dir: [1.0, 0.8, 5.0], radius: 1.3, radiusFigure: 1.3, radiusCompact: 1.35, minDist: 3, maxDist: 30,
         box: [[-0.9, -0.45, -0.35], [1.4, 1.1, 0.35]] },
   compactCallouts: [1, 2, 3, 4, 5, 6],
