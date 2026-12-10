@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    6.89,
+    16.11,
+    25.32,
+    34.32,
+    42.27
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How can a gentle squeeze of your fingers stop a whole bike? Watch the two long arms beside the rim."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Pull the brake lever and the cable shortens between the arm tops. Both arms swing on their pivots, and the pads move in."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "The pads clamp the spinning rim from both sides. The long arms double the squeeze, and friction turns your speed into heat."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Let go of the lever, and a small spring at each pivot pushes its arm back out. The pads leave the rim, and the wheel spins free."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Squeeze, grip, release. Every stop is just two rubber pads pressing on a spinning rim."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Long arms, one cable and two springs. That's the V-brake."
+    }
+  ]
+}

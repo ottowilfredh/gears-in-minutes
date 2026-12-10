@@ -8,7 +8,7 @@
    hits the rim and bounces off, so the dome rings freely.
    Dome axis +Y, handlebar along X. Lever pivot axis along Y.
    psi (deg): lever angle, + = hammer pulled in, 0 = rest, -2.7 = touching.
-   Cycle 360: 0..150 push, 150..210 strike, 210..360 ring.
+   Cycle 360: 0..120 push, 120..240 strike (hit, bounce), 240..360 ring.
    ========================================================================= */
 import { HUES, D2R, mod, clamp01, smooth } from '../kit.js';
 
@@ -21,13 +21,13 @@ const C = { push: HUES.blue, hit: HUES.red, ring: HUES.ochre };
 
 const psiOf = (phi) => {
   const p = mod(phi, 360);
-  if (p < 150) return COCK * smooth(8, 140, p);
-  const t = p - 150;
+  if (p < 120) return COCK * smooth(6, 112, p);
+  const t = p - 120;
   if (t < 10) return COCK * Math.cos(W1 * t);                 // spring flings the hammer back
   const u = t - 10, e = Math.exp(-u / 14);                    // after the hit: bounces clear, settles at rest
-  return p < 240 ? e * (HIT * Math.cos(0.16 * u) + 4 * Math.sin(0.16 * u)) : 0;
+  return p < 200 ? e * (HIT * Math.cos(0.16 * u) + 4 * Math.sin(0.16 * u)) : 0;
 };
-const ringOf = (phi) => { const p = mod(phi, 360); return p < 160 ? 0 : Math.exp(-(p - 160) / 90) * (1 - smooth(345, 360, p)); };
+const ringOf = (phi) => { const p = mod(phi, 360); return p < 130 ? 0 : Math.exp(-(p - 130) / 110) * (1 - smooth(345, 360, p)); };
 
 export default {
   id: 'bell',
@@ -42,7 +42,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 262.6,
   phases: [
     { name: 'Push', nick: 'push', list: 'Push', short: 'PUSH', key: 'Thumb winds the spring', color: C.push,
       text: 'Your thumb pushes the lever. It turns on its pivot pin, pulls the hammer away from the dome and winds up a small spring.' },
@@ -51,12 +51,12 @@ export default {
     { name: 'Ring', nick: 'ring', list: 'Ring', short: 'RING', key: 'Dome rings freely', color: C.ring,
       text: 'The hammer has bounced clear, so nothing touches the dome while it rings. The steel shakes hundreds of times a second and sends waves through the air.' },
   ],
-  bounds: () => [0, 150, 210],
+  bounds: () => [0, 120, 240],
   instances: { count: 1, label: 'Bell', short: 'Bell', offset: [0] },
   driver: {
     inputLabel: 'Speed',
     inputHint: 'How often the rider rings.',
-    input: 0.12,
+    input: 0.14,
     target: (x) => 6 + 54 * x,
     inputFormat: (x) => `${(6 + 54 * x).toFixed(0)} per min`,
     inertia: 2,
@@ -121,18 +121,17 @@ export default {
 
     const base = new THREE.Color('#e3e8ef'), cP = new THREE.Color(C.push), cH = new THREE.Color(C.hit), cR = new THREE.Color(C.ring), hBase = new THREE.Color('#c7ced9'), dBase = new THREE.Color('#8dbcf2');
     function pose(theta) {
-      const phi = mod(theta, 360), psi = psiOf(phi), rg = ringOf(phi), ph = phi < 150 ? 0 : phi < 210 ? 1 : 2;
+      const phi = mod(theta, 360), psi = psiOf(phi), rg = ringOf(phi), ph = phi < 120 ? 0 : phi < 240 ? 1 : 2;
       lever.rotation.y = -psi * D2R;     // + psi pulls the hammer in, away from the dome wall
       spring.rotation.y = psi * D2R * 0.5;
       rings.forEach((r, i) => {
-        const f = phi < 160 ? 0 : mod((phi - 160) / 45 + i / 3, 1);
+        const f = phi < 130 ? 0 : mod((phi - 130) / 45 + i / 3, 1);
         r.scale.setScalar(RD + 0.05 + f * 0.55);
-        wMat[i].opacity = 0.9 * rg * (1 - f) * (phi < 160 ? 0 : 1);
+        wMat[i].opacity = 0.9 * rg * (1 - f) * (phi < 130 ? 0 : 1);
       });
       const touch = clamp01(1 - (psi - HIT) / 1.5);
-      const lb = ph === 0 ? 0 : ph === 1 ? (mod(phi, 360) - 150) : 0;
-      const lp = phi - [0, 150, 210][ph], len = [150, 60, 150][ph], on = smooth(0, 12, lp) * (1 - smooth(len - 12, len, lp));
-      levMat.color.copy(base).lerp(ph === 0 ? cP : ph === 1 ? cH : cR, 0.45 * on + 0 * lb);
+      const lp = phi - ph * 120, on = smooth(0, 15, lp) * (1 - smooth(105, 120, lp));
+      levMat.color.copy(base).lerp(ph === 0 ? cP : ph === 1 ? cH : cR, 0.45 * on);
       hammerMat.color.copy(hBase).lerp(cH, touch);
       domeMat.color.copy(dBase).lerp(cR, 0.7 * rg);
       domeMat.opacity = 0.2 + 0.15 * rg;

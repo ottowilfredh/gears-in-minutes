@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.48,
+    16.33,
+    25.18,
+    33.9,
+    40.52
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Why does a tiny bike bell ring so loud and clear? The secret is a hammer that never stays put."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Your thumb pushes the lever. It turns on its pivot pin, pulls the hammer away from the dome, and winds up a little spring."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Let go, and the spring flings the hammer back. It overshoots, smacks the edge of the dome, and bounces straight off."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Nothing is touching the dome now, so it rings freely. The steel shakes hundreds of times a second and sends waves through the air."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Push, strike, ring. Each flick of your thumb is one clean ding."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A spring, a hammer and a steel dome. That's the bicycle bell."
+    }
+  ]
+}

@@ -97,7 +97,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 275.9,
   phases: [
     { name: 'Shift up', nick: 'up', list: 'Shift up', short: 'SHIFT UP', key: 'Cable pulls the cage inward', color: C.up,
       text: 'Each click of the shifter pulls a little more cable. The parallelogram swings inward and the cage pushes the moving chain sideways, so it climbs onto the next bigger cog.' },
@@ -111,7 +111,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'How fast the rider runs through the gears.',
-    input: 0.12,
+    input: 0.13,
     target: (x) => 6 + 54 * x,
     inputFormat: (x) => `${(6 + 54 * x).toFixed(0)} per min`,
     inertia: 2,

@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    6.97,
+    16.19,
+    25.4,
+    33.21,
+    40.18
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How can one little lever hold a bike wheel on with no tools at all? Watch the cam at the end of the rod."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Swinging the lever turns an off centre cam. It pulls a thin rod through the hollow axle, and the nut squeezes the fork from both sides."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "The pull is strongest just before the lever is fully shut. Pushed past that point, the clamping force itself holds the lever closed."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "To open it, you pull the lever back over that peak. Then the cam lets go of the rod, and the wheel drops out of the fork."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Close, lock, open. The lever never needs a spanner, and it never shakes loose."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "An off centre cam that locks past its peak. That's the quick release skewer."
+    }
+  ]
+}

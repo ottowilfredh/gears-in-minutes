@@ -41,7 +41,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 273.2,
   phases: [
     { name: 'Closing', nick: 'close', list: 'Closing', short: 'CLOSING', key: 'Cam pulls the rod', color: C.close,
       text: 'Swinging the lever turns an off centre cam on its pivot pin. The cam pulls the rod through the hollow axle, and the nut on the far end squeezes the fork from both sides.' },
@@ -55,7 +55,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'How often the lever is opened and closed.',
-    input: 0.12,
+    input: 0.13,
     target: (x) => 6 + 54 * x,
     inputFormat: (x) => `${(6 + 54 * x).toFixed(0)} per min`,
     inertia: 2,

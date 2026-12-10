@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    6.76,
+    15.98,
+    25.19,
+    33.87,
+    41.11
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a bike change gear while the chain is moving? Watch the little arm hanging under the rear cogs."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Each click of the shifter pulls the cable. The parallelogram swings inward and pushes the chain onto the next bigger cog."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "On the biggest cog, one turn of the pedals turns the wheel less, so hills feel easy. The cage swings forward to take up the slack."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Let the cable out and a spring pulls the cage back. The chain steps down to the small cogs, and every pedal turn goes further."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Click, click, click, up the cassette. Release, and it drops back down, one cog at a time."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A cable, a spring and a slanted parallelogram. That's how the rear derailleur shifts your gears."
+    }
+  ]
+}

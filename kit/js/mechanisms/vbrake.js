@@ -48,7 +48,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 274.2,
   phases: [
     { name: 'Squeeze', nick: 'sq', list: 'Squeeze', short: 'SQUEEZE', key: 'Cable draws the arm tops together', color: C.sq,
       text: 'Pulling the brake lever shortens the cable between the arm tops. Both arms swing on their pivots and the pads move in toward the rim.' },
@@ -62,7 +62,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'How often the rider brakes.',
-    input: 0.14,
+    input: 0.13,
     target: (x) => 6 + 54 * x,
     inputFormat: (x) => `${(6 + 54 * x).toFixed(0)} per min`,
     inertia: 2,
