@@ -360,10 +360,14 @@
     "media_id": "17921382441264628",
     "permalink": "https://www.instagram.com/reel/DgxGzXvBs6Y/",
     "posted_at": "2026-12-10T12:01:57Z"
+   },
+   "quickrelease": {
+    "media_id": "18133293725477084",
+    "permalink": "https://www.instagram.com/reel/DgxiOEBBm7P/",
+    "posted_at": "2026-12-10T16:01:45Z"
    }
   },
   "pending": {
-   "quickrelease": "fit/36-quickrelease.mp4 staged, slot 17:00 Berlin",
    "bell": "fit/37-bell.mp4 staged, slot 21:00 Berlin"
   }
  }

@@ -944,15 +944,16 @@
      "slug": "quickrelease",
      "video_id": "6689mCtdv8s",
      "url": "https://youtube.com/shorts/6689mCtdv8s",
-     "privacy": "private",
+     "privacy": "public",
      "title": "How One Lever Locks a Bike Wheel On: the Quick Release #shorts",
      "slot": "17:00",
-     "publish_at": null,
+     "publish_at": "2026-12-10T16:00:46Z",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLb67lCWnj2YY"
      ],
-     "thumbnail": "brand/thumbs/quickrelease.jpg"
+     "thumbnail": "brand/thumbs/quickrelease.jpg",
+     "instagram": "https://www.instagram.com/reel/DgxiOEBBm7P/"
     },
     {
      "slug": "bell",
