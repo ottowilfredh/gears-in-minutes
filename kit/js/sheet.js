@@ -15,7 +15,7 @@ const ICON = {
   pause: '<svg viewBox="0 0 24 24" class="i-pause"><path d="M8 5v14M16 5v14"/></svg>',
   play: '<svg viewBox="0 0 24 24" class="i-play"><path d="M7 5l12 7-12 7z"/></svg>',
 };
-const speedLabel = (s) => (s === 1 ? '1x' : `1/${s}`);
+const speedLabel = (s) => (s === 1 ? '1x' : s < 1 ? `${Math.round(1 / s)}x` : `1/${s}`);
 
 export function createSheet(mech, { layout: forcedLayout } = {}) {
   const q = new URLSearchParams(location.search);

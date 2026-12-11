@@ -1,0 +1,6 @@
+How does a toaster know when to pop? A spring and a tiny magnet do all the work.
+Push the lever, and the bread slides down, stretching a spring. At the bottom, a steel latch meets a small electromagnet.
+Thin wires on both sides glow at about 600 degrees. The magnet holds the latch, and the timer counts down.
+When time is up, the timer cuts the magnet's power. The latch lets go, and the spring yanks the toast up.
+Speed it up. Down, toast, pop. The spring always wants up. The magnet just decides when.
+A spring, a magnet and hot wire. That's the pop-up toaster.

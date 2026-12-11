@@ -69,7 +69,7 @@ with sync_playwright() as p:
 
             sp = pg.locator("#slowSeg button")
             sp.first.click()
-            check("speed button", ev(f"{S}.slow") == int(sp.first.get_attribute("data-s")))
+            check("speed button", abs(ev(f"{S}.slow") - float(sp.first.get_attribute("data-s"))) < 1e-9)
 
             if pg.locator("#focusSeg button").count() > 2:
                 pg.locator("#focusSeg button").nth(2).click()
