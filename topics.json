@@ -908,7 +908,7 @@
   {
    "date": "2026-12-10",
    "theme": "Bicycles",
-   "status": "published_except_bell_youtube",
+   "status": "published",
    "videos": [
     {
      "slug": "derailleur",
@@ -959,17 +959,16 @@
      "slug": "bell",
      "video_id": "vhC-T9q7Y_U",
      "url": "https://youtube.com/shorts/vhC-T9q7Y_U",
-     "privacy": "private",
+     "privacy": "public",
      "title": "Why a Tiny Bike Bell Rings So Loud and Clear #shorts",
      "slot": "21:00",
-     "publish_at": null,
+     "publish_at": "2026-12-11T08:06:10Z",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLb67lCWnj2YY"
      ],
      "thumbnail": "brand/thumbs/bell.jpg",
-     "instagram": "https://www.instagram.com/reel/Dgx9sXxv2ga/",
-     "note": "21:00 make-public failed: YouTube quotaExceeded (shared quota). Still private; make public after the 09:00 Berlin reset on 2026-12-11."
+     "instagram": "https://www.instagram.com/reel/Dgx9sXxv2ga/"
     }
    ]
   },
@@ -1014,7 +1013,8 @@
      "instagram_fit": "instagram/fit/41-corkscrew.mp4",
      "thumbnail": "brand/thumbs/corkscrew.jpg"
     }
-   ]
+   ],
+   "theme_playlist": "PLMsHcU7FRjbo"
   }
  ],
  "playlists": {
@@ -1027,6 +1027,7 @@
   "Locks": "PLFeQxhlS_Hqk",
   "Clocks": "PLUzG-ysObiXA",
   "Valves": "PLecWep2IuJrY",
-  "Bicycles": "PLb67lCWnj2YY"
+  "Bicycles": "PLb67lCWnj2YY",
+  "Kitchen machines": "PLMsHcU7FRjbo"
  }
 }
