@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    6.71,
+    16.76,
+    26.81,
+    33.04,
+    40.55
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a winged corkscrew pull a stubborn cork with almost no effort? Watch the wings."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Turn the handle, and the spiral worm screws five turns into the cork. As it sinks, toothed rings turn two gears, and the wings rise."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Now push the wings down. Their gears drive the stem back up, and the worm drags the cork along with it."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "The cork slides free of the bottle. Twist it off the worm, and the wings hang ready for the next one."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Twist, press, out. Each wing is a lever, so you lift with three times your push."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A worm, two gears and a pair of wings. That's the winged corkscrew."
+    }
+  ]
+}

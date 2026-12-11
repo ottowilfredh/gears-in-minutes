@@ -46,7 +46,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 273.9,
   phases: [
     { name: 'Load', nick: 'load', list: 'Load', short: 'LOAD', key: 'Clove in, plunger comes down', color: C.load,
       text: 'Open the handles and drop a clove into the little cup. Closing them swings the upper handle down on its hinge, and the plunger comes down to meet the clove.' },
@@ -60,7 +60,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Cloves pressed per minute.',
-    input: 0.12,
+    input: 0.05,
     target: (x) => 3 + 27 * x,
     inputFormat: (x) => `${(3 + 27 * x).toFixed(0)} per min`,
     inertia: 2,

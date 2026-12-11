@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    6.57,
+    14.48,
+    22.38,
+    29.9,
+    36.44
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a can opener cut a perfect circle? The trick is, it never goes around the can."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Squeeze the handles, and a sharp wheel presses through the lid. Below the rim, a toothed wheel grabs hold."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Turn the key, and the toothed wheel drags the rim along. The whole can turns, while the sharp wheel rolls round the lid."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "After one full turn, the cut meets itself and closes a circle. Open the handles, and the lid comes free."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Clamp, turn, release. The opener stays still, and the can does the moving."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "One sharp wheel, one toothed wheel and a key. That's the can opener."
+    }
+  ]
+}

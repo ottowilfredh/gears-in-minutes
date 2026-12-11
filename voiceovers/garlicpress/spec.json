@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    6.9,
+    16.1,
+    25.29,
+    32.3,
+    39.3
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a little garlic press crush a whole clove so easily? It's a lever hiding in plain sight."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Open the handles and drop in a clove. Closing them swings the plunger down on its hinge, until it meets the clove."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Your hand is four times farther from the hinge than the plunger, so the plunger pushes four times harder, and garlic squeezes through the holes."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Open it up, and the plunger lifts out. The papery skin is too big for the holes, so it stays behind."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Load, squeeze, open. Long handles, short distance, big force."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A hinge, a plunger and a cup full of holes. That's the garlic press."
+    }
+  ]
+}

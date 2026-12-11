@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    6.29,
+    14.8,
+    23.31,
+    30.34,
+    37.7
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a toaster know when to pop? A spring and a tiny magnet do all the work."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Push the lever, and the bread slides down, stretching a spring. At the bottom, a steel latch meets a small electromagnet."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Thin wires on both sides glow at about 600 degrees. The magnet holds the latch, and the timer counts down."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "When time is up, the timer cuts the magnet's power. The latch lets go, and the spring yanks the toast up."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Down, toast, pop. The spring always wants up. The magnet just decides when."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A spring, a magnet and hot wire. That's the pop-up toaster."
+    }
+  ]
+}

@@ -41,7 +41,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 283.5,
   phases: [
     { name: 'Twist', nick: 'twist', list: 'Twist', short: 'TWIST', key: 'Worm in, wings rise', color: C.twist,
       text: 'Turn the handle and the spiral worm screws about five turns down into the cork. As the stem sinks, its ring-shaped teeth turn a small gear on each wing, so the wings rise.' },
@@ -55,7 +55,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Bottles opened per minute.',
-    input: 0.12,
+    input: 0.11,
     target: (x) => 2 + 18 * x,
     inputFormat: (x) => `${(2 + 18 * x).toFixed(0)} per min`,
     inertia: 2,

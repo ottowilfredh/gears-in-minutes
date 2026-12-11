@@ -49,7 +49,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 275.5,
   phases: [
     { name: 'Push down', nick: 'down', list: 'Push down', short: 'DOWN', key: 'Lever lowers the bread', color: C.down,
       text: 'Pushing the lever slides the bread carriage down a rod and stretches the pop-up spring. At the bottom, a steel latch meets a small electromagnet and the power switches on.' },

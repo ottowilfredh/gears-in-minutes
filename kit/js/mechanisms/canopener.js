@@ -35,7 +35,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 264.8,
   phases: [
     { name: 'Clamp', nick: 'clamp', list: 'Clamp', short: 'CLAMP', key: 'Cutter pierces the lid', color: C.clamp,
       text: 'Squeezing the handles pushes a sharp cutting wheel down through the lid, just inside the rim. Underneath, a toothed drive wheel grips the outside of the rim.' },
@@ -49,7 +49,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Cans opened per minute.',
-    input: 0.12,
+    input: 0.17,
     target: (x) => 2 + 18 * x,
     inputFormat: (x) => `${(2 + 18 * x).toFixed(0)} per min`,
     inertia: 2,
