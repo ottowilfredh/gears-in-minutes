@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:05,814
+How does a toaster know when to pop? A spring and a tiny magnet do all the work.
+
+2
+00:00:06,290 --> 00:00:14,028
+Push the lever, and the bread slides down, stretching a spring. At the bottom, a steel latch meets a small electromagnet.
+
+3
+00:00:14,800 --> 00:00:22,275
+Thin wires on both sides glow at about 600 degrees. The magnet holds the latch, and the timer counts down.
+
+4
+00:00:23,310 --> 00:00:29,856
+When time is up, the timer cuts the magnet's power. The latch lets go, and the spring yanks the toast up.
+
+5
+00:00:30,340 --> 00:00:37,227
+Speed it up. Down, toast, pop. The spring always wants up. The magnet just decides when.
+
+6
+00:00:37,700 --> 00:00:41,979
+A spring, a magnet and hot wire. That's the pop-up toaster.
+

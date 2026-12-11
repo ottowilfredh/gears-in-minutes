@@ -972,6 +972,49 @@
      "note": "21:00 make-public failed: YouTube quotaExceeded (shared quota). Still private; make public after the 09:00 Berlin reset on 2026-12-11."
     }
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "theme": "Kitchen machines",
+   "status": "staged",
+   "videos": [
+    {
+     "slug": "toaster",
+     "title": "How a Toaster Knows When to Pop: the Pop-Up Toaster #shorts",
+     "slot": "09:05",
+     "mechanism": "Pop-up toaster (bread carriage on a rod, pop-up spring, steel latch, electromagnet, nichrome heating wires, timer)",
+     "media": "media/2026-12-11/01-toaster.mp4",
+     "instagram_fit": "instagram/fit/38-toaster.mp4",
+     "thumbnail": "brand/thumbs/toaster.jpg"
+    },
+    {
+     "slug": "canopener",
+     "title": "How a Can Opener Cuts a Perfect Circle: the Can Opener #shorts",
+     "slot": "13:00",
+     "mechanism": "Hand can opener (sharp cutting wheel, toothed drive wheel, key, squeeze handles, rotating can)",
+     "media": "media/2026-12-11/02-canopener.mp4",
+     "instagram_fit": "instagram/fit/39-canopener.mp4",
+     "thumbnail": "brand/thumbs/canopener.jpg"
+    },
+    {
+     "slug": "garlicpress",
+     "title": "How a Garlic Press Multiplies Your Squeeze: the Garlic Press #shorts",
+     "slot": "17:00",
+     "mechanism": "Garlic press (hinge, lever handles, plunger, perforated cup)",
+     "media": "media/2026-12-11/03-garlicpress.mp4",
+     "instagram_fit": "instagram/fit/40-garlicpress.mp4",
+     "thumbnail": "brand/thumbs/garlicpress.jpg"
+    },
+    {
+     "slug": "corkscrew",
+     "title": "How a Winged Corkscrew Pulls a Cork for You #shorts",
+     "slot": "21:00",
+     "mechanism": "Winged corkscrew (handle, spiral worm, toothed stem, two geared wings, bottle neck frame)",
+     "media": "media/2026-12-11/04-corkscrew.mp4",
+     "instagram_fit": "instagram/fit/41-corkscrew.mp4",
+     "thumbnail": "brand/thumbs/corkscrew.jpg"
+    }
+   ]
   }
  ],
  "playlists": {
