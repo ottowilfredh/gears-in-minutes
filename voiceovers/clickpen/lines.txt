@@ -1,0 +1,6 @@
+How does a click pen keep its tip out after one click, and hide it after the next? A tiny spinning part does the counting.
+Press the button and a plunger pushes the refill down against its spring. Its slanted teeth also nudge a little rotor around.
+Let go, and the rotor turns a bit more and drops onto a ledge inside the barrel. The tip stays out, locked.
+Click again and the rotor turns past the ledge into a deep slot. The spring pushes the refill back up and the tip hides.
+Speed it up. Press, lock, retract. Every click turns the rotor one eighth of a turn.
+A spring, a rotor and a ring of ribs. That's the click pen.
