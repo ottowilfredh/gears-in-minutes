@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.24,
+    17.74,
+    28.24,
+    37.79,
+    44.92
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a crank sharpener carve the same perfect point every time? Two spinning cutters do it together."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Push the pencil in. Inside, two spiral cutters lean together in a cone, already the shape of the point."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Turn the crank and the cutters orbit the pencil. A small gear on each one rolls around a fixed ring, so each cutter also spins three times per turn."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Pull the pencil out. The cutters sit at one fixed angle, so the point is always twenty two degrees. The shavings fall into the drawer."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. In, sharpen, out. Forty teeth on the ring, ten on each cutter gear."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A crank, two cutters and a ring gear. That's the crank sharpener."
+    }
+  ]
+}

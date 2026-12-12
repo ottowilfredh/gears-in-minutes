@@ -52,7 +52,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 271.7,
   phases: [
     { name: 'Press', nick: 'press', list: 'Press', short: 'PRESS', key: 'Lever pushes both punches', color: C.press,
       text: 'Push the handle and the lever swings down on its pivot. It presses on two steel punches at once, and they slide down their guides to the paper.' },
@@ -66,7 +66,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Punches per minute.',
-    input: 0.1,
+    input: 0.04,
     target: (x) => 3 + 27 * x,
     inputFormat: (x) => `${(3 + 27 * x).toFixed(0)} per min`,
     inertia: 2,

@@ -60,7 +60,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 263.5,
   phases: [
     { name: 'Press', nick: 'press', list: 'Press', short: 'PRESS', key: 'Blade drives the staple', color: C.press,
       text: 'Pushing down swings the head on its hinge until the magazine sits on the paper. Then a thin blade drives the front staple down, and its legs punch through the paper.' },
@@ -74,7 +74,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Staples per minute.',
-    input: 0.1,
+    input: 0.06,
     target: (x) => 3 + 27 * x,
     inputFormat: (x) => `${(3 + 27 * x).toFixed(0)} per min`,
     inertia: 2,
@@ -87,7 +87,7 @@ export default {
   chart: { label: 'Cycle chart', note: 'The legs only bend once they reach the anvil.', markers: [] },
   layers: [{ key: 'cover', label: 'Cover', on: true }],
   view: PORTRAIT
-    ? { target: [-0.2, 0.35, 0], dir: [2.7, 1.5, 1.7], radius: 0.95, radiusFigure: 0.95, radiusCompact: 0.95, minDist: 3, maxDist: 30,
+    ? { target: [-0.2, 0.35, 0], dir: [2.7, 1.5, 1.7], radius: 0.78, radiusFigure: 0.78, radiusCompact: 0.78, minDist: 3, maxDist: 30,
         box: [[-1.75, -0.05, -0.5], [1.0, 1.0, 0.5]] }
     : { target: [-0.35, 0.3, 0], dir: [1.6, 1.25, 2.6], radius: 1.3, radiusFigure: 1.3, radiusCompact: 1.3, minDist: 3, maxDist: 30,
         box: [[-1.75, -0.05, -0.5], [1.0, 1.0, 0.5]] },

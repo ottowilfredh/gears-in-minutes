@@ -48,7 +48,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 280.7,
   phases: [
     { name: 'Pencil in', nick: 'in', list: 'Pencil in', short: 'IN', key: 'Pencil meets the cutter cone', color: C.in,
       text: 'Push a pencil into the hole. Inside, two spiral cutters lean together in a cone, already the shape of the point you want.' },
@@ -62,7 +62,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Pencils per minute.',
-    input: 0.1,
+    input: 0.03,
     target: (x) => 3 + 27 * x,
     inputFormat: (x) => `${(3 + 27 * x).toFixed(0)} per min`,
     inertia: 2,

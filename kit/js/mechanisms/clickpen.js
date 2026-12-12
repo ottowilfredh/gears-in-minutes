@@ -55,7 +55,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 242.6,
   phases: [
     { name: 'Press', nick: 'press', list: 'Press', short: 'PRESS', key: 'Teeth push and twist the rotor', color: C.press,
       text: 'Press the button and its slanted teeth push the rotor down, clear of the ribs inside the barrel. The refill slides down, the tip comes out, and the teeth twist the rotor a little.' },
@@ -69,7 +69,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Out and back cycles per minute.',
-    input: 0.1,
+    input: 0.07,
     target: (x) => 3 + 27 * x,
     inputFormat: (x) => `${(3 + 27 * x).toFixed(0)} per min`,
     inertia: 2,

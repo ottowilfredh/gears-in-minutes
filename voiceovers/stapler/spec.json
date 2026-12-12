@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.26,
+    15.92,
+    24.58,
+    32.59,
+    39.09
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a stapler fold a staple flat behind the paper? The trick is a little dent in the base."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Press the top and a thin blade pushes the front staple off the strip, straight down through the paper."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Under the paper, the legs hit a curved dent called the anvil. It bends them inward, so they fold flat against the back."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Let go and a spring lifts the head. Another spring pushes the strip forward, so the next staple waits under the blade."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Press, fold, return. One staple per press, sixteen on this strip."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A blade, an anvil and two springs. That's the stapler."
+    }
+  ]
+}
