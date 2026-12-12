@@ -1015,6 +1015,49 @@
     }
    ],
    "theme_playlist": "PLMsHcU7FRjbo"
+  },
+  {
+   "date": "2026-12-12",
+   "theme": "Office tools",
+   "status": "staged",
+   "videos": [
+    {
+     "slug": "clickpen",
+     "title": "How a Click Pen Counts Your Clicks: the Retractable Pen #shorts",
+     "slot": "09:05",
+     "mechanism": "Retractable click pen (button, plunger with slanted teeth, rotor with four lugs, barrel ribs and ledges, return spring, refill)",
+     "media": "media/2026-12-12/01-clickpen.mp4",
+     "instagram_fit": "instagram/fit/42-clickpen.mp4",
+     "thumbnail": "brand/thumbs/clickpen.jpg"
+    },
+    {
+     "slug": "stapler",
+     "title": "How a Stapler Folds the Legs Flat: the Desk Stapler #shorts",
+     "slot": "13:00",
+     "mechanism": "Desk stapler (hinged head, driver blade, staple strip, feed spring, return spring, anvil with clinch grooves)",
+     "media": "media/2026-12-12/02-stapler.mp4",
+     "instagram_fit": "instagram/fit/43-stapler.mp4",
+     "thumbnail": "brand/thumbs/stapler.jpg"
+    },
+    {
+     "slug": "holepunch",
+     "title": "How a Hole Punch Cuts Two Clean Holes: the Hole Punch #shorts",
+     "slot": "17:00",
+     "mechanism": "Two-hole punch (lever on pivot posts, two spring-loaded punches in a guide block, die plate, chad tray; 80 mm spacing, 6 mm holes)",
+     "media": "media/2026-12-12/03-holepunch.mp4",
+     "instagram_fit": "instagram/fit/44-holepunch.mp4",
+     "thumbnail": "brand/thumbs/holepunch.jpg"
+    },
+    {
+     "slug": "sharpener",
+     "title": "How a Crank Sharpener Carves a Perfect Point #shorts",
+     "slot": "21:00",
+     "mechanism": "Crank pencil sharpener (crank, carrier, two spiral cutters with 10-tooth pinions, fixed 40-tooth internal ring gear, shavings drawer)",
+     "media": "media/2026-12-12/04-sharpener.mp4",
+     "instagram_fit": "instagram/fit/45-sharpener.mp4",
+     "thumbnail": "brand/thumbs/sharpener.jpg"
+    }
+   ]
   }
  ],
  "playlists": {
