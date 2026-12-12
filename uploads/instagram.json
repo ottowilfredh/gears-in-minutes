@@ -372,5 +372,21 @@
     "posted_at": "2026-12-10T20:01:36Z"
    }
   }
+ },
+ "instagram_2026-12-12": {
+  "account": "instagram_mbunda-venery (@gearsinminutes, 29729551589991077)",
+  "format": "82% fit (instagram branch fit/NN-slug.mp4)",
+  "published": {
+   "clickpen": {
+    "media_id": "17981838174168250",
+    "permalink": "https://www.instagram.com/reel/Dg2TbIDqvi-/",
+    "posted_at": "2026-12-12T12:28:26Z"
+   }
+  },
+  "pending": {
+   "stapler": "fit/43-stapler.mp4",
+   "holepunch": "fit/44-holepunch.mp4",
+   "sharpener": "fit/45-sharpener.mp4"
+  }
  }
 }
