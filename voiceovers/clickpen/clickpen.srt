@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,815
+How does a click pen keep its tip out after one click, and hide it after the next? A tiny spinning part does the counting.
+
+2
+00:00:08,300 --> 00:00:15,810
+Press the button and a plunger pushes the refill down against its spring. Its slanted teeth also nudge a little rotor around.
+
+3
+00:00:16,480 --> 00:00:23,716
+Let go, and the rotor turns a bit more and drops onto a ledge inside the barrel. The tip stays out, locked.
+
+4
+00:00:24,660 --> 00:00:32,302
+Click again and the rotor turns past the ledge into a deep slot. The spring pushes the refill back up and the tip hides.
+
+5
+00:00:32,790 --> 00:00:38,870
+Speed it up. Press, lock, retract. Every click turns the rotor one eighth of a turn.
+
+6
+00:00:39,340 --> 00:00:43,574
+A spring, a rotor and a ring of ribs. That's the click pen.
+

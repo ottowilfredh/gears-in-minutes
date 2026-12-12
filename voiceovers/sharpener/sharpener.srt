@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:06,759
+How does a crank sharpener carve the same perfect point every time? Two spinning cutters do it together.
+
+2
+00:00:07,240 --> 00:00:14,933
+Push the pencil in. Inside, two spiral cutters lean together in a cone, already the shape of the point.
+
+3
+00:00:17,740 --> 00:00:27,511
+Turn the crank and the cutters orbit the pencil. A small gear on each one rolls around a fixed ring, so each cutter also spins three times per turn.
+
+4
+00:00:28,240 --> 00:00:37,308
+Pull the pencil out. The cutters sit at one fixed angle, so the point is always twenty two degrees. The shavings fall into the drawer.
+
+5
+00:00:37,790 --> 00:00:44,438
+Speed it up. In, sharpen, out. Forty teeth on the ring, ten on each cutter gear.
+
+6
+00:00:44,920 --> 00:00:49,092
+A crank, two cutters and a ring gear. That's the crank sharpener.
+
