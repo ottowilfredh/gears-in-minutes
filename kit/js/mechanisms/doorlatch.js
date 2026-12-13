@@ -51,7 +51,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 249.1,
   phases: [
     { name: 'Turn', nick: 'turn', list: 'Turn', short: 'TURN', key: 'Handle pulls the bolt in', color: C.turn,
       text: 'Push the handle down and it turns a square spindle. A cam on the spindle drags a retractor back, pulling the bolt into the door.' },
@@ -65,7 +65,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Openings per minute.',
-    input: 0.1,
+    input: 0.06,
     target: (x) => 3 + 27 * x,
     inputFormat: (x) => `${(3 + 27 * x).toFixed(0)} per min`,
     inertia: 2,

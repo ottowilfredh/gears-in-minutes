@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.42,
+    16.62,
+    25.81,
+    33.0,
+    39.52
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Why does a door with a closer never slam? A spring wants to slam it, and a pocket of oil won't let it."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Open the door and the arm turns a small gear inside the closer. It drives a toothed piston along and squeezes a strong spring."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Let go and the spring pushes the piston back. But the oil has to squeeze through a tiny valve, so the door swings shut slowly."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "For the last few degrees a second, bigger channel opens. The door speeds up just enough to push its latch home."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Open, close, latch. Two little screws on the body set those two speeds."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A gear, a spring and a pocket of oil. That's the door closer."
+    }
+  ]
+}

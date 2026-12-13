@@ -46,7 +46,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 263.7,
   phases: [
     { name: 'Push', nick: 'push', list: 'Push', short: 'PUSH', key: 'Pad slides, rocker pulls bolt', color: C.push,
       text: 'Push the bar and it swings down on two short links, so it also slides sideways. That slide tips a rocker in the head, which pulls the latch bolt out of the frame.' },
@@ -60,7 +60,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Exits per minute.',
-    input: 0.1,
+    input: 0.04,
     target: (x) => 3 + 27 * x,
     inputFormat: (x) => `${(3 + 27 * x).toFixed(0)} per min`,
     inertia: 2,

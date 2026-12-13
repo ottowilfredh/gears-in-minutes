@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.17,
+    17.97,
+    27.78,
+    36.21,
+    43.03
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Why do fire exits have a long bar instead of a handle? Because any push, anywhere along it, has to open the door."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Push the bar and it swings down on two short links, so it also slides sideways. That tips a rocker, which pulls the latch bolt out of the frame."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "With the bolt pulled in, the same push just swings the door open. No handle to find, even in a crowd."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Let go and a spring pushes the bar back out. As the door closes, the slanted bolt rides over the strike and snaps in."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Push, open, reset. A push of about three centimetres is all it takes."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Two links, a rocker and a spring bolt. That's the panic bar."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.3,
+    16.96,
+    25.62,
+    34.26,
+    40.61
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Why does a door stay shut until you turn the handle, but still close with a click? It's all in the shape of one little bolt."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Turn the handle and a small cam inside the door pulls the latch bolt back in, squeezing a spring."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "With the bolt tucked away, the door swings open. Let go of the handle and the spring pushes the bolt back out."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Close the door and the bolt's slanted face slides along the strike plate and gets pushed in. Then it snaps into the hole. Click."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Turn, open, close. The bolt only sticks out twelve millimetres."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A handle, a spring and a slanted bolt. That's the door latch."
+    }
+  ]
+}

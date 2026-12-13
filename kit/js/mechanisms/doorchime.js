@@ -41,7 +41,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 268.9,
   phases: [
     { name: 'Press', nick: 'press', list: 'Press', short: 'PRESS', key: 'Coil pulls the plunger', color: C.press,
       text: 'Pressing the button sends current through a coil of wire. It becomes a magnet and yanks an iron rod forward so hard it smacks the first metal bar. Ding.' },
@@ -55,7 +55,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Rings per minute.',
-    input: 0.1,
+    input: 0.05,
     target: (x) => 3 + 27 * x,
     inputFormat: (x) => `${(3 + 27 * x).toFixed(0)} per min`,
     inertia: 2,

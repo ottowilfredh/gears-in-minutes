@@ -52,7 +52,7 @@ export default {
     layout: 'figure',
   },
   cycle: 360,
-  start: 0,
+  start: 267.1,
   phases: [
     { name: 'Open', nick: 'open', list: 'Open', short: 'OPEN', key: 'Pinion squeezes the spring', color: C.open,
       text: 'Open the door and the arm turns a small gear inside the closer. The gear drives a toothed piston along the body and squeezes a strong spring. Oil flows past freely.' },
@@ -66,7 +66,7 @@ export default {
   driver: {
     inputLabel: 'Speed',
     inputHint: 'Openings per minute.',
-    input: 0.1,
+    input: 0.05,
     target: (x) => 3 + 27 * x,
     inputFormat: (x) => `${(3 + 27 * x).toFixed(0)} per min`,
     inertia: 2,
