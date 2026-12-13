@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:06,814
+How does one push of a doorbell make two notes? An iron rod gets fired twice, once each way.
+
+2
+00:00:07,280 --> 00:00:15,912
+Press the button and current flows through a coil. It becomes a magnet, yanks the iron rod forward, and it smacks the first bar. Ding.
+
+3
+00:00:16,480 --> 00:00:24,189
+Let go and the magnet switches off. A squeezed spring throws the rod back into the second, longer bar. Dong.
+
+4
+00:00:25,670 --> 00:00:32,538
+The bars keep ringing on their own, a high note and a low note fading together, while the rod settles in the middle.
+
+5
+00:00:33,030 --> 00:00:38,855
+Speed it up. Press, release, ring. The whole thing runs on just sixteen volts.
+
+6
+00:00:39,350 --> 00:00:43,754
+A coil, a spring and two metal bars. That's the doorbell chime.
+

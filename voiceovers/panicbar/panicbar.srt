@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,680
+Why do fire exits have a long bar instead of a handle? Because any push, anywhere along it, has to open the door.
+
+2
+00:00:08,170 --> 00:00:17,315
+Push the bar and it swings down on two short links, so it also slides sideways. That tips a rocker, which pulls the latch bolt out of the frame.
+
+3
+00:00:17,970 --> 00:00:24,596
+With the bolt pulled in, the same push just swings the door open. No handle to find, even in a crowd.
+
+4
+00:00:27,780 --> 00:00:35,715
+Let go and a spring pushes the bar back out. As the door closes, the slanted bolt rides over the strike and snaps in.
+
+5
+00:00:36,210 --> 00:00:42,556
+Speed it up. Push, open, reset. A push of about three centimetres is all it takes.
+
+6
+00:00:43,030 --> 00:00:47,167
+Two links, a rocker and a spring bolt. That's the panic bar.
+
