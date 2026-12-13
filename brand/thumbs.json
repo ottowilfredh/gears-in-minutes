@@ -43,5 +43,9 @@
  "clickpen": "A tiny rotor <em>counts the clicks</em>",
  "stapler": "A dent that <em>folds the legs</em>",
  "holepunch": "A lever that <em>punches two holes</em>",
- "sharpener": "Two cutters <em>carve the point</em>"
+ "sharpener": "Two cutters <em>carve the point</em>",
+ "doorlatch": "A slanted bolt <em>clicks shut</em>",
+ "doorcloser": "Oil that <em>stops the slam</em>",
+ "doorchime": "One push, <em>two notes</em>",
+ "panicbar": "A bar that opens <em>with any push</em>"
 }
