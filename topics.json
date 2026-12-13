@@ -1019,7 +1019,7 @@
   {
    "date": "2026-12-12",
    "theme": "Office tools",
-   "status": "uploading",
+   "status": "partly published",
    "videos": [
     {
      "slug": "clickpen",
@@ -1033,7 +1033,8 @@
      "url": "https://youtube.com/shorts/hz84cE5slro",
      "privacy": "public",
      "publish_at": "2026-12-12T12:08:00Z",
-     "instagram": "https://www.instagram.com/reel/Dg2TbIDqvi-/"
+     "instagram": "https://www.instagram.com/reel/Dg2TbIDqvi-/",
+     "note_playlists": "playlists and thumbnail not set yet (run interrupted)"
     },
     {
      "slug": "stapler",
@@ -1045,7 +1046,8 @@
      "thumbnail": "brand/thumbs/stapler.jpg",
      "video_id": "WaRIMEsCb_Y",
      "url": "https://youtube.com/shorts/WaRIMEsCb_Y",
-     "privacy": "private"
+     "privacy": "private",
+     "note": "make-public failed: the 2026-12-12 upload run stopped (worker restarts) before the 13:00/17:00/21:00 publish steps were scheduled; Reel not posted yet; playlists and thumbnail not set yet"
     },
     {
      "slug": "holepunch",
@@ -1057,7 +1059,8 @@
      "thumbnail": "brand/thumbs/holepunch.jpg",
      "video_id": "drSIPK30yTM",
      "url": "https://youtube.com/shorts/drSIPK30yTM",
-     "privacy": "private"
+     "privacy": "private",
+     "note": "make-public failed: the 2026-12-12 upload run stopped (worker restarts) before the 13:00/17:00/21:00 publish steps were scheduled; Reel not posted yet; playlists and thumbnail not set yet"
     },
     {
      "slug": "sharpener",
@@ -1069,7 +1072,8 @@
      "thumbnail": "brand/thumbs/sharpener.jpg",
      "video_id": "JktsgSa7wwU",
      "url": "https://youtube.com/shorts/JktsgSa7wwU",
-     "privacy": "private"
+     "privacy": "private",
+     "note": "make-public failed: the 2026-12-12 upload run stopped (worker restarts) before the 13:00/17:00/21:00 publish steps were scheduled; Reel not posted yet; playlists and thumbnail not set yet"
     }
    ],
    "theme_playlist": "PLJw29N4xufU4"
