@@ -1077,6 +1077,49 @@
     }
    ],
    "theme_playlist": "PLJw29N4xufU4"
+  },
+  {
+   "date": "2026-12-13",
+   "theme": "Door mechanisms",
+   "status": "staging",
+   "videos": [
+    {
+     "slug": "doorlatch",
+     "title": "How a Door Latch Clicks Shut by Itself: the Tubular Latch #shorts",
+     "slot": "09:05",
+     "mechanism": "Tubular door latch (lever handle, cam and retractor, latch spring, slanted latch bolt with 12 mm throw, strike plate on the jamb)",
+     "media": "media/2026-12-13/01-doorlatch.mp4",
+     "instagram_fit": "instagram/fit/46-doorlatch.mp4",
+     "thumbnail": "brand/thumbs/doorlatch.jpg"
+    },
+    {
+     "slug": "doorcloser",
+     "title": "How a Door Closer Stops the Slam: the Hydraulic Closer #shorts",
+     "slot": "13:00",
+     "mechanism": "Overhead door closer (rack and pinion body, main spring, hydraulic oil with sweep and latch valves, main arm, forearm, frame bracket)",
+     "media": "media/2026-12-13/02-doorcloser.mp4",
+     "instagram_fit": "instagram/fit/47-doorcloser.mp4",
+     "thumbnail": "brand/thumbs/doorcloser.jpg"
+    },
+    {
+     "slug": "doorchime",
+     "title": "How a Doorbell Says Ding-Dong: the Two-Note Chime #shorts",
+     "slot": "17:00",
+     "mechanism": "Two-note doorbell chime (push button, 16 V transformer circuit, solenoid coil, iron plunger with striker tips, return spring, high and low tone bars)",
+     "media": "media/2026-12-13/03-doorchime.mp4",
+     "instagram_fit": "instagram/fit/48-doorchime.mp4",
+     "thumbnail": "brand/thumbs/doorchime.jpg"
+    },
+    {
+     "slug": "panicbar",
+     "title": "How a Panic Bar Opens With Any Push: the Fire Exit Bar #shorts",
+     "slot": "21:00",
+     "mechanism": "Panic exit bar, rim device (push pad on two parallel links, return spring, rocker in the head, slanted latch bolt, surface strike on the frame)",
+     "media": "media/2026-12-13/04-panicbar.mp4",
+     "instagram_fit": "instagram/fit/49-panicbar.mp4",
+     "thumbnail": "brand/thumbs/panicbar.jpg"
+    }
+   ]
   }
  ],
  "playlists": {
