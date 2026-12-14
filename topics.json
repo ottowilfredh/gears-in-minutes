@@ -1126,8 +1126,9 @@
      "video_id": "CO0C7opv8Yg",
      "url": "https://youtube.com/shorts/CO0C7opv8Yg",
      "privacy": "private",
-     "publish_at": "2026-12-14T16:00:00Z",
-     "note_pending": "send_later at 17:00 Berlin: make public + Reel; playlists and thumbnail at next morning carry-over"
+     "publish_at": null,
+     "instagram": "https://www.instagram.com/reel/Dg71f2NtJ0h/",
+     "note": "YouTube quotaExceeded again at 2026-12-14 16:00Z: still private; Reel posted 16:02Z. Next morning: make public, playlists, thumbnail"
     },
     {
      "slug": "panicbar",
