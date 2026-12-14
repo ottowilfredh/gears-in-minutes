@@ -1046,8 +1046,9 @@
      "thumbnail": "brand/thumbs/stapler.jpg",
      "video_id": "WaRIMEsCb_Y",
      "url": "https://youtube.com/shorts/WaRIMEsCb_Y",
-     "privacy": "private",
-     "note": "make-public failed: the 2026-12-12 upload run stopped (worker restarts) before the 13:00/17:00/21:00 publish steps were scheduled; Reel not posted yet; playlists and thumbnail not set yet"
+     "privacy": "public",
+     "publish_at": "2026-12-14T08:07:00Z",
+     "note_pending": "Reel, playlists and thumbnail being set on 2026-12-14"
     },
     {
      "slug": "holepunch",
@@ -1059,8 +1060,9 @@
      "thumbnail": "brand/thumbs/holepunch.jpg",
      "video_id": "drSIPK30yTM",
      "url": "https://youtube.com/shorts/drSIPK30yTM",
-     "privacy": "private",
-     "note": "make-public failed: the 2026-12-12 upload run stopped (worker restarts) before the 13:00/17:00/21:00 publish steps were scheduled; Reel not posted yet; playlists and thumbnail not set yet"
+     "privacy": "public",
+     "publish_at": "2026-12-14T08:07:00Z",
+     "note_pending": "Reel, playlists and thumbnail being set on 2026-12-14"
     },
     {
      "slug": "sharpener",
@@ -1072,8 +1074,9 @@
      "thumbnail": "brand/thumbs/sharpener.jpg",
      "video_id": "JktsgSa7wwU",
      "url": "https://youtube.com/shorts/JktsgSa7wwU",
-     "privacy": "private",
-     "note": "make-public failed: the 2026-12-12 upload run stopped (worker restarts) before the 13:00/17:00/21:00 publish steps were scheduled; Reel not posted yet; playlists and thumbnail not set yet"
+     "privacy": "public",
+     "publish_at": "2026-12-14T08:07:00Z",
+     "note_pending": "Reel, playlists and thumbnail being set on 2026-12-14"
     }
    ],
    "theme_playlist": "PLJw29N4xufU4"
