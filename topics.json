@@ -1083,7 +1083,7 @@
   {
    "date": "2026-12-13",
    "theme": "Door mechanisms",
-   "status": "uploading",
+   "status": "partly published",
    "videos": [
     {
      "slug": "doorlatch",
@@ -1096,7 +1096,9 @@
      "video_id": "MPXZpybLAZw",
      "url": "https://youtube.com/shorts/MPXZpybLAZw",
      "privacy": "public",
-     "publish_at": "2026-12-14T08:05:00Z"
+     "publish_at": "2026-12-14T12:26:00Z",
+     "instagram": "https://www.instagram.com/reel/Dg7c3irNyWt/",
+     "note_playlists": "YouTube quotaExceeded on 2026-12-14 12:27Z: playlists (PLbbYxe3QxXy8, PLUfdz7CSXgBc) and thumbnail not set yet, do at next morning carry-over"
     },
     {
      "slug": "doorcloser",
@@ -1109,8 +1111,9 @@
      "video_id": "P4s3q4Urwaw",
      "url": "https://youtube.com/shorts/P4s3q4Urwaw",
      "privacy": "private",
-     "publish_at": "2026-12-14T12:00:00Z",
-     "note_pending": "scheduled public at 2026-12-14T12:00:00Z via send_later, Reel at the same time"
+     "publish_at": null,
+     "instagram": "https://www.instagram.com/reel/Dg7c9HRRYux/",
+     "note": "YouTube quotaExceeded on 2026-12-14 12:27Z: still private (13:00 slot missed, run delayed by worker restarts); Reel posted 12:27Z. Next morning: make public, playlists, thumbnail"
     },
     {
      "slug": "doorchime",
@@ -1124,7 +1127,7 @@
      "url": "https://youtube.com/shorts/CO0C7opv8Yg",
      "privacy": "private",
      "publish_at": "2026-12-14T16:00:00Z",
-     "note_pending": "scheduled public at 2026-12-14T16:00:00Z via send_later, Reel at the same time"
+     "note_pending": "send_later at 17:00 Berlin: make public + Reel; playlists and thumbnail at next morning carry-over"
     },
     {
      "slug": "panicbar",
@@ -1138,10 +1141,9 @@
      "url": "https://youtube.com/shorts/J4qe1Sih7JI",
      "privacy": "private",
      "publish_at": "2026-12-14T20:00:00Z",
-     "note_pending": "scheduled public at 2026-12-14T20:00:00Z via send_later, Reel at the same time"
+     "note_pending": "send_later at 21:00 Berlin: make public + Reel; playlists and thumbnail at next morning carry-over"
     }
    ],
-   "note": "upload step of 2026-12-13 stopped at an unanswered tool approval (worker restart); upload moved to 2026-12-14 09:05 Berlin, no new set built on 2026-12-14 to clear the backlog",
    "theme_playlist": "PLUfdz7CSXgBc"
   }
  ],
