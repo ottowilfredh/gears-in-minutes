@@ -1141,8 +1141,9 @@
      "video_id": "J4qe1Sih7JI",
      "url": "https://youtube.com/shorts/J4qe1Sih7JI",
      "privacy": "private",
-     "publish_at": "2026-12-14T20:00:00Z",
-     "note_pending": "send_later at 21:00 Berlin: make public + Reel; playlists and thumbnail at next morning carry-over"
+     "publish_at": null,
+     "instagram": "https://www.instagram.com/reel/Dg8Q2b2PU97/",
+     "note": "YouTube quotaExceeded again at 2026-12-14 20:00Z: still private; Reel posted 20:01Z. Next morning: make public, playlists, thumbnail"
     }
    ],
    "theme_playlist": "PLUfdz7CSXgBc"
