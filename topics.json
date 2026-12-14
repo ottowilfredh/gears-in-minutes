@@ -1122,7 +1122,8 @@
      "thumbnail": "brand/thumbs/panicbar.jpg"
     }
    ],
-   "note": "upload step of 2026-12-13 stopped at an unanswered tool approval (worker restart); upload moved to 2026-12-14 09:05 Berlin, no new set built on 2026-12-14 to clear the backlog"
+   "note": "upload step of 2026-12-13 stopped at an unanswered tool approval (worker restart); upload moved to 2026-12-14 09:05 Berlin, no new set built on 2026-12-14 to clear the backlog",
+   "theme_playlist": "PLUfdz7CSXgBc"
   }
  ],
  "playlists": {
@@ -1137,6 +1138,7 @@
   "Valves": "PLecWep2IuJrY",
   "Bicycles": "PLb67lCWnj2YY",
   "Kitchen machines": "PLMsHcU7FRjbo",
-  "Office tools": "PLJw29N4xufU4"
+  "Office tools": "PLJw29N4xufU4",
+  "Door mechanisms": "PLUfdz7CSXgBc"
  }
 }
