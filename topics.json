@@ -1083,7 +1083,7 @@
   {
    "date": "2026-12-13",
    "theme": "Door mechanisms",
-   "status": "staged",
+   "status": "uploading",
    "videos": [
     {
      "slug": "doorlatch",
@@ -1092,7 +1092,11 @@
      "mechanism": "Tubular door latch (lever handle, cam and retractor, latch spring, slanted latch bolt with 12 mm throw, strike plate on the jamb)",
      "media": "media/2026-12-13/01-doorlatch.mp4",
      "instagram_fit": "instagram/fit/46-doorlatch.mp4",
-     "thumbnail": "brand/thumbs/doorlatch.jpg"
+     "thumbnail": "brand/thumbs/doorlatch.jpg",
+     "video_id": "MPXZpybLAZw",
+     "url": "https://youtube.com/shorts/MPXZpybLAZw",
+     "privacy": "public",
+     "publish_at": "2026-12-14T08:05:00Z"
     },
     {
      "slug": "doorcloser",
@@ -1101,7 +1105,12 @@
      "mechanism": "Overhead door closer (rack and pinion body, main spring, hydraulic oil with sweep and latch valves, main arm, forearm, frame bracket)",
      "media": "media/2026-12-13/02-doorcloser.mp4",
      "instagram_fit": "instagram/fit/47-doorcloser.mp4",
-     "thumbnail": "brand/thumbs/doorcloser.jpg"
+     "thumbnail": "brand/thumbs/doorcloser.jpg",
+     "video_id": "P4s3q4Urwaw",
+     "url": "https://youtube.com/shorts/P4s3q4Urwaw",
+     "privacy": "private",
+     "publish_at": "2026-12-14T12:00:00Z",
+     "note_pending": "scheduled public at 2026-12-14T12:00:00Z via send_later, Reel at the same time"
     },
     {
      "slug": "doorchime",
@@ -1110,7 +1119,12 @@
      "mechanism": "Two-note doorbell chime (push button, 16 V transformer circuit, solenoid coil, iron plunger with striker tips, return spring, high and low tone bars)",
      "media": "media/2026-12-13/03-doorchime.mp4",
      "instagram_fit": "instagram/fit/48-doorchime.mp4",
-     "thumbnail": "brand/thumbs/doorchime.jpg"
+     "thumbnail": "brand/thumbs/doorchime.jpg",
+     "video_id": "CO0C7opv8Yg",
+     "url": "https://youtube.com/shorts/CO0C7opv8Yg",
+     "privacy": "private",
+     "publish_at": "2026-12-14T16:00:00Z",
+     "note_pending": "scheduled public at 2026-12-14T16:00:00Z via send_later, Reel at the same time"
     },
     {
      "slug": "panicbar",
@@ -1119,7 +1133,12 @@
      "mechanism": "Panic exit bar, rim device (push pad on two parallel links, return spring, rocker in the head, slanted latch bolt, surface strike on the frame)",
      "media": "media/2026-12-13/04-panicbar.mp4",
      "instagram_fit": "instagram/fit/49-panicbar.mp4",
-     "thumbnail": "brand/thumbs/panicbar.jpg"
+     "thumbnail": "brand/thumbs/panicbar.jpg",
+     "video_id": "J4qe1Sih7JI",
+     "url": "https://youtube.com/shorts/J4qe1Sih7JI",
+     "privacy": "private",
+     "publish_at": "2026-12-14T20:00:00Z",
+     "note_pending": "scheduled public at 2026-12-14T20:00:00Z via send_later, Reel at the same time"
     }
    ],
    "note": "upload step of 2026-12-13 stopped at an unanswered tool approval (worker restart); upload moved to 2026-12-14 09:05 Berlin, no new set built on 2026-12-14 to clear the backlog",
