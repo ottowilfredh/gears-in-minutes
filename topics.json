@@ -1019,7 +1019,7 @@
   {
    "date": "2026-12-12",
    "theme": "Office tools",
-   "status": "partly published",
+   "status": "published",
    "videos": [
     {
      "slug": "clickpen",
@@ -1033,8 +1033,7 @@
      "url": "https://youtube.com/shorts/hz84cE5slro",
      "privacy": "public",
      "publish_at": "2026-12-12T12:08:00Z",
-     "instagram": "https://www.instagram.com/reel/Dg2TbIDqvi-/",
-     "note_playlists": "playlists and thumbnail not set yet (run interrupted)"
+     "instagram": "https://www.instagram.com/reel/Dg2TbIDqvi-/"
     },
     {
      "slug": "stapler",
@@ -1048,7 +1047,7 @@
      "url": "https://youtube.com/shorts/WaRIMEsCb_Y",
      "privacy": "public",
      "publish_at": "2026-12-14T08:07:00Z",
-     "note_pending": "Reel, playlists and thumbnail being set on 2026-12-14"
+     "instagram": "https://www.instagram.com/reel/Dg6_LWYBx_9/"
     },
     {
      "slug": "holepunch",
@@ -1062,7 +1061,7 @@
      "url": "https://youtube.com/shorts/drSIPK30yTM",
      "privacy": "public",
      "publish_at": "2026-12-14T08:07:00Z",
-     "note_pending": "Reel, playlists and thumbnail being set on 2026-12-14"
+     "instagram": "https://www.instagram.com/reel/Dg6_OZThToL/"
     },
     {
      "slug": "sharpener",
@@ -1076,7 +1075,7 @@
      "url": "https://youtube.com/shorts/JktsgSa7wwU",
      "privacy": "public",
      "publish_at": "2026-12-14T08:07:00Z",
-     "note_pending": "Reel, playlists and thumbnail being set on 2026-12-14"
+     "instagram": "https://www.instagram.com/reel/Dg6_LTvOoHD/"
     }
    ],
    "theme_playlist": "PLJw29N4xufU4"

@@ -381,12 +381,22 @@
     "media_id": "17981838174168250",
     "permalink": "https://www.instagram.com/reel/Dg2TbIDqvi-/",
     "posted_at": "2026-12-12T12:28:26Z"
+   },
+   "stapler": {
+    "media_id": "18149923489609956",
+    "permalink": "https://www.instagram.com/reel/Dg6_LWYBx_9/",
+    "posted_at": "2026-12-14T08:07:40Z"
+   },
+   "holepunch": {
+    "media_id": "17919757533472518",
+    "permalink": "https://www.instagram.com/reel/Dg6_OZThToL/",
+    "posted_at": "2026-12-14T08:08:27Z"
+   },
+   "sharpener": {
+    "media_id": "17903235234397938",
+    "permalink": "https://www.instagram.com/reel/Dg6_LTvOoHD/",
+    "posted_at": "2026-12-14T08:07:50Z"
    }
-  },
-  "pending": {
-   "stapler": "fit/43-stapler.mp4",
-   "holepunch": "fit/44-holepunch.mp4",
-   "sharpener": "fit/45-sharpener.mp4"
   }
  }
 }
