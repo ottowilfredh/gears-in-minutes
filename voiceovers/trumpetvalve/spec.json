@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.81,
+    17.01,
+    26.2,
+    31.83,
+    39.2
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "A trumpet has only three valves, so how does pressing one change the note? It makes the tube longer."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "With the valve up, holes in the piston line up straight, and the air takes the short way through the horn."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Press the valve and the piston slides down. Now its holes send the air around an extra loop of tube, so the note drops."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Let go and a spring pushes the piston back up, and the air goes straight through again."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. This second valve adds about nine centimetres of tube and lowers the note by a half step."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A sliding piston and an extra loop of tube. That's the trumpet valve."
+    }
+  ]
+}

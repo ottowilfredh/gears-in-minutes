@@ -47,5 +47,9 @@
  "doorlatch": "A slanted bolt <em>clicks shut</em>",
  "doorcloser": "Oil that <em>stops the slam</em>",
  "doorchime": "One push, <em>two notes</em>",
- "panicbar": "A bar that opens <em>with any push</em>"
+ "panicbar": "A bar that opens <em>with any push</em>",
+ "musicbox": "Pins that <em>play a tune</em>",
+ "pianoaction": "How a key <em>throws the hammer</em>",
+ "trumpetvalve": "A longer tube, <em>a lower note</em>",
+ "kickpedal": "One foot, <em>one big boom</em>"
 }

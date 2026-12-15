@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    8.8,
+    18.0,
+    27.19,
+    34.25,
+    40.81
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a tiny box play a whole tune by itself? A turning drum covered in pins plays a steel comb like a harp."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "As the drum turns, a pin catches the tip of one comb tooth and slowly bends it up."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "The pin slips off and the tooth snaps back, ringing like a tiny tuning fork. Short teeth sing high, long teeth sing low."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "The drum keeps turning on its wound-up spring, and the next pins reach their teeth, one note after another."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Eighteen teeth, hundreds of pins, and one whole tune on every turn of the drum."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A pinned drum and a tuned steel comb. That's the music box."
+    }
+  ]
+}

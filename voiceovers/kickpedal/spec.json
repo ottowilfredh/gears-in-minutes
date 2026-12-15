@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.35,
+    15.1,
+    22.85,
+    30.04,
+    36.65
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does one foot make that deep boom in a drum kit? A pedal turns your push into a swinging hammer."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Press the footboard down. A chain pulls on a wheel at the top, turning the axle and swinging the beater forward."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "The beater smacks the drumhead. The skin flexes and pushes the air, and that's the boom."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Lift your foot and a spring pulls the axle back, swinging the beater away and raising the footboard for the next hit."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. The toe moves only about four centimetres, but the beater head swings about twenty."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A footboard, a chain and a spring-loaded beater. That's the bass drum pedal."
+    }
+  ]
+}

@@ -1147,6 +1147,49 @@
     }
    ],
    "theme_playlist": "PLUfdz7CSXgBc"
+  },
+  {
+   "date": "2026-12-15",
+   "theme": "Musical instruments",
+   "status": "staged",
+   "videos": [
+    {
+     "slug": "musicbox",
+     "title": "How a Music Box Plays a Tune by Itself: Pins and a Steel Comb #shorts",
+     "slot": "09:05",
+     "mechanism": "Cylinder music box (spring barrel, drive gears, brass drum with steel pins, 18-tooth tuned steel comb)",
+     "media": "media/2026-12-15/01-musicbox.mp4",
+     "instagram_fit": "instagram/fit/50-musicbox.mp4",
+     "thumbnail": "brand/thumbs/musicbox.jpg"
+    },
+    {
+     "slug": "pianoaction",
+     "title": "How a Piano Key Throws the Hammer: the Jack and Escapement #shorts",
+     "slot": "13:00",
+     "mechanism": "Grand piano action, one key (key on a balance pin, capstan, wippen, jack, let-off button, hammer on its shank, string, felt damper)",
+     "media": "media/2026-12-15/02-pianoaction.mp4",
+     "instagram_fit": "instagram/fit/51-pianoaction.mp4",
+     "thumbnail": "brand/thumbs/pianoaction.jpg"
+    },
+    {
+     "slug": "trumpetvalve",
+     "title": "How a Trumpet Valve Changes the Note: the Piston Valve #shorts",
+     "slot": "17:00",
+     "mechanism": "Trumpet piston valve, 2nd valve (finger button, piston with straight and bent passages, casing, return spring, valve slide loop)",
+     "media": "media/2026-12-15/03-trumpetvalve.mp4",
+     "instagram_fit": "instagram/fit/52-trumpetvalve.mp4",
+     "thumbnail": "brand/thumbs/trumpetvalve.jpg"
+    },
+    {
+     "slug": "kickpedal",
+     "title": "How a Kick Drum Pedal Makes the Boom: Chain, Axle and Beater #shorts",
+     "slot": "21:00",
+     "mechanism": "Bass drum pedal, single chain (hinged footboard, chain, sprocket on the axle, felt beater, return spring, drumhead)",
+     "media": "media/2026-12-15/04-kickpedal.mp4",
+     "instagram_fit": "instagram/fit/53-kickpedal.mp4",
+     "thumbnail": "brand/thumbs/kickpedal.jpg"
+    }
+   ]
   }
  ],
  "playlists": {
