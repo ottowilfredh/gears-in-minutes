@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,312
+A trumpet has only three valves, so how does pressing one change the note? It makes the tube longer.
+
+2
+00:00:07,810 --> 00:00:13,484
+With the valve up, holes in the piston line up straight, and the air takes the short way through the horn.
+
+3
+00:00:17,010 --> 00:00:25,194
+Press the valve and the piston slides down. Now its holes send the air around an extra loop of tube, so the note drops.
+
+4
+00:00:26,200 --> 00:00:31,348
+Let go and a spring pushes the piston back up, and the air goes straight through again.
+
+5
+00:00:31,830 --> 00:00:38,719
+Speed it up. This second valve adds about nine centimetres of tube and lowers the note by a half step.
+
+6
+00:00:39,200 --> 00:00:43,738
+A sliding piston and an extra loop of tube. That's the trumpet valve.
+
