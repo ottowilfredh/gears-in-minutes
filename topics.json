@@ -1110,10 +1110,10 @@
      "thumbnail": "brand/thumbs/doorcloser.jpg",
      "video_id": "P4s3q4Urwaw",
      "url": "https://youtube.com/shorts/P4s3q4Urwaw",
-     "privacy": "private",
-     "publish_at": null,
+     "privacy": "public",
+     "publish_at": "2026-12-16T08:07:00Z",
      "instagram": "https://www.instagram.com/reel/Dg7c9HRRYux/",
-     "note": "YouTube quotaExceeded on 2026-12-14 12:27Z: still private (13:00 slot missed, run delayed by worker restarts); Reel posted 12:27Z. Next morning: make public, playlists, thumbnail"
+     "note_playlists": "playlists (PLbbYxe3QxXy8, PLUfdz7CSXgBc) and thumbnail pending"
     },
     {
      "slug": "doorchime",
@@ -1125,10 +1125,10 @@
      "thumbnail": "brand/thumbs/doorchime.jpg",
      "video_id": "CO0C7opv8Yg",
      "url": "https://youtube.com/shorts/CO0C7opv8Yg",
-     "privacy": "private",
-     "publish_at": null,
+     "privacy": "public",
+     "publish_at": "2026-12-16T08:07:00Z",
      "instagram": "https://www.instagram.com/reel/Dg71f2NtJ0h/",
-     "note": "YouTube quotaExceeded again at 2026-12-14 16:00Z: still private; Reel posted 16:02Z. Next morning: make public, playlists, thumbnail"
+     "note_playlists": "playlists (PLbbYxe3QxXy8, PLUfdz7CSXgBc) and thumbnail pending"
     },
     {
      "slug": "panicbar",
@@ -1140,10 +1140,10 @@
      "thumbnail": "brand/thumbs/panicbar.jpg",
      "video_id": "J4qe1Sih7JI",
      "url": "https://youtube.com/shorts/J4qe1Sih7JI",
-     "privacy": "private",
-     "publish_at": null,
+     "privacy": "public",
+     "publish_at": "2026-12-16T08:07:00Z",
      "instagram": "https://www.instagram.com/reel/Dg8Q2b2PU97/",
-     "note": "YouTube quotaExceeded again at 2026-12-14 20:00Z: still private; Reel posted 20:01Z. Next morning: make public, playlists, thumbnail"
+     "note_playlists": "playlists (PLbbYxe3QxXy8, PLUfdz7CSXgBc) and thumbnail pending"
     }
    ],
    "theme_playlist": "PLUfdz7CSXgBc"
