@@ -1190,7 +1190,8 @@
      "thumbnail": "brand/thumbs/kickpedal.jpg"
     }
    ],
-   "staged_note": "media 63a5713, instagram fit 50-53 fecfe64; all raw URLs 206"
+   "staged_note": "media 63a5713, instagram fit 50-53 fecfe64; all raw URLs 206",
+   "note": "09:05 upload run on 2026-12-15 stalled on an unanswered Composio approval and the worker restarted; nothing uploaded. Moved to the 2026-12-16 09:05 slot; no new set built on 2026-12-16 to avoid a growing backlog."
   }
  ],
  "playlists": {
