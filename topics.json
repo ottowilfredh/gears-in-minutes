@@ -1191,7 +1191,7 @@
     }
    ],
    "staged_note": "media 63a5713, instagram fit 50-53 fecfe64; all raw URLs 206",
-   "note": "09:05 upload run on 2026-12-15 stalled on an unanswered Composio approval and the worker restarted; nothing uploaded. Moved to the 2026-12-16 09:05 slot; no new set built on 2026-12-16 to avoid a growing backlog.",
+   "note": "Not uploaded yet: the 2026-12-15 and 2026-12-16 09:05 runs stalled on unanswered Composio workbench approvals (multi-execute calls run without approval; the workbench does not). Playlist PLLb7vZD2Ik-Q created 2026-12-16. Retry 2026-12-17 09:05; no new set built on 12-16 or 12-17 to avoid a growing backlog.",
    "theme_playlist": "PLLb7vZD2Ik-Q"
   }
  ],
