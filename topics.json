@@ -1218,14 +1218,14 @@
      "thumbnail": "brand/thumbs/trumpetvalve.jpg",
      "video_id": "xYfirC4oVvo",
      "url": "https://youtube.com/shorts/xYfirC4oVvo",
-     "privacy": "private",
-     "publish_at": null,
+     "privacy": "public",
+     "publish_at": "2026-12-17T16:01:00Z",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLLb7vZD2Ik-Q"
      ],
      "thumbnail_set": true,
-     "note": "private; scheduled public + Reel at 17:00 Berlin 2026-12-17"
+     "instagram": "https://www.instagram.com/reel/DhDj4o-JUJQ/"
     },
     {
      "slug": "kickpedal",
