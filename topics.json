@@ -975,7 +975,7 @@
   {
    "date": "2026-12-11",
    "theme": "Kitchen machines",
-   "status": "staged",
+   "status": "queued for upload 2026-12-18 09:05 Berlin",
    "videos": [
     {
      "slug": "toaster",
@@ -1014,7 +1014,8 @@
      "thumbnail": "brand/thumbs/corkscrew.jpg"
     }
    ],
-   "theme_playlist": "PLMsHcU7FRjbo"
+   "theme_playlist": "PLMsHcU7FRjbo",
+   "note": "Owner approved upload on 2026-12-17; contact sheets reviewed 2026-12-17; send_later trig_01Gy8nTc7UQ61N1yNuQ4B5rf"
   },
   {
    "date": "2026-12-12",
@@ -1265,5 +1266,9 @@
   "Office tools": "PLJw29N4xufU4",
   "Door mechanisms": "PLUfdz7CSXgBc",
   "Musical instruments": "PLLb7vZD2Ik-Q"
+ },
+ "upload_queue": {
+  "2026-12-18 09:05": "2026-12-11 Kitchen machines (send_later trig_01Gy8nTc7UQ61N1yNuQ4B5rf)",
+  "rule": "A set built on 2026-12-18 is staged as usual but uploads at 2026-12-19 09:05 Berlin, to stay inside the YouTube quota."
  }
 }
