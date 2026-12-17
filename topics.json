@@ -1151,7 +1151,7 @@
   {
    "date": "2026-12-15",
    "theme": "Musical instruments",
-   "status": "staged",
+   "status": "partly published",
    "videos": [
     {
      "slug": "musicbox",
@@ -1160,7 +1160,11 @@
      "mechanism": "Cylinder music box (spring barrel, drive gears, brass drum with steel pins, 18-tooth tuned steel comb)",
      "media": "media/2026-12-15/01-musicbox.mp4",
      "instagram_fit": "instagram/fit/50-musicbox.mp4",
-     "thumbnail": "brand/thumbs/musicbox.jpg"
+     "thumbnail": "brand/thumbs/musicbox.jpg",
+     "video_id": "Fm0wpt2uG1k",
+     "url": "https://youtube.com/shorts/Fm0wpt2uG1k",
+     "privacy": "public",
+     "publish_at": "2026-12-17T08:09:00Z"
     },
     {
      "slug": "pianoaction",
