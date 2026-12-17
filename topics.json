@@ -1244,7 +1244,8 @@
       "PLLb7vZD2Ik-Q"
      ],
      "thumbnail_set": true,
-     "note": "private; scheduled public + Reel at 21:00 Berlin 2026-12-17"
+     "note": "make-public failed: YouTube quotaExceeded at 2026-12-17 21:00 Berlin; Reel already posted (do not post again); make public at next morning carry-over (2026-12-18 09:05)",
+     "instagram": "https://www.instagram.com/reel/DhD_XEtOy8N/"
     }
    ],
    "staged_note": "media 63a5713, instagram fit 50-53 fecfe64; all raw URLs 206",
