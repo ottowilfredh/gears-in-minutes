@@ -1199,14 +1199,14 @@
      "thumbnail": "brand/thumbs/pianoaction.jpg",
      "video_id": "BdCHOj3dE7I",
      "url": "https://youtube.com/shorts/BdCHOj3dE7I",
-     "privacy": "private",
-     "publish_at": null,
+     "privacy": "public",
+     "publish_at": "2026-12-17T12:02:00Z",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLLb7vZD2Ik-Q"
      ],
      "thumbnail_set": true,
-     "note": "private; scheduled public + Reel at 13:00 Berlin 2026-12-17"
+     "instagram": "https://www.instagram.com/reel/DhDIeGjseeH/"
     },
     {
      "slug": "trumpetvalve",
