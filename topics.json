@@ -1083,7 +1083,7 @@
   {
    "date": "2026-12-13",
    "theme": "Door mechanisms",
-   "status": "partly published",
+   "status": "published",
    "videos": [
     {
      "slug": "doorlatch",
@@ -1098,7 +1098,11 @@
      "privacy": "public",
      "publish_at": "2026-12-14T12:26:00Z",
      "instagram": "https://www.instagram.com/reel/Dg7c3irNyWt/",
-     "note_playlists": "YouTube quotaExceeded on 2026-12-14 12:27Z: playlists (PLbbYxe3QxXy8, PLUfdz7CSXgBc) and thumbnail not set yet, do at next morning carry-over"
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLUfdz7CSXgBc"
+     ],
+     "thumbnail_set": true
     },
     {
      "slug": "doorcloser",
@@ -1113,7 +1117,11 @@
      "privacy": "public",
      "publish_at": "2026-12-16T08:07:00Z",
      "instagram": "https://www.instagram.com/reel/Dg7c9HRRYux/",
-     "note_playlists": "playlists (PLbbYxe3QxXy8, PLUfdz7CSXgBc) and thumbnail pending"
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLUfdz7CSXgBc"
+     ],
+     "thumbnail_set": true
     },
     {
      "slug": "doorchime",
@@ -1128,7 +1136,11 @@
      "privacy": "public",
      "publish_at": "2026-12-16T08:07:00Z",
      "instagram": "https://www.instagram.com/reel/Dg71f2NtJ0h/",
-     "note_playlists": "playlists (PLbbYxe3QxXy8, PLUfdz7CSXgBc) and thumbnail pending"
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLUfdz7CSXgBc"
+     ],
+     "thumbnail_set": true
     },
     {
      "slug": "panicbar",
@@ -1143,7 +1155,11 @@
      "privacy": "public",
      "publish_at": "2026-12-16T08:07:00Z",
      "instagram": "https://www.instagram.com/reel/Dg8Q2b2PU97/",
-     "note_playlists": "playlists (PLbbYxe3QxXy8, PLUfdz7CSXgBc) and thumbnail pending"
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLUfdz7CSXgBc"
+     ],
+     "thumbnail_set": true
     }
    ],
    "theme_playlist": "PLUfdz7CSXgBc"
@@ -1165,7 +1181,12 @@
      "url": "https://youtube.com/shorts/Fm0wpt2uG1k",
      "privacy": "public",
      "publish_at": "2026-12-17T08:09:00Z",
-     "instagram": "https://www.instagram.com/reel/DhCtrlXhZt-/"
+     "instagram": "https://www.instagram.com/reel/DhCtrlXhZt-/",
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLLb7vZD2Ik-Q"
+     ],
+     "thumbnail_set": true
     },
     {
      "slug": "pianoaction",
@@ -1178,7 +1199,13 @@
      "video_id": "BdCHOj3dE7I",
      "url": "https://youtube.com/shorts/BdCHOj3dE7I",
      "privacy": "private",
-     "publish_at": null
+     "publish_at": null,
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLLb7vZD2Ik-Q"
+     ],
+     "thumbnail_set": true,
+     "note": "private; scheduled public + Reel at 13:00 Berlin 2026-12-17"
     },
     {
      "slug": "trumpetvalve",
@@ -1191,7 +1218,13 @@
      "video_id": "xYfirC4oVvo",
      "url": "https://youtube.com/shorts/xYfirC4oVvo",
      "privacy": "private",
-     "publish_at": null
+     "publish_at": null,
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLLb7vZD2Ik-Q"
+     ],
+     "thumbnail_set": true,
+     "note": "private; scheduled public + Reel at 17:00 Berlin 2026-12-17"
     },
     {
      "slug": "kickpedal",
@@ -1204,7 +1237,13 @@
      "video_id": "egXLmVPP8Hc",
      "url": "https://youtube.com/shorts/egXLmVPP8Hc",
      "privacy": "private",
-     "publish_at": null
+     "publish_at": null,
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLLb7vZD2Ik-Q"
+     ],
+     "thumbnail_set": true,
+     "note": "private; scheduled public + Reel at 21:00 Berlin 2026-12-17"
     }
    ],
    "staged_note": "media 63a5713, instagram fit 50-53 fecfe64; all raw URLs 206",
