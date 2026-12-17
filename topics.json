@@ -1173,7 +1173,11 @@
      "mechanism": "Grand piano action, one key (key on a balance pin, capstan, wippen, jack, let-off button, hammer on its shank, string, felt damper)",
      "media": "media/2026-12-15/02-pianoaction.mp4",
      "instagram_fit": "instagram/fit/51-pianoaction.mp4",
-     "thumbnail": "brand/thumbs/pianoaction.jpg"
+     "thumbnail": "brand/thumbs/pianoaction.jpg",
+     "video_id": "BdCHOj3dE7I",
+     "url": "https://youtube.com/shorts/BdCHOj3dE7I",
+     "privacy": "private",
+     "publish_at": null
     },
     {
      "slug": "trumpetvalve",
@@ -1182,7 +1186,11 @@
      "mechanism": "Trumpet piston valve, 2nd valve (finger button, piston with straight and bent passages, casing, return spring, valve slide loop)",
      "media": "media/2026-12-15/03-trumpetvalve.mp4",
      "instagram_fit": "instagram/fit/52-trumpetvalve.mp4",
-     "thumbnail": "brand/thumbs/trumpetvalve.jpg"
+     "thumbnail": "brand/thumbs/trumpetvalve.jpg",
+     "video_id": "xYfirC4oVvo",
+     "url": "https://youtube.com/shorts/xYfirC4oVvo",
+     "privacy": "private",
+     "publish_at": null
     },
     {
      "slug": "kickpedal",
@@ -1191,11 +1199,14 @@
      "mechanism": "Bass drum pedal, single chain (hinged footboard, chain, sprocket on the axle, felt beater, return spring, drumhead)",
      "media": "media/2026-12-15/04-kickpedal.mp4",
      "instagram_fit": "instagram/fit/53-kickpedal.mp4",
-     "thumbnail": "brand/thumbs/kickpedal.jpg"
+     "thumbnail": "brand/thumbs/kickpedal.jpg",
+     "video_id": "egXLmVPP8Hc",
+     "url": "https://youtube.com/shorts/egXLmVPP8Hc",
+     "privacy": "private",
+     "publish_at": null
     }
    ],
    "staged_note": "media 63a5713, instagram fit 50-53 fecfe64; all raw URLs 206",
-   "note": "Not uploaded yet: the 2026-12-15 and 2026-12-16 09:05 runs stalled on unanswered Composio workbench approvals (multi-execute calls run without approval; the workbench does not). Playlist PLLb7vZD2Ik-Q created 2026-12-16. Retry 2026-12-17 09:05; no new set built on 12-16 or 12-17 to avoid a growing backlog.",
    "theme_playlist": "PLLb7vZD2Ik-Q"
   }
  ],
