@@ -1045,12 +1045,13 @@
      "video_id": "xYfjRdwcZzQ",
      "url": "https://youtube.com/shorts/xYfjRdwcZzQ",
      "privacy": "private",
-     "note": "private; scheduled public + Reel at 21:00 Berlin 2026-12-18",
+     "note": "make-public failed (quotaExceeded) at 21:00 Berlin 2026-12-18; carry over next morning; Reel already posted",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLMsHcU7FRjbo"
      ],
-     "thumbnail_set": true
+     "thumbnail_set": true,
+     "instagram": "https://www.instagram.com/reel/DhGkCUkukz4/"
     }
    ],
    "theme_playlist": "PLMsHcU7FRjbo",
