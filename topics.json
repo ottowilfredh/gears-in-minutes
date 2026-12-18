@@ -975,7 +975,7 @@
   {
    "date": "2026-12-11",
    "theme": "Kitchen machines",
-   "status": "queued for upload 2026-12-18 09:05 Berlin",
+   "status": "partly published",
    "videos": [
     {
      "slug": "toaster",
@@ -984,7 +984,11 @@
      "mechanism": "Pop-up toaster (bread carriage on a rod, pop-up spring, steel latch, electromagnet, nichrome heating wires, timer)",
      "media": "media/2026-12-11/01-toaster.mp4",
      "instagram_fit": "instagram/fit/38-toaster.mp4",
-     "thumbnail": "brand/thumbs/toaster.jpg"
+     "thumbnail": "brand/thumbs/toaster.jpg",
+     "video_id": "SO9MNxnZr5k",
+     "url": "https://youtube.com/shorts/SO9MNxnZr5k",
+     "privacy": "public",
+     "publish_at": "2026-12-18T08:09:00Z"
     },
     {
      "slug": "canopener",
@@ -993,7 +997,11 @@
      "mechanism": "Hand can opener (sharp cutting wheel, toothed drive wheel, key, squeeze handles, rotating can)",
      "media": "media/2026-12-11/02-canopener.mp4",
      "instagram_fit": "instagram/fit/39-canopener.mp4",
-     "thumbnail": "brand/thumbs/canopener.jpg"
+     "thumbnail": "brand/thumbs/canopener.jpg",
+     "video_id": "x5y9Sx30WUY",
+     "url": "https://youtube.com/shorts/x5y9Sx30WUY",
+     "privacy": "private",
+     "note": "private; scheduled public + Reel at 13:00 Berlin 2026-12-18"
     },
     {
      "slug": "garlicpress",
@@ -1002,7 +1010,11 @@
      "mechanism": "Garlic press (hinge, lever handles, plunger, perforated cup)",
      "media": "media/2026-12-11/03-garlicpress.mp4",
      "instagram_fit": "instagram/fit/40-garlicpress.mp4",
-     "thumbnail": "brand/thumbs/garlicpress.jpg"
+     "thumbnail": "brand/thumbs/garlicpress.jpg",
+     "video_id": "RXpVfLC-yT4",
+     "url": "https://youtube.com/shorts/RXpVfLC-yT4",
+     "privacy": "private",
+     "note": "private; scheduled public + Reel at 17:00 Berlin 2026-12-18"
     },
     {
      "slug": "corkscrew",
@@ -1011,7 +1023,11 @@
      "mechanism": "Winged corkscrew (handle, spiral worm, toothed stem, two geared wings, bottle neck frame)",
      "media": "media/2026-12-11/04-corkscrew.mp4",
      "instagram_fit": "instagram/fit/41-corkscrew.mp4",
-     "thumbnail": "brand/thumbs/corkscrew.jpg"
+     "thumbnail": "brand/thumbs/corkscrew.jpg",
+     "video_id": "xYfjRdwcZzQ",
+     "url": "https://youtube.com/shorts/xYfjRdwcZzQ",
+     "privacy": "private",
+     "note": "private; scheduled public + Reel at 21:00 Berlin 2026-12-18"
     }
    ],
    "theme_playlist": "PLMsHcU7FRjbo",
@@ -1168,7 +1184,7 @@
   {
    "date": "2026-12-15",
    "theme": "Musical instruments",
-   "status": "partly published",
+   "status": "published",
    "videos": [
     {
      "slug": "musicbox",
@@ -1237,14 +1253,13 @@
      "thumbnail": "brand/thumbs/kickpedal.jpg",
      "video_id": "egXLmVPP8Hc",
      "url": "https://youtube.com/shorts/egXLmVPP8Hc",
-     "privacy": "private",
-     "publish_at": null,
+     "privacy": "public",
+     "publish_at": "2026-12-18T08:06:00Z",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLLb7vZD2Ik-Q"
      ],
      "thumbnail_set": true,
-     "note": "make-public failed: YouTube quotaExceeded at 2026-12-17 21:00 Berlin; Reel already posted (do not post again); make public at next morning carry-over (2026-12-18 09:05)",
      "instagram": "https://www.instagram.com/reel/DhD_XEtOy8N/"
     }
    ],
@@ -1269,7 +1284,6 @@
   "Musical instruments": "PLLb7vZD2Ik-Q"
  },
  "upload_queue": {
-  "2026-12-18 09:05": "2026-12-11 Kitchen machines (send_later trig_01Gy8nTc7UQ61N1yNuQ4B5rf), plus carry-over of kickpedal egXLmVPP8Hc",
-  "rule": "No new set built on 2026-12-18 (slot used by the kitchen backlog). Normal cadence resumes 2026-12-19: build that morning, upload at 09:05 the same day."
+  "rule": "Normal cadence resumes 2026-12-19: build that morning, upload at 09:05 the same day."
  }
 }
