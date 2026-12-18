@@ -1025,13 +1025,14 @@
      "thumbnail": "brand/thumbs/garlicpress.jpg",
      "video_id": "RXpVfLC-yT4",
      "url": "https://youtube.com/shorts/RXpVfLC-yT4",
-     "privacy": "private",
-     "note": "private; scheduled public + Reel at 17:00 Berlin 2026-12-18",
+     "privacy": "public",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLMsHcU7FRjbo"
      ],
-     "thumbnail_set": true
+     "thumbnail_set": true,
+     "publish_at": "2026-12-18T16:01:00Z",
+     "instagram": "https://www.instagram.com/reel/DhGIrknlPLy/"
     },
     {
      "slug": "corkscrew",
