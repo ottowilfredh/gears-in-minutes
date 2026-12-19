@@ -1,0 +1,6 @@
+How can one hand lift a car? A bottle jack hides two pistons and a pocket of oil.
+Lift the handle and the small piston sucks oil from the tank. Push down, and that oil is forced under the big ram.
+Stop pumping, and both one way valves snap shut. Oil can hardly be squeezed, so the load just stays up.
+Turn the release screw, and a channel opens back to the tank. The weight pushes the ram down, and the oil flows home.
+Speed it up. Pump, hold, release. Four times the leverage, four times the area, sixteen times the force.
+A small piston, a big ram and two one way valves. That's the hydraulic bottle jack.

@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.86,
+    17.06,
+    26.26,
+    33.92,
+    41.43
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a gentle push of your foot stop a car that weighs over a tonne? With a liquid that refuses to squeeze."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Press the pedal, and it pushes a small piston into the master cylinder. The brake fluid carries that push down the line to the wheel."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "There it meets pistons with six times the area, so they push six times harder. The pads squeeze the disc, and friction slows the wheel."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Let go, and the pressure drops. Rubber seals pull the pistons back a hair, and the disc spins freely again."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Press, clamp, release. The pedal moves a long way, the pads barely move at all."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A lever, a master cylinder and a caliper full of pistons. That's the hydraulic disc brake."
+    }
+  ]
+}

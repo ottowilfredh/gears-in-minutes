@@ -51,5 +51,9 @@
  "musicbox": "Pins that <em>play a tune</em>",
  "pianoaction": "How a key <em>throws the hammer</em>",
  "trumpetvalve": "A longer tube, <em>a lower note</em>",
- "kickpedal": "One foot, <em>one big boom</em>"
+ "kickpedal": "One foot, <em>one big boom</em>",
+ "bottlejack": "One hand <em>lifts a car</em>",
+ "discbrake": "Your foot <em>stops a car</em>",
+ "scissorlift": "A short push, <em>a tall lift</em>",
+ "dumptruck": "One cylinder <em>tips the load</em>"
 }

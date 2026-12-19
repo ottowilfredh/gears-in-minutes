@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.31,
+    16.51,
+    25.71,
+    33.84,
+    41.66
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does a scissor lift turn a short push into a tall lift? The secret is in the X shaped arms."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "Oil pushes the rod out against the lowest arms. The X shapes stand up, and the platform rises four times as far as the rod."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Now the pump stops, and a one way valve traps the oil. The arms are locked open, so the platform stays up while you work."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "Open the lowering valve, and the weight squeezes the oil back to the tank. The rollers slide out, and the X folds flat."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Raise, hold, lower. The rod pushes hardest at the bottom, where the arms lie flat."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Crossed arms, sliding rollers and one cylinder. That's the scissor lift."
+    }
+  ]
+}

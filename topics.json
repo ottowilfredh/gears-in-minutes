@@ -1289,6 +1289,49 @@
    ],
    "staged_note": "media 63a5713, instagram fit 50-53 fecfe64; all raw URLs 206",
    "theme_playlist": "PLLb7vZD2Ik-Q"
+  },
+  {
+   "date": "2026-12-19",
+   "theme": "Hydraulics",
+   "status": "building",
+   "videos": [
+    {
+     "slug": "bottlejack",
+     "title": "How One Hand Lifts a Car: the Hydraulic Bottle Jack #shorts",
+     "slot": "09:05",
+     "mechanism": "Hydraulic bottle jack (lever handle, 20 mm pump piston, inlet and outlet check valves, 40 mm ram, oil tank, release screw)",
+     "media": "media/2026-12-19/01-bottlejack.mp4",
+     "instagram_fit": "instagram/fit/54-bottlejack.mp4",
+     "thumbnail": "brand/thumbs/bottlejack.jpg"
+    },
+    {
+     "slug": "discbrake",
+     "title": "How Your Foot Stops a Whole Car: Hydraulic Disc Brakes #shorts",
+     "slot": "13:00",
+     "mechanism": "Hydraulic disc brake (pedal lever 4:1, 20 mm master cylinder, brake line, fixed caliper with two 50 mm pistons, pads, disc)",
+     "media": "media/2026-12-19/02-discbrake.mp4",
+     "instagram_fit": "instagram/fit/55-discbrake.mp4",
+     "thumbnail": "brand/thumbs/discbrake.jpg"
+    },
+    {
+     "slug": "scissorlift",
+     "title": "How a Scissor Lift Turns a Short Push into a Tall Lift #shorts",
+     "slot": "17:00",
+     "mechanism": "Hydraulic scissor lift (two scissor stages, fixed pins and rollers, one cylinder on a cross bar, power unit with check and lowering valves)",
+     "media": "media/2026-12-19/03-scissorlift.mp4",
+     "instagram_fit": "instagram/fit/56-scissorlift.mp4",
+     "thumbnail": "brand/thumbs/scissorlift.jpg"
+    },
+    {
+     "slug": "dumptruck",
+     "title": "How a Dump Truck Tips Out Its Load: the Telescopic Cylinder #shorts",
+     "slot": "21:00",
+     "mechanism": "Dump truck tipper (hinged bed, four tube telescopic cylinder, top hung tailgate, gravel load)",
+     "media": "media/2026-12-19/04-dumptruck.mp4",
+     "instagram_fit": "instagram/fit/57-dumptruck.mp4",
+     "thumbnail": "brand/thumbs/dumptruck.jpg"
+    }
+   ]
   }
  ],
  "playlists": {
@@ -1308,6 +1351,6 @@
   "Musical instruments": "PLLb7vZD2Ik-Q"
  },
  "upload_queue": {
-  "rule": "Normal cadence resumes 2026-12-19: build that morning, upload at 09:05 the same day."
+  "rule": "Normal cadence: build in the morning, upload at 09:05 Berlin the same day."
  }
 }
