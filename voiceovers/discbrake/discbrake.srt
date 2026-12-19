@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:07,364
+How does a gentle push of your foot stop a car that weighs over a tonne? With a liquid that refuses to squeeze.
+
+2
+00:00:07,860 --> 00:00:15,594
+Press the pedal, and it pushes a small piston into the master cylinder. The brake fluid carries that push down the line to the wheel.
+
+3
+00:00:17,060 --> 00:00:25,710
+There it meets pistons with six times the area, so they push six times harder. The pads squeeze the disc, and friction slows the wheel.
+
+4
+00:00:26,260 --> 00:00:33,425
+Let go, and the pressure drops. Rubber seals pull the pistons back a hair, and the disc spins freely again.
+
+5
+00:00:33,920 --> 00:00:40,831
+Speed it up. Press, clamp, release. The pedal moves a long way, the pads barely move at all.
+
+6
+00:00:41,430 --> 00:00:47,623
+A lever, a master cylinder and a caliper full of pistons. That's the hydraulic disc brake.
+

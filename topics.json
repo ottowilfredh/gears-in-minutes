@@ -1293,7 +1293,7 @@
   {
    "date": "2026-12-19",
    "theme": "Hydraulics",
-   "status": "building",
+   "status": "staged",
    "videos": [
     {
      "slug": "bottlejack",
@@ -1331,7 +1331,8 @@
      "instagram_fit": "instagram/fit/57-dumptruck.mp4",
      "thumbnail": "brand/thumbs/dumptruck.jpg"
     }
-   ]
+   ],
+   "staged_note": "media 3466b2c, instagram fit 54-57 0b77496; all raw URLs 206"
   }
  ],
  "playlists": {

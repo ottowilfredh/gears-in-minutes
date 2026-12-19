@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:05,913
+How can one hand lift a car? A bottle jack hides two pistons and a pocket of oil.
+
+2
+00:00:06,410 --> 00:00:13,754
+Lift the handle and the small piston sucks oil from the tank. Push down, and that oil is forced under the big ram.
+
+3
+00:00:15,610 --> 00:00:23,074
+Stop pumping, and both one way valves snap shut. Oil can hardly be squeezed, so the load just stays up.
+
+4
+00:00:24,810 --> 00:00:31,681
+Turn the release screw, and a channel opens back to the tank. The weight pushes the ram down, and the oil flows home.
+
+5
+00:00:32,180 --> 00:00:40,213
+Speed it up. Pump, hold, release. Four times the leverage, four times the area, sixteen times the force.
+
+6
+00:00:40,810 --> 00:00:46,784
+A small piston, a big ram and two one way valves. That's the hydraulic bottle jack.
+
