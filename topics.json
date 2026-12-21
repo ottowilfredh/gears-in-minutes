@@ -1334,7 +1334,7 @@
    ],
    "staged_note": "media 3466b2c, instagram fit 54-57 0b77496; all raw URLs 206",
    "theme_playlist": "PLVQbVV_zBEe4",
-   "note": "Upload on 2026-12-19 09:05 did not run (workbench call left waiting for approval, then a worker restart). Uploading 2026-12-20 09:05 instead; no new set built on 2026-12-20."
+   "note": "Upload did not run on 2026-12-19 or on 2026-12-20 (both times the workbench upload call waited for an approval nobody answered, then a worker restart). Uploading 2026-12-21 09:05 instead; no new set built on 2026-12-20 or 2026-12-21."
   }
  ],
  "playlists": {
@@ -1355,6 +1355,6 @@
   "Hydraulics": "PLVQbVV_zBEe4"
  },
  "upload_queue": {
-  "rule": "2026-12-20: upload the staged 2026-12-19 Hydraulics set at 09:05 (slots 09:05/13:00/17:00/21:00). Normal cadence resumes 2026-12-21: build that morning, upload at 09:05 the same day."
+  "rule": "2026-12-21: upload the staged 2026-12-19 Hydraulics set at 09:05 (slots 09:05/13:00/17:00/21:00). No new set built today so the queue empties. Normal cadence resumes 2026-12-22: build that morning, upload at 09:05 the same day."
  }
 }
