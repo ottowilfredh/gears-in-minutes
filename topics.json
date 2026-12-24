@@ -1334,7 +1334,7 @@
    ],
    "staged_note": "media 3466b2c, instagram fit 54-57 0b77496; all raw URLs 206",
    "theme_playlist": "PLVQbVV_zBEe4",
-   "note": "Upload did not run on 2026-12-19, 12-20, 12-21 or 12-22: the workbench upload call (upload_local_file is the only way to get an s3key; a raw URL as s3key is refused) waits for an approval nobody answers, then a worker restart. Retrying 2026-12-23 09:05; no new sets built 12-20 to 12-23 so the queue does not grow."
+   "note": "Upload did not run on 2026-12-19 through 12-23: the workbench upload call (upload_local_file is the only way to get an s3key; a raw URL as s3key is refused) waits for an approval nobody answers, then a worker restart. Retrying 2026-12-24 09:05; no new sets built 12-20 to 12-24 so the queue does not grow."
   }
  ],
  "playlists": {
