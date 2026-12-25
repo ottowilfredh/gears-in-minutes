@@ -1334,7 +1334,7 @@
    ],
    "staged_note": "media 3466b2c, instagram fit 54-57 0b77496; all raw URLs 206",
    "theme_playlist": "PLVQbVV_zBEe4",
-   "note": "2026-12-25 09:06: the workbench call finally ran (files uploaded to Composio), but all 4 YOUTUBE_MULTIPART_UPLOAD_VIDEO calls got 429 'Video Uploads per day' quota exceeded (Google project 1068312718386, window started 09:00 Berlin), so nothing was uploaded and no Reel was posted. Earlier: 12-19 to 12-24 blocked by an unanswered workbench approval. Retry 2026-12-26 09:01 (trig_01CAAp6CpMCLGMk2wwhj3W5p). No new sets built 12-20 to 12-25."
+   "note": "2026-12-25: the workbench call was approved in the evening (ran about 19:10 Berlin, files uploaded to Composio), but all 4 YOUTUBE_MULTIPART_UPLOAD_VIDEO calls got 429 'Video Uploads per day' quota exceeded (Google project 1068312718386, quota window started 09:00 Berlin and was already used up that day), so nothing was uploaded and no Reel was posted. Earlier: 12-19 to 12-24 blocked by an unanswered workbench approval. Retry 2026-12-26 09:01 (trig_01CAAp6CpMCLGMk2wwhj3W5p). No new sets built 12-20 to 12-25."
   }
  ],
  "playlists": {
