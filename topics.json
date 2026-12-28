@@ -1324,13 +1324,14 @@
      "thumbnail": "brand/thumbs/discbrake.jpg",
      "video_id": "AZgeSlFHewE",
      "url": "https://youtube.com/shorts/AZgeSlFHewE",
-     "privacy": "private",
+     "privacy": "public",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLVQbVV_zBEe4"
      ],
      "thumbnail_set": true,
-     "note": "private; scheduled public + Reel at 13:00 Berlin 2026-12-28"
+     "publish_at": "2026-12-28T12:01Z",
+     "instagram": "https://www.instagram.com/reel/DhfdFjEB-7U/"
     },
     {
      "slug": "scissorlift",
