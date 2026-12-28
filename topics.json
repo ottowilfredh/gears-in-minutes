@@ -1368,7 +1368,8 @@
       "PLVQbVV_zBEe4"
      ],
      "thumbnail_set": true,
-     "note": "private; scheduled public + Reel at 21:00 Berlin 2026-12-28"
+     "note": "make-public failed 2026-12-28 21:00 (quotaExceeded); carry over next morning; Reel already posted",
+     "instagram": "https://www.instagram.com/reel/DhgUEODC_tR/"
     }
    ],
    "staged_note": "media 3466b2c, instagram fit 54-57 0b77496; all raw URLs 206",
@@ -1394,6 +1395,6 @@
   "Hydraulics": "PLVQbVV_zBEe4"
  },
  "upload_queue": {
-  "rule": "Normal cadence resumes 2026-12-29: build that morning, upload at 09:05 the same day."
+  "rule": "Carry-over at the 2026-12-29 09:05 upload, before the new set: make scissorlift -uVeM5doLxA and dumptruck S2XbYoTIQeI public (YOUTUBE_UPDATE_VIDEO, account youtube_peaker-houri); their Reels are already posted, do not post them again. Then set day 2026-12-19 status published. Normal cadence resumes 2026-12-29."
  }
 }
