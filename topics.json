@@ -1293,7 +1293,7 @@
   {
    "date": "2026-12-19",
    "theme": "Hydraulics",
-   "status": "staged",
+   "status": "partly published",
    "videos": [
     {
      "slug": "bottlejack",
@@ -1302,7 +1302,11 @@
      "mechanism": "Hydraulic bottle jack (lever handle, 20 mm pump piston, inlet and outlet check valves, 40 mm ram, oil tank, release screw)",
      "media": "media/2026-12-19/01-bottlejack.mp4",
      "instagram_fit": "instagram/fit/54-bottlejack.mp4",
-     "thumbnail": "brand/thumbs/bottlejack.jpg"
+     "thumbnail": "brand/thumbs/bottlejack.jpg",
+     "video_id": "Bz-yIpAU4UM",
+     "url": "https://youtube.com/shorts/Bz-yIpAU4UM",
+     "privacy": "public",
+     "publish_at": "2026-12-28T11:14Z"
     },
     {
      "slug": "discbrake",
@@ -1311,7 +1315,10 @@
      "mechanism": "Hydraulic disc brake (pedal lever 4:1, 20 mm master cylinder, brake line, fixed caliper with two 50 mm pistons, pads, disc)",
      "media": "media/2026-12-19/02-discbrake.mp4",
      "instagram_fit": "instagram/fit/55-discbrake.mp4",
-     "thumbnail": "brand/thumbs/discbrake.jpg"
+     "thumbnail": "brand/thumbs/discbrake.jpg",
+     "video_id": "AZgeSlFHewE",
+     "url": "https://youtube.com/shorts/AZgeSlFHewE",
+     "privacy": "private"
     },
     {
      "slug": "scissorlift",
@@ -1320,7 +1327,10 @@
      "mechanism": "Hydraulic scissor lift (two scissor stages, fixed pins and rollers, one cylinder on a cross bar, power unit with check and lowering valves)",
      "media": "media/2026-12-19/03-scissorlift.mp4",
      "instagram_fit": "instagram/fit/56-scissorlift.mp4",
-     "thumbnail": "brand/thumbs/scissorlift.jpg"
+     "thumbnail": "brand/thumbs/scissorlift.jpg",
+     "video_id": "-uVeM5doLxA",
+     "url": "https://youtube.com/shorts/-uVeM5doLxA",
+     "privacy": "private"
     },
     {
      "slug": "dumptruck",
@@ -1329,12 +1339,15 @@
      "mechanism": "Dump truck tipper (hinged bed, four tube telescopic cylinder, top hung tailgate, gravel load)",
      "media": "media/2026-12-19/04-dumptruck.mp4",
      "instagram_fit": "instagram/fit/57-dumptruck.mp4",
-     "thumbnail": "brand/thumbs/dumptruck.jpg"
+     "thumbnail": "brand/thumbs/dumptruck.jpg",
+     "video_id": "S2XbYoTIQeI",
+     "url": "https://youtube.com/shorts/S2XbYoTIQeI",
+     "privacy": "private"
     }
    ],
    "staged_note": "media 3466b2c, instagram fit 54-57 0b77496; all raw URLs 206",
    "theme_playlist": "PLVQbVV_zBEe4",
-   "note": "2026-12-25: the workbench call was approved in the evening (ran about 19:10 Berlin, files uploaded to Composio), but all 4 YOUTUBE_MULTIPART_UPLOAD_VIDEO calls got 429 'Video Uploads per day' quota exceeded (Google project 1068312718386, quota window started 09:00 Berlin and was already used up that day), so nothing was uploaded and no Reel was posted. Earlier: 12-19 to 12-24 blocked by an unanswered workbench approval. 2026-12-26 09:01: workbench approval left unanswered again, nothing uploaded. 2026-12-27 09:02: workbench approval left unanswered again, nothing uploaded. 2026-12-28 09:02: workbench upload sent, waiting for approval; if no video ids follow, it did not run. Next fallback 2026-12-29 09:01 (trig_01VBpRhZTDsAw6eeedm97phA). No new sets built 12-20 to 12-28."
+   "note": "uploaded 2026-12-28 (about 12:14 Berlin, after the workbench approval came through)"
   }
  ],
  "playlists": {
@@ -1355,6 +1368,6 @@
   "Hydraulics": "PLVQbVV_zBEe4"
  },
  "upload_queue": {
-  "rule": "Upload the staged 2026-12-19 Hydraulics set at the next 09:05 that the workbench approval goes through (slots 09:05/13:00/17:00/21:00). Do not build a new set while this set is still waiting. Normal cadence resumes the morning after it is uploaded."
+  "rule": "Normal cadence resumes 2026-12-29: build that morning, upload at 09:05 the same day."
  }
 }
