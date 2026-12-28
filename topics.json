@@ -1306,7 +1306,13 @@
      "video_id": "Bz-yIpAU4UM",
      "url": "https://youtube.com/shorts/Bz-yIpAU4UM",
      "privacy": "public",
-     "publish_at": "2026-12-28T11:14Z"
+     "publish_at": "2026-12-28T11:14Z",
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLVQbVV_zBEe4"
+     ],
+     "thumbnail_set": true,
+     "instagram": "https://www.instagram.com/reel/DhfX3AYhJww/"
     },
     {
      "slug": "discbrake",
@@ -1318,7 +1324,13 @@
      "thumbnail": "brand/thumbs/discbrake.jpg",
      "video_id": "AZgeSlFHewE",
      "url": "https://youtube.com/shorts/AZgeSlFHewE",
-     "privacy": "private"
+     "privacy": "private",
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLVQbVV_zBEe4"
+     ],
+     "thumbnail_set": true,
+     "note": "private; scheduled public + Reel at 13:00 Berlin 2026-12-28"
     },
     {
      "slug": "scissorlift",
@@ -1330,7 +1342,13 @@
      "thumbnail": "brand/thumbs/scissorlift.jpg",
      "video_id": "-uVeM5doLxA",
      "url": "https://youtube.com/shorts/-uVeM5doLxA",
-     "privacy": "private"
+     "privacy": "private",
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLVQbVV_zBEe4"
+     ],
+     "thumbnail_set": true,
+     "note": "private; scheduled public + Reel at 17:00 Berlin 2026-12-28"
     },
     {
      "slug": "dumptruck",
@@ -1342,7 +1360,13 @@
      "thumbnail": "brand/thumbs/dumptruck.jpg",
      "video_id": "S2XbYoTIQeI",
      "url": "https://youtube.com/shorts/S2XbYoTIQeI",
-     "privacy": "private"
+     "privacy": "private",
+     "playlists": [
+      "PLbbYxe3QxXy8",
+      "PLVQbVV_zBEe4"
+     ],
+     "thumbnail_set": true,
+     "note": "private; scheduled public + Reel at 21:00 Berlin 2026-12-28"
     }
    ],
    "staged_note": "media 3466b2c, instagram fit 54-57 0b77496; all raw URLs 206",
