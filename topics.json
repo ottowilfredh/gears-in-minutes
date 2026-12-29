@@ -1379,29 +1379,47 @@
   {
    "date": "2026-12-29",
    "theme": "Garden tools",
-   "status": "planned",
+   "status": "staged",
    "videos": [
     {
      "slug": "pruner",
      "slot": "09:05",
-     "mechanism": "Bypass pruning shears (blade and hook on one pivot, 5x lever handles, return spring)"
+     "mechanism": "Bypass pruning shears (blade and hook on one pivot, 4.4x lever handles, return spring)",
+     "title": "How Pruners Cut a Branch So Easily: Bypass Pruning Shears #shorts",
+     "media": "media/2026-12-29/01-pruner.mp4",
+     "size": 13620116,
+     "ig_fit": "fit/58-pruner.mp4"
     },
     {
      "slug": "reelmower",
      "slot": "13:00",
-     "mechanism": "Push reel mower (wheel with internal ring gear, 5:1 pinion, 5-blade reel, bed knife)"
+     "mechanism": "Push reel mower (250 mm wheels with 50 tooth internal ring gears, 10 tooth pinion 5:1, 5 blade reel, bed knife at 40 mm)",
+     "title": "How a Push Mower Cuts Grass With No Engine: the Reel Mower #shorts",
+     "media": "media/2026-12-29/02-reelmower.mp4",
+     "size": 68951663,
+     "ig_fit": "fit/59-reelmower.mp4"
     },
     {
      "slug": "impactsprinkler",
      "slot": "17:00",
-     "mechanism": "Impact sprinkler (nozzle, spoon drive arm, torsion spring, 4 degree step per hit)"
+     "mechanism": "Impact sprinkler (25 degree nozzle, drive arm with spoon, torsion spring, 4 degree step per knock)",
+     "title": "How a Sprinkler Turns Itself With No Motor: the Impact Sprinkler #shorts",
+     "media": "media/2026-12-29/03-impactsprinkler.mp4",
+     "size": 11301319,
+     "ig_fit": "fit/60-impactsprinkler.mp4"
     },
     {
      "slug": "popup",
      "slot": "21:00",
-     "mechanism": "Pop-up spray sprinkler (riser, return spring, wiper seal, 75 mm pop-up)"
+     "mechanism": "Pop-up spray sprinkler (buried body, riser with 38 mm flange, return spring, wiper seal, 75 mm pop-up at 2.5 bar)",
+     "title": "How a Sprinkler Pops Out of the Lawn: the Pop-up Sprinkler #shorts",
+     "media": "media/2026-12-29/04-popup.mp4",
+     "size": 10977592,
+     "ig_fit": "fit/61-popup.mp4"
     }
-   ]
+   ],
+   "note": "built and staged 2026-12-29 early morning; upload at 09:05 Berlin; theme playlist \"Garden tools\" to be created at upload",
+   "elevenlabs_credits": 1340
   }
  ],
  "playlists": {
