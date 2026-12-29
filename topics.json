@@ -1375,6 +1375,33 @@
    "staged_note": "media 3466b2c, instagram fit 54-57 0b77496; all raw URLs 206",
    "theme_playlist": "PLVQbVV_zBEe4",
    "note": "uploaded 2026-12-28 (about 12:14 Berlin, after the workbench approval came through)"
+  },
+  {
+   "date": "2026-12-29",
+   "theme": "Garden tools",
+   "status": "planned",
+   "videos": [
+    {
+     "slug": "pruner",
+     "slot": "09:05",
+     "mechanism": "Bypass pruning shears (blade and hook on one pivot, 5x lever handles, return spring)"
+    },
+    {
+     "slug": "reelmower",
+     "slot": "13:00",
+     "mechanism": "Push reel mower (wheel with internal ring gear, 5:1 pinion, 5-blade reel, bed knife)"
+    },
+    {
+     "slug": "impactsprinkler",
+     "slot": "17:00",
+     "mechanism": "Impact sprinkler (nozzle, spoon drive arm, torsion spring, 4 degree step per hit)"
+    },
+    {
+     "slug": "popup",
+     "slot": "21:00",
+     "mechanism": "Pop-up spray sprinkler (riser, return spring, wiper seal, 75 mm pop-up)"
+    }
+   ]
   }
  ],
  "playlists": {

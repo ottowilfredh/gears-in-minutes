@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    6.54,
+    15.74,
+    24.94,
+    33.6,
+    42.98
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "Where does a lawn sprinkler hide when it's off? Under the grass, until the water pushes it out."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "The valve opens, and water fills the buried body. It pushes up on the riser's flange, and the nozzle pops out of the lawn."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "At the top, a rubber wiper seal closes around the riser. Now the water has one way out, through the nozzle, in a wide fan."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "The valve shuts, and the pressure drops. The squeezed spring pushes the riser back down, flush with the lawn, safe from the mower."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Rise, spray, retract. Water pushes up with about two hundred eighty newtons, and the spring needs only twenty to win."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "Water pressure, a riser, a seal and a spring. That's the pop-up sprinkler."
+    }
+  ]
+}

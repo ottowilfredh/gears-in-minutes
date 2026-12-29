@@ -1,0 +1,37 @@
+{
+  "voice": "GQQpeRnV5mCWTgxKhGo5 eleven_v4",
+  "cues": [
+    0.3,
+    7.51,
+    16.71,
+    25.91,
+    34.03,
+    41.53
+  ],
+  "lines": [
+    {
+      "audio": "l1.mp3",
+      "text": "How does this sprinkler turn all by itself, with no motor? It uses its own water jet, and a knock."
+    },
+    {
+      "audio": "l2.mp3",
+      "text": "A little spoon on the drive arm dips into the jet. The water hits its slanted face and shoves the arm out sideways."
+    },
+    {
+      "audio": "l3.mp3",
+      "text": "Swinging out winds a small spring around the arm's shaft. The spring pulls the arm back, faster and faster."
+    },
+    {
+      "audio": "l4.mp3",
+      "text": "The arm slams into the nozzle. That knock turns the whole head four degrees, and the spoon drops back into the jet."
+    },
+    {
+      "audio": "l5.mp3",
+      "text": "Speed it up. Kick, return, knock. Ninety knocks, and the sprinkler has watered a full circle."
+    },
+    {
+      "audio": "l6.mp3",
+      "text": "A jet, a spoon, a spring and a knock. That's the impact sprinkler."
+    }
+  ]
+}
