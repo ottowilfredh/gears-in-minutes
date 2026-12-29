@@ -1,0 +1,24 @@
+1
+00:00:00,300 --> 00:00:06,039
+Where does a lawn sprinkler hide when it's off? Under the grass, until the water pushes it out.
+
+2
+00:00:06,540 --> 00:00:14,310
+The valve opens, and water fills the buried body. It pushes up on the riser's flange, and the nozzle pops out of the lawn.
+
+3
+00:00:15,740 --> 00:00:23,947
+At the top, a rubber wiper seal closes around the riser. Now the water has one way out, through the nozzle, in a wide fan.
+
+4
+00:00:24,940 --> 00:00:33,102
+The valve shuts, and the pressure drops. The squeezed spring pushes the riser back down, flush with the lawn, safe from the mower.
+
+5
+00:00:33,600 --> 00:00:42,379
+Speed it up. Rise, spray, retract. Water pushes up with about two hundred eighty newtons, and the spring needs only twenty to win.
+
+6
+00:00:42,980 --> 00:00:48,255
+Water pressure, a riser, a seal and a spring. That's the pop-up sprinkler.
+
