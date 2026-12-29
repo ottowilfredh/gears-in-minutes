@@ -1293,7 +1293,7 @@
   {
    "date": "2026-12-19",
    "theme": "Hydraulics",
-   "status": "partly published",
+   "status": "published",
    "videos": [
     {
      "slug": "bottlejack",
@@ -1343,14 +1343,14 @@
      "thumbnail": "brand/thumbs/scissorlift.jpg",
      "video_id": "-uVeM5doLxA",
      "url": "https://youtube.com/shorts/-uVeM5doLxA",
-     "privacy": "private",
+     "privacy": "public",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLVQbVV_zBEe4"
      ],
      "thumbnail_set": true,
-     "note": "make-public failed 2026-12-28 17:00 (quotaExceeded); carry over next morning; Reel already posted",
-     "instagram": "https://www.instagram.com/reel/Dhf4lT5hKyp/"
+     "instagram": "https://www.instagram.com/reel/Dhf4lT5hKyp/",
+     "publish_at": "2026-12-29T08:06:19Z"
     },
     {
      "slug": "dumptruck",
@@ -1362,14 +1362,14 @@
      "thumbnail": "brand/thumbs/dumptruck.jpg",
      "video_id": "S2XbYoTIQeI",
      "url": "https://youtube.com/shorts/S2XbYoTIQeI",
-     "privacy": "private",
+     "privacy": "public",
      "playlists": [
       "PLbbYxe3QxXy8",
       "PLVQbVV_zBEe4"
      ],
      "thumbnail_set": true,
-     "note": "make-public failed 2026-12-28 21:00 (quotaExceeded); carry over next morning; Reel already posted",
-     "instagram": "https://www.instagram.com/reel/DhgUEODC_tR/"
+     "instagram": "https://www.instagram.com/reel/DhgUEODC_tR/",
+     "publish_at": "2026-12-29T08:06:19Z"
     }
    ],
    "staged_note": "media 3466b2c, instagram fit 54-57 0b77496; all raw URLs 206",
@@ -1419,7 +1419,8 @@
     }
    ],
    "note": "built and staged 2026-12-29 early morning; upload at 09:05 Berlin; theme playlist \"Garden tools\" to be created at upload",
-   "elevenlabs_credits": 1281
+   "elevenlabs_credits": 1281,
+   "theme_playlist": "PLR5CRvAX3JK0"
   }
  ],
  "playlists": {
@@ -1437,9 +1438,10 @@
   "Office tools": "PLJw29N4xufU4",
   "Door mechanisms": "PLUfdz7CSXgBc",
   "Musical instruments": "PLLb7vZD2Ik-Q",
-  "Hydraulics": "PLVQbVV_zBEe4"
+  "Hydraulics": "PLVQbVV_zBEe4",
+  "Garden tools": "PLR5CRvAX3JK0"
  },
  "upload_queue": {
-  "rule": "Carry-over at the 2026-12-29 09:05 upload, before the new set: make scissorlift -uVeM5doLxA and dumptruck S2XbYoTIQeI public (YOUTUBE_UPDATE_VIDEO, account youtube_peaker-houri); their Reels are already posted, do not post them again. Then set day 2026-12-19 status published. Normal cadence resumes 2026-12-29."
+  "rule": "Normal cadence: build early morning, upload at 09:05 the same day."
  }
 }
