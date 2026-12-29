@@ -55,5 +55,9 @@
  "bottlejack": "One hand <em>lifts a car</em>",
  "discbrake": "Your foot <em>stops a car</em>",
  "scissorlift": "A short push, <em>a tall lift</em>",
- "dumptruck": "One cylinder <em>tips the load</em>"
+ "dumptruck": "One cylinder <em>tips the load</em>",
+ "pruner": "One squeeze, <em>a clean cut</em>",
+ "reelmower": "No engine, <em>25 snips a turn</em>",
+ "impactsprinkler": "A knock <em>turns the head</em>",
+ "popup": "Water <em>lifts it out</em>"
 }
