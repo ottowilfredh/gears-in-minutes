@@ -1418,7 +1418,7 @@
      "ig_fit": "fit/61-popup.mp4"
     }
    ],
-   "note": "built and staged 2026-12-29 early morning; upload at 09:05 Berlin; theme playlist \"Garden tools\" to be created at upload",
+   "note": "staged 2026-12-29; the 09:05 upload on 2026-12-29 did not run (workbench approval unanswered, then a worker restart ended the run). Uploaded instead at 09:05 Berlin on 2026-12-30.",
    "elevenlabs_credits": 1281,
    "theme_playlist": "PLR5CRvAX3JK0"
   }
@@ -1442,6 +1442,6 @@
   "Garden tools": "PLR5CRvAX3JK0"
  },
  "upload_queue": {
-  "rule": "Normal cadence: build early morning, upload at 09:05 the same day."
+  "rule": "2026-12-30: no new build. Upload the staged Garden tools set (day 2026-12-29) at 09:05 Berlin, same plan as before (pruner public + Reel, others at 13:00/17:00/21:00). Normal cadence (build early morning, upload 09:05 the same day) resumes 2026-12-31."
  }
 }
