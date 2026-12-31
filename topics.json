@@ -1418,7 +1418,7 @@
      "ig_fit": "fit/61-popup.mp4"
     }
    ],
-   "note": "staged 2026-12-29; the 09:05 upload on 2026-12-29 did not run (workbench approval unanswered, then a worker restart ended the run). Uploaded instead at 09:05 Berlin on 2026-12-30.",
+   "note": "staged 2026-12-29. The 09:05 uploads on 2026-12-29 and 2026-12-30 did not run: each time the workbench call was waiting for the owner's approval, the worker restarted, and the run was wrongly ended with \"No response requested\". Retry at 09:05 Berlin on 2026-12-31.",
    "elevenlabs_credits": 1281,
    "theme_playlist": "PLR5CRvAX3JK0"
   }
@@ -1442,6 +1442,6 @@
   "Garden tools": "PLR5CRvAX3JK0"
  },
  "upload_queue": {
-  "rule": "2026-12-30: no new build. Upload the staged Garden tools set (day 2026-12-29) at 09:05 Berlin, same plan as before (pruner public + Reel, others at 13:00/17:00/21:00). Normal cadence (build early morning, upload 09:05 the same day) resumes 2026-12-31."
+  "rule": "2026-12-31: no new build while the Garden tools set (day 2026-12-29) is not uploaded. Upload it at 09:05 Berlin (pruner public + Reel, others at 13:00/17:00/21:00). Build a new set only after it is uploaded."
  }
 }
