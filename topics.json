@@ -1379,7 +1379,7 @@
   {
    "date": "2026-12-29",
    "theme": "Garden tools",
-   "status": "staged",
+   "status": "partly published",
    "videos": [
     {
      "slug": "pruner",
@@ -1388,7 +1388,11 @@
      "title": "How Pruners Cut a Branch So Easily: Bypass Pruning Shears #shorts",
      "media": "media/2026-12-29/01-pruner.mp4",
      "size": 13620116,
-     "ig_fit": "fit/58-pruner.mp4"
+     "ig_fit": "fit/58-pruner.mp4",
+     "video_id": "CJsORg9xVK4",
+     "url": "https://youtube.com/shorts/CJsORg9xVK4",
+     "privacy": "public",
+     "publish_at": "2027-01-01T08:10:00Z"
     },
     {
      "slug": "reelmower",
@@ -1418,7 +1422,7 @@
      "ig_fit": "fit/61-popup.mp4"
     }
    ],
-   "note": "staged 2026-12-29. The 09:05 uploads on 2026-12-29 and 2026-12-30 did not run: each time the workbench call was waiting for the owner's approval, the worker restarted, and the run was wrongly ended with \"No response requested\". Retry at 09:05 Berlin on 2026-12-31. 2026-12-31 09:05: the workbench call ran (approved), the 4 files reached Composio storage, but YouTube refused every upload with 429 \"Video Uploads per day\" (project-wide limit, shared with the owner's other channels). Nothing uploaded, nothing posted. Retry 2027-01-01 09:05 Berlin.",
+   "note": "staged 2026-12-29. The 09:05 uploads on 2026-12-29 and 2026-12-30 did not run: each time the workbench call was waiting for the owner's approval, the worker restarted, and the run was wrongly ended with \"No response requested\". Retry at 09:05 Berlin on 2026-12-31. 2026-12-31 09:05: the workbench call ran (approved), the 4 files reached Composio storage, but YouTube refused every upload with 429 \"Video Uploads per day\" (project-wide limit, shared with the owner's other channels). Nothing uploaded, nothing posted. Retry 2027-01-01 09:05 Berlin. uploaded 2027-01-01 (pruner first).",
    "elevenlabs_credits": 1281,
    "theme_playlist": "PLR5CRvAX3JK0"
   }
