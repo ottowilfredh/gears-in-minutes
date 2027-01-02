@@ -504,5 +504,21 @@
    }
   },
   "pending": {}
+ },
+ "instagram_2026-12-29": {
+  "account": "instagram_mbunda-venery (@gearsinminutes, 29729551589991077)",
+  "format": "82% fit (instagram branch fit/NN-slug.mp4)",
+  "published": {
+   "pruner": {
+    "media_id": "17895893685621135",
+    "permalink": "https://www.instagram.com/reel/Dhrbjb1uDKH/",
+    "posted_at": "2027-01-02T03:39:33Z"
+   }
+  },
+  "pending": {
+   "reelmower": "fit/59-reelmower.mp4",
+   "impactsprinkler": "fit/60-impactsprinkler.mp4",
+   "popup": "fit/61-popup.mp4"
+  }
  }
 }

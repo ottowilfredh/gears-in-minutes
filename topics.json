@@ -1392,7 +1392,8 @@
      "video_id": "CJsORg9xVK4",
      "url": "https://youtube.com/shorts/CJsORg9xVK4",
      "privacy": "public",
-     "publish_at": "2027-01-01T08:10:00Z"
+     "publish_at": "2027-01-01T08:15:00Z",
+     "instagram": "https://www.instagram.com/reel/Dhrbjb1uDKH/"
     },
     {
      "slug": "reelmower",
@@ -1422,7 +1423,7 @@
      "ig_fit": "fit/61-popup.mp4"
     }
    ],
-   "note": "staged 2026-12-29. The 09:05 uploads on 2026-12-29 and 2026-12-30 did not run: each time the workbench call was waiting for the owner's approval, the worker restarted, and the run was wrongly ended with \"No response requested\". Retry at 09:05 Berlin on 2026-12-31. 2026-12-31 09:05: the workbench call ran (approved), the 4 files reached Composio storage, but YouTube refused every upload with 429 \"Video Uploads per day\" (project-wide limit, shared with the owner's other channels). Nothing uploaded, nothing posted. Retry 2027-01-01 09:05 Berlin. uploaded 2027-01-01 (pruner first).",
+   "note": "staged 2026-12-29. The 09:05 uploads on 2026-12-29 and 2026-12-30 did not run: each time the workbench call was waiting for the owner's approval, the worker restarted, and the run was wrongly ended with \"No response requested\". Retry at 09:05 Berlin on 2026-12-31. 2026-12-31 09:05: the workbench call ran (approved), the 4 files reached Composio storage, but YouTube refused every upload with 429 \"Video Uploads per day\" (project-wide limit, shared with the owner's other channels). Nothing uploaded, nothing posted. Retry 2027-01-01 09:05 Berlin. uploaded 2027-01-01 (pruner first). 2027-01-01: after pruner, the workbench call for videos 2-4 waited for approval, the worker restarted and the run was wrongly ended again; pruner Reel posted 2027-01-02 03:39 UTC. Videos 2-4, playlists and thumbnails: 2027-01-02 09:05 Berlin.",
    "elevenlabs_credits": 1281,
    "theme_playlist": "PLR5CRvAX3JK0"
   }
@@ -1446,6 +1447,6 @@
   "Garden tools": "PLR5CRvAX3JK0"
  },
  "upload_queue": {
-  "rule": "2027-01-01: no new build. A send_later for 09:05 Berlin 2027-01-01 (upload of the Garden tools set, day 2026-12-29) was created on 2027-01-01 at 01:55 Berlin; do not create another. Build a new set only after the Garden tools set is on the channel."
+  "rule": "2027-01-02: no new build. send_later 09:05 Berlin 2027-01-02 uploads reelmower, impactsprinkler, popup (day 2026-12-29) private, adds all 4 Garden tools videos to playlists, sets thumbnails, schedules 13:00/17:00/21:00. Build a new set only after all 4 are on the channel."
  }
 }
